@@ -9,6 +9,20 @@ nav_order: 6
 
 ## Goverment-sponsored researches:
 
+{% details 10.NSFC International (Regional) Cooperation and Exchange program，(IIASA) Bridging Regional Imperatives and Development Goals with Global Emission-reduction Pathways (BRIDGE)，PI %}
+
+<dl class="project-metadata">
+  <dt>Original granter name</dt>
+  <dd>国家自然科学基金国际（地区）合作与交流项目</dd>
+  <dt>Original program name</dt>
+  <dd>(IIASA) 全球温室气体减排与国家发展优先事项协同的净零转型路径及其系统影响评估 (BRIDGE)</dd>
+  <dt>Grant No.</dt>
+  <dd>72611547391</dd>
+  <dt>Period</dt>
+  <dd>2027/01-2028/12</dd>
+</dl>
+{% enddetails %}
+
 {% details 9.MOST National Key Research and Development Program，New pathways for China's carbonneutrality considering equitable climate responsibility and sustainable development，Member %}
 
 <dl class="project-metadata">
@@ -16,6 +30,8 @@ nav_order: 6
   <dd>国家重点研发计划政府间重点专项</dd>
   <dt>Original program name</dt>
   <dd>考虑气候责任公平与可持续发展的中国碳中和转型路径研究</dd>
+  <dt>Project PI</dt>
+  <dd>Wenying Chen</dd>
   <dt>Grant No.</dt>
   <dd>2026YFE0102600</dd>
   <dt>Period</dt>
@@ -58,10 +74,14 @@ nav_order: 6
   <dd>科技创新2030国家科技重大专项</dd>
   <dt>Original program name</dt>
   <dd>CO2驱大幅度提高采收率与长期封存技术</dd>
+  <dt>Program PI</dt>
+  <dd>Weifeng Lyu</dd>
   <dt>Project name</dt>
   <dd>Strategic Planning Study for CO2 Oil Diversion and Sequestration Development</dd>
   <dt>Original project name</dt>
   <dd>CO2驱油与封存发展战略规划研究</dd>
+  <dt>Project PI</dt>
+  <dd>Zechen Wu</dd>
   <dt>Grant No.</dt>
   <dd>2024ZD1406606</dd>
   <dt>Period</dt>
@@ -85,7 +105,7 @@ nav_order: 6
 </dl>
 {% enddetails %}
 
-{% details 4.NSFC International Cooperation and Exchange Project，Socio-Techno-Economic Pathways for sustainable Urban energy development (STEP-UP)，Member %}
+{% details 4.NSFC Key International (Regional) Joint Research Program，Socio-Techno-Economic Pathways for sustainable Urban energy development (STEP-UP)，Member %}
 
 <dl class="project-metadata">
   <dt>Original granter name</dt>
@@ -123,7 +143,7 @@ nav_order: 6
 </dl>
 {% enddetails %}
 
-{% details 2.NSFC International Cooperation and Exchange Project，Multi-model innovations in Integrated Assessment Modelling of Global, Chinese, and Irish energy-economy-environment-climate systems investigating deep decarbonization pathways from the Paris Agreement to the United Nations sustainable development goals (CHIMERA)，Member %}
+{% details 2.NSFC Key International (Regional) Joint Research Program，Multi-model innovations in Integrated Assessment Modelling of Global, Chinese, and Irish energy-economy-environment-climate systems investigating deep decarbonization pathways from the Paris Agreement to the United Nations sustainable development goals (CHIMERA)，Member %}
 
 <dl class="project-metadata">
   <dt>Original granter name</dt>
@@ -162,6 +182,38 @@ nav_order: 6
 {% enddetails %}
 
 ## Corporate-sponsored researches:
+
+{% details 10.EPRI，Methods for Multi-Timescale Dynamic Optimization of Carbon Emissions，PI %}
+
+<dl class="project-metadata">
+  <dt>Original granter name</dt>
+  <dd>中国电力科学研究院</dd>
+  <dt>Original project name</dt>
+  <dd>多时间尺度碳排放动态优化方法研究</dd>
+  <dt>Period</dt>
+  <dd>2027/01-2028/12</dd>
+</dl>
+{% enddetails %}
+
+{% details 9.State Grid，Development and Application of Methods for Allocating Carbon Emission and Intensity Targets across National, Provincial, and Municipal Levels and Dynamically Assessing Electricity-Related Performance，Member %}
+
+<dl class="project-metadata">
+  <dt>Original granter name</dt>
+  <dd>国家电网</dd>
+  <dt>Original program name</dt>
+  <dd>全国—省—市碳双控目标分解与涉电考核动态评估技术研究及应用</dd>
+  <dt>Program PI</dt>
+  <dd>Zechen Wu</dd>
+  <dt>Project name</dt>
+  <dd>Development of Methods for Dynamic Assessment of Drivers and Early Warning of Risks for Provincial Electricity-Related Performance Indicators</dd>
+  <dt>Original project name</dt>
+  <dd>省级涉电考核指标影响因素动态评估与风险预警技术研究</dd>
+  <dt>Project PI</dt>
+  <dd>Wenying Chen</dd>
+  <dt>Period</dt>
+  <dd>2027/01-2028/12</dd>
+</dl>
+{% enddetails %}
 
 {% details 8.CNNC，Methodological research on voluntary greenhouse gas reduction projects in the nuclear energy industry，Member %}
 
