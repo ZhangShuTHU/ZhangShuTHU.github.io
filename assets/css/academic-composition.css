@@ -1,0 +1,355 @@
+/* Homepage only. Restore a continuous editorial cover instead of separate title,
+   research and action rows. All theme-specific colours live in the two palettes. */
+.faculty-home > .post-header {
+  --home-rail: clamp(12rem, 25vw, 18rem);
+  --home-gap: clamp(2rem, 6vw, 6rem);
+  grid-template-rows: auto auto auto;
+  align-content: center;
+  padding-block: clamp(2.5rem, 4vw, 3.75rem);
+  margin-bottom: 0;
+}
+
+.faculty-home > .post-header::before {
+  top: 0;
+  width: calc(100vw + 2px);
+  background: var(--faculty-hero-bg, var(--site-banner));
+}
+
+/* Original, non-animated contour lines. The SVG is decorative and local to
+   this stylesheet. Its outer edges fade before they meet the research text. */
+.faculty-home > .post-header::after {
+  content: "";
+  position: absolute;
+  inset: 0 calc(50% - 50vw) 0 auto;
+  z-index: -1;
+  width: min(74vw, 76rem);
+  pointer-events: none;
+  background-image: var(
+    --faculty-hero-art,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 960 480' preserveAspectRatio='none' fill='none' stroke='white' stroke-width='.85'%3E%3Cg id='e'%3E%3Cg id='d'%3E%3Cg id='c'%3E%3Cg id='b'%3E%3Cpath id='a' d='M-25 363C192 358 181 194 381 198S526 279 676 139S838 -9 1020 50'/%3E%3Cuse xlink:href='%23a' transform='translate(0 13) rotate(-.28 480 240)'/%3E%3C/g%3E%3Cuse xlink:href='%23b' transform='translate(0 26) rotate(-.56 480 240)'/%3E%3C/g%3E%3Cuse xlink:href='%23c' transform='translate(0 52) rotate(-1.12 480 240)'/%3E%3C/g%3E%3Cuse xlink:href='%23d' transform='translate(0 104) rotate(-2.24 480 240)'/%3E%3C/g%3E%3Cuse xlink:href='%23e' transform='translate(0 208) rotate(-4.48 480 240)'/%3E%3C/svg%3E")
+  );
+  background-size: 100% 100%;
+  opacity: var(--faculty-hero-art-opacity, 0.15);
+  mask-image: linear-gradient(90deg, transparent 12%, rgb(0 0 0 / 15%) 39%, #000 60%);
+}
+
+.faculty-home .faculty-heading {
+  grid-area: 1 / 1;
+}
+
+.faculty-home .faculty-role {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0 0 0.8rem;
+  color: var(--faculty-hero-accent);
+  font-size: 0.8125rem;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.faculty-home .faculty-role::before {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.faculty-home > .post-header .post-title {
+  color: var(--faculty-hero-ink);
+  font-size: clamp(3rem, 6.4vw, 5.625rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.faculty-home .post-title [lang="zh-CN"] {
+  display: inline-block;
+  margin-right: 0.12em;
+  color: var(--faculty-hero-ink);
+  font-size: 0.72em;
+  letter-spacing: 0.025em;
+}
+
+.faculty-home > .post-header .desc {
+  grid-area: 2 / 1;
+  margin: 0.95rem 0 0;
+  font-size: clamp(0.96rem, 1.32vw, 1.0625rem);
+  line-height: 1.6;
+  color: var(--faculty-hero-muted);
+}
+
+.faculty-home > .post-header .desc a {
+  color: inherit !important;
+  text-decoration-color: var(--faculty-hero-line);
+  text-underline-offset: 0.24em;
+}
+
+.faculty-home > .post-header .desc a:is(:hover, :focus-visible) {
+  color: var(--faculty-hero-ink) !important;
+  text-decoration-color: currentColor;
+}
+
+.faculty-hero-lead {
+  grid-area: 3 / 1;
+  align-self: start;
+  margin-top: clamp(1.25rem, 2vw, 1.8rem);
+}
+
+.faculty-hero-lead .faculty-lead {
+  max-width: 52ch;
+  font-size: clamp(1.3rem, 1.9vw, 1.625rem);
+  line-height: 1.42;
+  letter-spacing: 0;
+  color: var(--faculty-hero-ink);
+  text-wrap: balance;
+}
+
+.faculty-hero-lead .faculty-links {
+  align-items: center;
+  margin: 1.55rem 0 0;
+  gap: 0.6rem clamp(1.25rem, 2.2vw, 2rem);
+}
+
+.faculty-hero-lead .faculty-links a {
+  gap: 0.65rem;
+  justify-content: center;
+  color: var(--faculty-hero-ink) !important;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.faculty-hero-lead .faculty-links a:first-child {
+  padding: 0.65rem 1.2rem;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: var(--faculty-hero-action);
+  color: var(--faculty-hero-action-ink) !important;
+}
+
+.faculty-hero-lead .faculty-links a:first-child::after {
+  content: "";
+  width: 1.05rem;
+  height: 0.7rem;
+  background: currentColor;
+  clip-path: polygon(0 44%, 82% 44%, 56% 7%, 67% 0, 100% 50%, 67% 100%, 56% 93%, 82% 56%, 0 56%);
+}
+
+.faculty-hero-lead .faculty-links a:first-child:is(:hover, :focus-visible) {
+  background: var(--faculty-hero-action-hover);
+}
+
+.faculty-hero-lead .faculty-links a:not(:first-child):is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+.faculty-home .faculty-portrait {
+  position: relative;
+  grid-area: 1 / 2 / 4;
+  align-self: center;
+  padding: 0.75rem 0.75rem 0 0;
+}
+
+.faculty-home .faculty-portrait::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0.75rem 0.75rem;
+  border: 1px solid var(--faculty-portrait-frame);
+}
+
+.faculty-home .faculty-portrait img {
+  border: 4px solid var(--faculty-portrait-frame);
+  border-radius: 0;
+  box-shadow: var(--faculty-portrait-shadow);
+}
+
+/* One bilingual office strip, with no empty column beneath the research lead. */
+.faculty-home .faculty-intro {
+  display: block;
+  padding-block: 1.3rem;
+  border-bottom: 1px solid var(--site-line);
+}
+
+.faculty-home .faculty-contact {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(1rem, 2vw, 1.8rem);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.faculty-home .faculty-contact h2 {
+  margin: 0;
+  font-size: 1.375rem;
+}
+
+.faculty-home .faculty-contact address {
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.faculty-home .faculty-contact address p {
+  margin: 0;
+}
+
+.faculty-home .faculty-contact p:first-child {
+  font-size: 1rem;
+  font-weight: 550;
+}
+
+.faculty-home > article > .faculty-intro + h2 {
+  margin-top: clamp(1.5rem, 2.75vw, 2.3rem);
+}
+
+.faculty-home .faculty-contact p:nth-child(n + 3):not(:last-child)::after {
+  content: ",";
+}
+
+@media (min-width: 57rem) {
+  .faculty-home .faculty-contact address {
+    display: grid;
+    grid-template-columns: auto auto auto 1fr;
+    column-gap: 0.32em;
+    align-items: center;
+  }
+
+  .faculty-home .faculty-contact p:first-child {
+    grid-area: 1 / 1 / 3;
+    margin-right: clamp(1.5rem, 3vw, 3.5rem);
+    padding-right: clamp(1.5rem, 3vw, 3.5rem);
+    border-right: 1px solid var(--site-line);
+  }
+
+  .faculty-home .faculty-contact p[lang="zh-CN"] {
+    grid-column: 2 / -1;
+  }
+}
+
+@media (max-width: 56.999rem) {
+  .faculty-home .faculty-contact {
+    align-items: baseline;
+  }
+
+  .faculty-home .faculty-contact p:nth-child(n + 3) {
+    display: inline;
+  }
+}
+
+@media (max-width: 42rem) {
+  .faculty-home > .post-header {
+    --home-rail: clamp(5.5rem, 29vw, 9rem);
+    --home-gap: 0.9rem;
+    padding-block: 2rem;
+  }
+
+  .faculty-home > .post-header::after {
+    width: 94vw;
+    bottom: 36%;
+    opacity: calc(var(--faculty-hero-art-opacity, 0.15) * 0.8);
+    mask-image: radial-gradient(ellipse 55% 58% at 96% 29%, #000 30%, transparent 93%);
+  }
+
+  .faculty-home .faculty-role {
+    gap: 0.55rem;
+    font-size: clamp(0.6875rem, 2.8vw, 0.78rem);
+    letter-spacing: 0.11em;
+    margin-bottom: 0.65rem;
+  }
+
+  .faculty-home .faculty-role::before {
+    width: 1.35rem;
+  }
+
+  .faculty-home > .post-header .post-title {
+    font-size: clamp(2rem, 9.65vw, 3.5rem);
+    line-height: 1.1;
+  }
+
+  .faculty-home .post-title [lang="zh-CN"] {
+    display: block;
+    margin: 0 0 0.24rem;
+    font-size: 0.75em;
+    letter-spacing: 0.04em;
+  }
+
+  .faculty-home .faculty-portrait {
+    grid-row: 1;
+    padding: 0.5rem 0.5rem 0 0;
+  }
+
+  .faculty-home .faculty-portrait::before {
+    inset: 0 0 0.5rem 0.5rem;
+  }
+
+  .faculty-home .faculty-portrait img {
+    border-width: 2px;
+  }
+
+  .faculty-home > .post-header .desc,
+  .faculty-home .faculty-hero-lead {
+    grid-column: 1 / -1;
+    margin-top: 1.2rem;
+  }
+
+  .faculty-hero-lead .faculty-lead {
+    font-size: clamp(1.2rem, 4.9vw, 1.5rem);
+  }
+
+  .faculty-hero-lead .faculty-links {
+    gap: 0.35rem clamp(0.7rem, 3.65vw, 1.2rem);
+    margin-top: 1.2rem;
+  }
+
+  .faculty-hero-lead .faculty-links a {
+    min-width: 2rem;
+    font-size: 0.875rem;
+  }
+
+  .faculty-hero-lead .faculty-links a:first-child {
+    padding-inline: 0.8rem;
+  }
+
+  .faculty-home .faculty-intro {
+    padding-block: 1.15rem;
+  }
+
+  .faculty-home .faculty-contact h2 {
+    font-size: 1.15rem;
+  }
+
+  .faculty-home .faculty-contact address {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 23rem) {
+  .faculty-hero-lead .faculty-links a:first-child::after,
+  .faculty-home .faculty-role::before {
+    display: none;
+  }
+
+  .faculty-hero-lead .faculty-links a:first-child {
+    padding-inline: 0.55rem;
+  }
+
+  .faculty-hero-lead .faculty-links a {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .faculty-hero-lead .faculty-links a:first-child {
+    border-color: LinkText;
+  }
+
+  .faculty-hero-lead .faculty-links a:first-child::after,
+  .faculty-home > .post-header::after {
+    display: none;
+  }
+}
