@@ -20,6 +20,7 @@ on:
       - "assets/**"
       - "Gemfile"
       - "Gemfile.lock"
+      - "gems/jekyll-3rd-party-libraries/**"
       - ".github/workflows/upgrade-check.yml"
   pull_request:
     branches: [master, main]
@@ -40,6 +41,7 @@ on:
       - "assets/**"
       - "Gemfile"
       - "Gemfile.lock"
+      - "gems/jekyll-3rd-party-libraries/**"
       - ".github/workflows/upgrade-check.yml"
   workflow_dispatch:
 
@@ -61,3 +63,5 @@ jobs:
         run: bundle exec al-folio upgrade audit
       - name: Audit reviewed site overrides
         run: bundle exec al-folio upgrade overrides audit --fail-on-stale
+      - name: Test site-local CDN resolver
+        run: bundle exec ruby gems/jekyll-3rd-party-libraries/test/cdn_libraries_test.rb
