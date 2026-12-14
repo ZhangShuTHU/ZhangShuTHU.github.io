@@ -1,0 +1,43 @@
+.research-resources {
+  max-inline-size: 58rem;
+  margin-block: clamp(1.5rem, 4vw, 3rem);
+}
+
+.research-resource {
+  border-block-start: 1px solid var(--acad-line, currentColor);
+  padding-block: clamp(1.15rem, 3vw, 1.65rem);
+}
+
+.research-resource:last-child {
+  border-block-end: 1px solid var(--acad-line, currentColor);
+}
+
+.research-resource .research-resource__source {
+  margin: 0 0 0.35rem;
+  color: var(--acad-muted, currentColor);
+  font: 600 0.8125rem / 1.5 var(--acad-sans, system-ui);
+}
+
+.research-resource h2 {
+  margin: 0 0 0.45rem;
+  font: 500 clamp(1.35rem, 2.2vw, 1.85rem) / 1.2 var(--acad-serif, Georgia, serif);
+  overflow-wrap: anywhere;
+}
+
+.research-resource h2 a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  text-underline-offset: 0.18em;
+}
+
+.research-resource h2 a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 0.22rem;
+}
+
+.research-resource p:last-child {
+  max-inline-size: 70ch;
+  margin: 0;
+  line-height: 1.58;
+}

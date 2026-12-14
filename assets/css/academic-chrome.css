@@ -199,3 +199,73 @@ footer.fixed-bottom .container {
 footer.fixed-bottom a {
   color: var(--acad-accent, var(--site-link));
 }
+
+/* Projects is a native disclosure button rather than a fake link to the top of the page. */
+#navbar button.dropdown-toggle {
+  border: 0;
+  width: 100%;
+  background-color: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+#navbar button.dropdown-toggle::after {
+  margin-left: 0.4em;
+}
+
+#navbar button.dropdown-toggle:hover {
+  background-color: var(--nav-highlight);
+}
+
+/* The bundled script only moves the hidden Back to top control off screen. */
+#back-to-top.hidden {
+  visibility: hidden;
+}
+
+#back-to-top:focus-visible {
+  outline: 2px solid var(--site-focus);
+  outline-offset: 3px;
+}
+
+/* Progressive fallback: when scripting is off or the local nav script did not
+   initialize, keep every destination as a normal link in a static header. */
+html:not(.academic-nav-js) body.fixed-top-nav {
+  padding-top: 0 !important;
+}
+
+html:not(.academic-nav-js) #navbar {
+  position: static;
+}
+
+html:not(.academic-nav-js) #navbar :is(.navbar-toggler-main, #search-toggle, #light-toggle, [data-nav-dropdown-toggle]),
+html:not(.academic-nav-js) #progress {
+  display: none;
+}
+
+html:not(.academic-nav-js) #navbar .navbar-collapse-main {
+  flex-basis: 100%;
+  text-align: left;
+}
+
+html:not(.academic-nav-js) #navbar .navbar-menu-list {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  width: 100%;
+}
+
+html:not(.academic-nav-js) #navbar .dropdown-menu {
+  display: block;
+  position: static;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+@layer components {
+  html:not(.academic-nav-js) #navbar .navbar-collapse-main:not(.show) {
+    display: block !important;
+  }
+}
