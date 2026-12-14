@@ -1,0 +1,94 @@
+name: Read-only Scholar public profile check
+on:
+  push:
+    branches: [probe/scholar-public-profile]
+    paths: [.github/workflows/probe-scholar-public-profile.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install profile parser
+        run: python -m pip install 'beautifulsoup4>=4.13,<5' 'PyYAML>=6.0.2,<7' 'Protego>=0.6.2,<1'
+      - name: Check one public profile page
+        shell: bash
+        run: |
+          python - <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urlsplit
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+          import yaml
+          from protego import Protego
+
+          sys.path.insert(0, str(Path("bin").resolve()))
+          from import_scholar_profile import displayed_ids, read_pages
+
+          AGENT = "ShuZhangAcademicSiteCitationCheck/1.0"
+          HOST = "https://scholar.google.com"
+
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          opener = build_opener(NoRedirect())
+
+          def stop(reason):
+              print(f"PROBE_RESULT: {reason}")
+              sys.exit(0)
+
+          def read_once(url, label, content_type, limit):
+              req = Request(url, headers={"User-Agent": AGENT, "Accept": content_type})
+              try:
+                  with opener.open(req, timeout=15) as response:
+                      if response.status != 200:
+                          stop(f"{label}: HTTP {response.status}; no further request")
+                      if response.headers.get_content_type() != content_type:
+                          stop(f"{label}: unexpected Content-Type; no further request")
+                      data = response.read(limit + 1)
+                      if not data or len(data) > limit:
+                          stop(f"{label}: empty or oversized response; no further request")
+                      return data
+              except HTTPError as error:
+                  redirect = urlsplit(error.headers.get("Location") or "")
+                  challenge = redirect.path.startswith("/sorry") or (redirect.hostname == "accounts.google.com")
+                  detail = " (verification or sign-in redirect; not followed)" if challenge else ""
+                  stop(f"{label}: HTTP {error.code}{detail}; no further request")
+              except (URLError, TimeoutError):
+                  stop(f"{label}: network error or timeout; no further request")
+
+          user_id = yaml.safe_load(Path("_data/socials.yml").read_text(encoding="utf-8"))["scholar_userid"]
+          if not re.fullmatch(r"[A-Za-z0-9_-]{12}", user_id):
+              stop("configured Scholar profile ID is invalid")
+          url = f"{HOST}/citations?user={user_id}"
+          policy = read_once(f"{HOST}/robots.txt", "robots.txt", "text/plain", 512000).decode("utf-8-sig")
+          if not re.search(r"(?im)^\s*Allow:\s*/citations\?user=\s*$", policy):
+              stop("robots.txt no longer explicitly allows this profile path; profile not requested")
+          if not Protego.parse(policy).can_fetch(url, AGENT):
+              stop("robots.txt disallows the profile; profile not requested")
+          print("Robots policy allows the exact public profile URL")
+          body = read_once(url, "public profile", "text/html", 1000000)
+          expected = displayed_ids(Path("_bibliography/papers.bib"), user_id)
+          with TemporaryDirectory() as tmp:
+              p = Path(tmp) / "scholar-profile.html"
+              p.write_bytes(body)
+              try:
+                  papers = read_pages([p], user_id)
+              except ValueError:
+                  stop("HTTP 200 did not contain a valid publication table for this profile")
+          found = len(expected & papers.keys())
+          status = "complete" if found == len(expected) else "incomplete; no pagination attempted"
+          print(f"PROBE_RESULT: HTTP 200; {found}/{len(expected)} displayed papers matched; {status}")
+          PY
