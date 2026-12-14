@@ -1,0 +1,250 @@
+/* Faculty homepage: align the portrait and office details to one narrow rail. */
+.faculty-home {
+  --home-rail: clamp(12rem, 20vw, 14rem);
+  --home-gap: clamp(2rem, 6vw, 5.5rem);
+  --home-serif: var(--acad-serif, var(--site-serif, Georgia, serif));
+  --home-rule: var(--acad-line, var(--site-line));
+  --home-ink: var(--acad-ink, var(--site-ink));
+  --home-muted: var(--acad-muted, var(--site-muted));
+}
+
+.faculty-home > .post-header,
+.faculty-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--home-rail);
+  column-gap: var(--home-gap);
+}
+
+.faculty-home > .post-header {
+  align-items: center;
+  padding-block: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.faculty-heading {
+  align-self: end;
+}
+
+.faculty-home > .post-header .post-title {
+  font: 500 clamp(2.45rem, 5.3vw, 4.5rem) / 1.15 var(--home-serif);
+  letter-spacing: -0.03em;
+  word-break: keep-all;
+}
+
+.faculty-home .post-title [lang="zh-CN"] {
+  color: inherit;
+  font-size: 0.73em;
+  letter-spacing: 0.04em;
+  margin-right: 0.15em;
+  vertical-align: 0.08em;
+}
+
+.faculty-role {
+  margin: 0.8rem 0 0;
+  font-size: clamp(1.05rem, 1.65vw, 1.3125rem);
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--site-banner-text);
+}
+
+.faculty-home > .post-header .desc {
+  align-self: start;
+  margin: 0.4rem 0 0;
+  font-size: clamp(0.96rem, 1.4vw, 1.125rem);
+  line-height: 1.65;
+  text-wrap: wrap;
+}
+
+.faculty-home .desc a:last-child {
+  display: inline-block;
+}
+
+.faculty-portrait {
+  grid-area: 1 / 2 / 3;
+}
+
+.faculty-portrait figure {
+  margin: 0;
+}
+
+.faculty-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgb(255 255 255 / 30%);
+  border-radius: 2px;
+}
+
+.faculty-lead {
+  margin: 0;
+  font: 400 clamp(1.35rem, 2.15vw, 1.875rem) / 1.4 var(--home-serif);
+  color: var(--home-ink);
+  letter-spacing: -0.012em;
+}
+
+.faculty-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0.65rem 0 0;
+}
+
+.post .faculty-links a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.5rem;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--acad-accent, var(--site-accent, var(--site-link))) !important;
+  text-underline-offset: 0.25em;
+}
+
+.faculty-bio {
+  margin-top: 1.25rem;
+}
+
+.faculty-bio p {
+  max-width: 72ch;
+  margin: 0;
+  line-height: 1.75;
+}
+
+.faculty-bio p + p {
+  margin-top: 0.85rem;
+}
+
+.faculty-contact {
+  align-self: start;
+  padding-top: 0.5rem;
+  border-top: 2px solid var(--site-link);
+}
+
+.faculty-contact h2 {
+  margin: 0.35rem 0 0.75rem;
+  font: 500 1.375rem / 1.35 var(--home-serif);
+}
+
+.faculty-contact address {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  font-style: normal;
+}
+
+.faculty-contact p {
+  color: var(--home-muted);
+  margin: 0;
+}
+
+.faculty-contact p:first-child {
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.faculty-contact [lang="zh-CN"] {
+  margin: 0.6rem 0 0.25rem;
+  word-break: keep-all;
+  color: var(--home-ink);
+}
+
+.faculty-home > article > h2 {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-block: clamp(2rem, 4vw, 3rem) 0;
+}
+
+.faculty-home > article > h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--home-rule);
+}
+
+.faculty-home > article > h2 a {
+  color: var(--home-ink) !important;
+  text-underline-offset: 0.15em;
+}
+
+.faculty-home > article > .publications {
+  margin-top: 0;
+}
+
+.faculty-home .news {
+  margin-top: 0.75rem;
+  padding-block: 0;
+  border-top: 0;
+}
+
+.faculty-home .news table {
+  margin: 0;
+}
+
+/* With a short first row the affiliation can use the full width on phones. */
+@media (max-width: 42rem) {
+  .faculty-home {
+    --home-rail: clamp(4.25rem, 23vw, 7rem);
+    --home-gap: 0.875rem;
+  }
+
+  .faculty-home > .post-header {
+    padding-block: 1.65rem 1.85rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .faculty-heading {
+    align-self: center;
+  }
+
+  .faculty-home > .post-header .post-title {
+    font-size: clamp(1.5rem, 7.6vw, 2.8rem);
+  }
+
+  .faculty-role {
+    margin-top: 0.45rem;
+    font-size: 1rem;
+  }
+
+  .faculty-portrait {
+    grid-row: 1;
+  }
+
+  .faculty-home > .post-header .desc {
+    grid-column: 1 / -1;
+    margin-top: 1rem;
+    text-wrap: pretty;
+  }
+
+  .faculty-intro {
+    display: block;
+  }
+
+  .faculty-links {
+    gap: 0 clamp(0.75rem, 3vw, 1.5rem);
+    margin: 0.4rem 0 1rem;
+  }
+
+  .post .faculty-links a {
+    font-size: 0.875rem;
+  }
+
+  .faculty-contact {
+    margin-top: 1.5rem;
+    padding: 0 0 0 1rem;
+    border: 0;
+    border-left: 2px solid var(--site-link);
+  }
+
+  .faculty-contact h2 {
+    margin-bottom: 0.25rem;
+    font-size: 1.2rem;
+  }
+
+  .faculty-home .news th {
+    white-space: normal;
+    width: 6.75rem !important;
+    padding-right: 0.75rem;
+  }
+}
