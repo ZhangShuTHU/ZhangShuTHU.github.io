@@ -1,19 +1,23 @@
 ---
-layout: about
+layout: faculty
 title: 关于/About
 permalink: /
-subtitle: Assistant Professor | <a href='http://www.3e.tsinghua.edu.cn/en/'>Institute of Energy, Environment and Economy</a>, <a href='https://www.tsinghua.edu.cn/en/'>Tsinghua University</a>
+name_zh: 张枢
+position: Assistant Professor
+research: >-
+  I study energy and climate policy, with a focus on energy system modeling and the water–energy–food nexus.
+subtitle: >-
+  <a href='https://www.3e.tsinghua.edu.cn/en/'>Institute of Energy, Environment and Economy</a>, <a href='https://www.tsinghua.edu.cn/en/'>Tsinghua University</a>
 
 profile:
-  align: right
   image: zhangshu.jpg
-  image_circular: false # crops the image to make it circular
+  image_alt: Shu Zhang 张枢
   more_info: >
-    <p>+86-10-62772759</p>
-    <p>北京市海淀区清华大学能科楼C203</p>
+    <p><a href="tel:+861062772759">+86-10-62772759</a></p>
+    <p lang="zh-CN">北京市海淀区清华大学 能科楼&nbsp;C203</p>
     <p>Room C203, Energy Sciences Buildings</p>
     <p>Tsinghua University</p>
-    <p>Beijing 100084, P.R.China</p>
+    <p>Beijing 100084, P.R. China</p>
 
 announcements:
   enabled: true # includes a list of news items
@@ -27,6 +31,6 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-I completed my undergraduate studies at Tsinghua University with a B.Eng. in Electrical Engineering (supervised by Prof. <a href='https://www.eea.tsinghua.edu.cn/en/faculties/cqkang.htm'>Chongqing Kang </a>) and a B. Econ. in Economics. I earned my Ph.D. in Management (supervised by Prof. <a href='http://www.3e.tsinghua.edu.cn/en/article/158'>Wenying Chen </a>) at Tsinghua University. From March 2022 to April 2023, I was a visiting research scholar at the International Institute for Applied Systems Analysis (IIASA) (supervised by Prof. <a href='https://iiasa.ac.at/staff/volker-krey'>Volker Krey </a>).
+I earned my Ph.D. in Management at Tsinghua University under the supervision of Prof. <a href="https://www.3e.tsinghua.edu.cn/en/article/158">Wenying Chen</a>. I also earned a B.Eng. in Electrical Engineering, supervised by Prof. <a href="https://www.eea.tsinghua.edu.cn/en/faculties/cqkang.htm">Chongqing Kang</a>, and a B.Econ. in Economics at Tsinghua.
 
-My research interests include energy system modeling, water-energy-food nexus as well as energy and climate policy analysis.
+From March 2022 to April 2023, I was a visiting research scholar at the International Institute for Applied Systems Analysis (IIASA), where my advisor was Prof. <a href="https://iiasa.ac.at/staff/volker-krey">Volker Krey</a>.

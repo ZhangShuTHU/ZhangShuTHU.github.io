@@ -1,0 +1,201 @@
+/* Site navigation and footer. Load after site.css and the academic palette. */
+body.fixed-top-nav {
+  /* Match the closed bar before progress-bar.js takes its first measurement. */
+  padding-top: 65px;
+}
+
+#navbar {
+  --global-hover-text-color: var(--site-banner-link);
+  --nav-rule: rgb(255 255 255 / 16%);
+  --nav-highlight: rgb(255 255 255 / 8%);
+  font-family: var(--acad-sans, inherit);
+  background: var(--site-banner);
+  padding: 10px 0;
+  border-bottom-color: var(--nav-rule);
+}
+
+#navbar .navbar-brand.title {
+  font-family: var(--acad-serif, serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.35;
+  padding-block: 0;
+}
+
+#navbar .navbar-brand.title .font-weight-bold {
+  font-weight: inherit;
+}
+
+/* Allow all seven profile links to share the space beside the mobile trigger. */
+#navbar .navbar-brand.social {
+  width: 19.25rem;
+  max-width: calc(100% - 50px);
+  margin-right: 6px;
+  gap: 0;
+  font-size: 1.125rem;
+}
+
+#navbar .social a {
+  flex: 1 1 0;
+  min-width: 0;
+  transition: none;
+}
+
+#navbar .social a:hover,
+#navbar #light-toggle {
+  transform: none;
+}
+
+#navbar :is(.navbar-toggler-main, #light-toggle, #search-toggle) {
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#navbar .icon-bar {
+  margin-inline: auto;
+  transition: none;
+}
+
+#navbar .icon-bar:last-child {
+  margin-bottom: 0;
+}
+
+#navbar .navbar-menu-list {
+  align-items: center;
+}
+
+#navbar .nav-item > .nav-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+#navbar .nav-item.active > .nav-link {
+  background: linear-gradient(var(--site-banner-link), var(--site-banner-link)) center bottom 2px / calc(100% - 24px) 2px no-repeat;
+  font-weight: 600;
+}
+
+#navbar #search-toggle .nav-link {
+  display: grid;
+  min-height: 44px;
+  place-items: center;
+  padding: 0;
+  font-size: 1rem;
+  background: none;
+}
+
+#navbar :is(a, button):hover {
+  background-color: var(--nav-highlight);
+}
+
+#navbar :is(a, button):focus-visible {
+  outline: 2px solid var(--site-banner-link);
+  outline-offset: -2px;
+  border-radius: 4px;
+}
+
+#navbar .dropdown-menu {
+  text-align: left;
+  padding: 5px;
+  border-color: var(--nav-rule);
+  border-radius: 6px;
+  font-size: 0.9375rem;
+}
+
+#navbar .dropdown-item {
+  min-height: 44px;
+  padding: 10px 14px;
+  line-height: 1.6;
+}
+
+#navbar .dropdown-item:active {
+  background: var(--nav-highlight);
+}
+
+#navbar .dropdown-divider {
+  display: none;
+}
+
+/* Keep the open menu out of progress-bar.js's measured navbar height. */
+@media (max-width: 991px) {
+  #navbar .navbar-collapse-main.show {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: min(100%, 22rem);
+    padding: 10px 14px max(10px, env(safe-area-inset-bottom));
+    max-height: calc(100vh - 65px);
+    max-height: calc(100dvh - 65px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--site-banner);
+    border-top: 1px solid var(--nav-rule);
+    box-shadow: 0 12px 24px var(--site-shadow);
+  }
+
+  #navbar .navbar-menu-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  #navbar .navbar-menu-list > li:has(> .nav-link) {
+    grid-column: 1 / -1;
+  }
+
+  #navbar .nav-item.active > .nav-link {
+    background: var(--nav-highlight);
+    box-shadow: inset 2px 0 var(--site-banner-link);
+  }
+
+  #navbar .dropdown-menu {
+    border: none;
+    margin: 0;
+    padding: 0 0 4px 1rem;
+  }
+
+  #navbar :is(#search-toggle, #light-toggle) {
+    width: 100%;
+    margin-top: 6px;
+    border-top: 1px solid var(--nav-rule);
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  #navbar .navbar-collapse-main.show {
+    width: 100%;
+  }
+}
+
+body:has(> footer.fixed-bottom) {
+  padding-bottom: 0;
+}
+
+footer.fixed-bottom {
+  position: static;
+  background: var(--acad-surface, var(--site-surface));
+  border-top: 1px solid var(--acad-line, var(--site-line));
+  padding-block: 24px max(24px, env(safe-area-inset-bottom));
+}
+
+footer.fixed-bottom .container {
+  padding: 0 20px;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--acad-muted, var(--site-muted));
+  text-wrap: balance;
+}
+
+footer.fixed-bottom a {
+  color: var(--acad-accent, var(--site-link));
+}
