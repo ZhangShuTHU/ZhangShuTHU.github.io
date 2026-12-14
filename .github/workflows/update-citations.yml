@@ -7,9 +7,15 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+concurrency:
+  group: scholar-citations-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   update-citations:
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
 
     steps:
@@ -28,7 +34,9 @@ jobs:
         run: |
           echo "🔧 Installing dependencies..."
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          # scholarly 1.7.11 imports bibtexparser.bibdatabase, removed in v2.
+          python -m pip install 'scholarly==1.7.11' 'bibtexparser==1.4.3' 'PyYAML>=6.0.2,<7'
+          python -c 'from scholarly import scholarly; from bibtexparser.bibdatabase import BibDatabase'
 
       - name: Save current citations.yml hash
         id: before
@@ -47,20 +55,13 @@ jobs:
         id: run_citation_update
         shell: bash
         run: |
-          set +e
-          echo "🚀 Running citation update script (single attempt)..."
-          start_time=$(date)
-          timeout 90 python bin/update_scholar_citations.py
-          status=$?
-          end_time=$(date)
-          if [ $status -eq 0 ]; then
-            echo "✅ Citation update succeeded (started at $start_time, ended at $end_time)."
-            echo "✅ Citation update succeeded." >> $GITHUB_STEP_SUMMARY
+          if timeout 90 python bin/update_scholar_citations.py; then
+            echo "Citation script completed; see file comparison below." >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "❌ Citation update script failed with exit code $status (started at $start_time, ended at $end_time)."
-            echo "❌ Citation update script failed with exit code $status." >> $GITHUB_STEP_SUMMARY
+            status=$?
+            echo "Citation update failed (exit $status); retained the last known counts." >> "$GITHUB_STEP_SUMMARY"
+            exit "$status"
           fi
-          set -e
 
       - name: Save new citations.yml hash
         id: after
@@ -93,10 +94,22 @@ jobs:
           echo "🔧 Git configured."
 
       - name: Commit and push if changed
+        id: push
+        env:
+          CITE_BRANCH: ${{ github.ref_name }}
         run: |
           git add _data/citations.yml
-          git diff --staged --quiet || (
-            echo "📤 Committing and pushing changes..."
-            git commit -m "Update Google Scholar citations"
-            git push
-          )
+          if git diff --staged --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Update Google Scholar citations"
+          git push origin "HEAD:refs/heads/$CITE_BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger the existing site deployment
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CITE_BRANCH: ${{ github.ref_name }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref "$CITE_BRANCH"
