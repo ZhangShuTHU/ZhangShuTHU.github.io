@@ -304,8 +304,13 @@
       {% if entry.inspirehep_id %}
         {% assign entry_has_inspirehep_badge = true %}
       {% endif %}
-      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_inspirehep_badge %}
+      {% assign crossref_doi = entry.doi | strip | downcase | remove_first: 'https://doi.org/' | remove_first: 'http://doi.org/' | remove_first: 'https://dx.doi.org/' | remove_first: 'http://dx.doi.org/' %}
+      {% assign crossref_count = site.data.crossref_citations.papers[crossref_doi] %}
+      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_inspirehep_badge or crossref_count != nil %}
         <div class="badges">
+          {% if crossref_count != nil %}
+            <span class="badge text-bg-secondary" title="Crossref snapshot updated {{ site.data.crossref_citations.metadata.last_updated | escape }}">Crossref citations: {{ crossref_count }}</span>
+          {% endif %}
           {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
             {% assign scholar_userid = site.data.socials.scholar_userid %}
             {% assign scholar_id = scholar_userid | append: ':' | append: entry.google_scholar_id %}
@@ -317,11 +322,12 @@
             <a
               href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ scholar_userid }}&citation_for_view={{ scholar_userid }}:{{ entry.google_scholar_id }}"
               aria-label="Google Scholar link"
+              title="Google Scholar snapshot from {{ site.data.citations.metadata.last_updated | escape }}"
               role="button"
             >
               <img
-                src="https://img.shields.io/badge/scholar-{% if citation_count %}{{ citation_count }}{% else %}{% google_scholar_citations scholar_userid entry.google_scholar_id %}{% endif %}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{% if citation_count %}{{ citation_count }}{% else %}{% google_scholar_citations scholar_userid entry.google_scholar_id %}{% endif %} Google Scholar citations"
+                src="https://img.shields.io/badge/scholar-{% if citation_count != nil %}{{ citation_count }}{% else %}profile{% endif %}-4285F4?logo=googlescholar&labelColor=beige"
+                alt="{% if citation_count != nil %}{{ citation_count }}{% else %}profile{% endif %} Google Scholar citations"
               >
             </a>
           {% endif %}

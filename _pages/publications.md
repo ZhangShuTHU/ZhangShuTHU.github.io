@@ -7,7 +7,7 @@ nav: true
 nav_order: 1
 ---
 
-An up-to-date list is available on my [Google scholar profile](https://scholar.google.com/citations?user=3dCECpgAAAAJ).
+See my [Google Scholar profile](https://scholar.google.com/citations?user=3dCECpgAAAAJ) for the latest Google Scholar counts. Badges labelled **Crossref** are refreshed automatically and use a different citation index. Google Scholar badges on this page show the last saved snapshot.
 
 <!-- _pages/publications.md -->
 

@@ -1,0 +1,119 @@
+name: Update Crossref Citations
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Daily at midnight
+  workflow_dispatch:
+  # Verify updater changes immediately when they land on the production branch.
+  push:
+    paths:
+      - '.github/workflows/update-crossref-citations.yml'
+      - 'bin/update_crossref_citations.py'
+      - '_bibliography/papers.bib'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: crossref-citations-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-citations:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      # See CUSTOMIZE.md for details on how to set up PAT for triggering subsequent workflows
+      #        with:
+      #          token: ${{ secrets.PAT }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          echo "🔧 Installing dependencies..."
+          python -m pip install --upgrade pip
+          python -m pip install 'bibtexparser==1.4.3' 'PyYAML>=6.0.2,<7'
+
+      - name: Save current crossref_citations.yml hash
+        id: before
+        run: |
+          echo "📦 Checking existing crossref_citations.yml hash..."
+          if [ -f _data/crossref_citations.yml ]; then
+            sha_before=$(sha256sum _data/crossref_citations.yml | awk '{print $1}')
+            echo "sha_before=$sha_before" >> $GITHUB_OUTPUT
+            echo "📝 SHA before: $sha_before"
+          else
+            echo "sha_before=none" >> $GITHUB_OUTPUT
+            echo "📝 No existing crossref_citations.yml file found."
+          fi
+
+      - name: Run citation update script
+        id: run_citation_update
+        shell: bash
+        run: |
+          if timeout 180 python bin/update_crossref_citations.py --write; then
+            echo "Citation script completed; see file comparison below." >> "$GITHUB_STEP_SUMMARY"
+          else
+            status=$?
+            echo "Citation update failed (exit $status); retained the last known counts." >> "$GITHUB_STEP_SUMMARY"
+            exit "$status"
+          fi
+
+      - name: Save new crossref_citations.yml hash
+        id: after
+        run: |
+          echo "🔍 Checking updated crossref_citations.yml hash..."
+          if [ -f _data/crossref_citations.yml ]; then
+            sha_after=$(sha256sum _data/crossref_citations.yml | awk '{print $1}')
+            echo "sha_after=$sha_after" >> $GITHUB_OUTPUT
+            echo "📝 SHA after: $sha_after"
+          else
+            echo "sha_after=none" >> $GITHUB_OUTPUT
+            echo "📝 crossref_citations.yml was not created or is missing."
+          fi
+
+      - name: Report crossref_citations.yml change in summary
+        run: |
+          echo "📋 Comparing citation file hashes..."
+          if [ "${{ steps.before.outputs.sha_before }}" != "${{ steps.after.outputs.sha_after }}" ]; then
+            echo "✅ _data/crossref_citations.yml was updated."
+            echo "✅ _data/crossref_citations.yml was updated." >> $GITHUB_STEP_SUMMARY
+          else
+            echo "ℹ️ _data/crossref_citations.yml was not changed."
+            echo "ℹ️ _data/crossref_citations.yml was not changed." >> $GITHUB_STEP_SUMMARY
+          fi
+
+      - name: Configure Git
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          echo "🔧 Git configured."
+
+      - name: Commit and push if changed
+        id: push
+        env:
+          CITE_BRANCH: ${{ github.ref_name }}
+        run: |
+          git add _data/crossref_citations.yml
+          if git diff --staged --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Update Crossref citations"
+          git push origin "HEAD:refs/heads/$CITE_BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger the existing site deployment
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CITE_BRANCH: ${{ github.ref_name }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref "$CITE_BRANCH"

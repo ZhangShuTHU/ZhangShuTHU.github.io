@@ -1,14 +1,7 @@
 name: Update Google Scholar Citations
 
 on:
-  schedule:
-    - cron: "0 0 * * *" # Daily at midnight
   workflow_dispatch:
-  # Verify updater changes immediately when they land on the production branch.
-  push:
-    paths:
-      - '.github/workflows/update-citations.yml'
-      - 'bin/update_scholar_citations.py'
 
 permissions:
   contents: write
