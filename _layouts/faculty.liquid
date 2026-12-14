@@ -4,6 +4,7 @@ layout: default
 <div class="post faculty-home">
   <header class="post-header">
     <div class="faculty-heading">
+      <p class="faculty-role">{{ page.position }}</p>
       <h1 class="post-title">
         {% if site.title == 'blank' %}
           {% if page.name_zh %}
@@ -16,37 +17,36 @@ layout: default
           {{ site.title }}
         {% endif %}
       </h1>
-      <p class="faculty-role">{{ page.position }}</p>
     </div>
     <p class="desc">{{ page.subtitle }}</p>
+    <div class="faculty-copy faculty-hero-lead">
+      <p class="faculty-lead">{{ page.research }}</p>
+      <nav class="faculty-links" aria-label="Academic profile">
+        <a href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a href="{{ '/projects/' | relative_url }}">Research projects</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+      </nav>
+    </div>
     {% if page.profile.image %}
       <div class="faculty-portrait">
         {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
         {%
           include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800"
-          sizes="(max-width: 42rem) 24vw, (max-width: 60rem) 12rem, 14rem" cache_bust=true
+          sizes="(max-width: 42rem) 29vw, (max-width: 75rem) 25vw, 18rem" cache_bust=true
         %}
       </div>
     {% endif %}
   </header>
 
   <article>
-    <div class="faculty-intro">
-      <div class="faculty-copy">
-        <p class="faculty-lead">{{ page.research }}</p>
-        <nav class="faculty-links" aria-label="Academic profile">
-          <a href="{{ '/publications/' | relative_url }}">Publications</a>
-          <a href="{{ '/projects/' | relative_url }}">Research projects</a>
-          <a href="{{ '/cv/' | relative_url }}">CV</a>
-        </nav>
-      </div>
-      {% if page.profile.more_info %}
+    {% if page.profile.more_info %}
+      <div class="faculty-intro">
         <aside class="faculty-contact" aria-labelledby="office-heading">
           <h2 id="office-heading">Office</h2>
           <address>{{ page.profile.more_info }}</address>
         </aside>
-      {% endif %}
-    </div>
+      </div>
+    {% endif %}
 
     {% if page.selected_papers %}
       <h2><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>

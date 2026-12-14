@@ -1,0 +1,63 @@
+/* An ink-blue reading surface; the violet and cyan light stays near the portrait.
+   Shared composition handles all geometry, including the mobile crop of the linework. */
+html[data-theme="dark"] {
+  --site-reading: #101421;
+  --site-raised: #171e31;
+  --site-surface: #202940;
+  --site-ink: #edf0fb;
+  --site-muted: #bbc5dd;
+  --site-line: #36405b;
+  --site-accent: #c2b8ff;
+  --site-teal: #89dfec;
+  --site-shadow: rgb(4 7 20 / 34%);
+
+  --site-banner: #10162b;
+  --site-banner-end: #302b60;
+  --site-banner-glow: rgb(50 166 196 / 26%);
+  --site-banner-text: #f7f8ff;
+  --site-banner-muted: #d7def5;
+  --site-banner-link: #9debf4;
+
+  --faculty-hero-bg:
+    radial-gradient(ellipse 42% 98% at 86% 24%, rgb(51 194 214 / 42%), transparent 81%),
+    radial-gradient(ellipse 46% 93% at 76% 110%, rgb(123 87 226 / 56%), transparent 85%),
+    linear-gradient(112deg, #10182e 5%, #19234a 50%, #29285b 78%, #1b2044);
+  --faculty-hero-ink: var(--site-banner-text);
+  --faculty-hero-muted: var(--site-banner-muted);
+  --faculty-hero-accent: var(--site-banner-link);
+  --faculty-hero-line: rgb(207 232 255 / 31%);
+  --faculty-hero-action: #a2ecf1;
+  --faculty-hero-action-hover: #d4fbff;
+  --faculty-hero-action-ink: #10233b;
+  --faculty-portrait-frame: rgb(225 238 255 / 60%);
+  --faculty-portrait-shadow: 0 24px 50px rgb(5 10 35 / 33%), 0 6px 16px rgb(8 16 44 / 22%);
+  --faculty-hero-art-opacity: 0.19;
+}
+
+html[data-theme="dark"] #navbar {
+  --nav-rule: rgb(193 217 255 / 18%);
+  --nav-highlight: rgb(157 235 244 / 9%);
+}
+
+/* Keep the shorter inner-page mastheads in the same family without the portrait's spotlight. */
+html[data-theme="dark"] .post:not(.faculty-home) > .post-header::before {
+  background:
+    radial-gradient(ellipse 46% 118% at 90% 55%, var(--site-banner-glow), transparent 83%),
+    linear-gradient(111deg, var(--site-banner), var(--site-banner-end));
+}
+
+/* Search and icon controls need a clearer boundary than editorial hairlines. */
+html[data-theme="dark"] .post input#bibsearch,
+html[data-theme="dark"] .publications .links {
+  --acad-line: #637495;
+}
+
+/* On phones the affiliation spans both columns. Keep the cyan light above it. */
+@media (max-width: 42rem) {
+  html[data-theme="dark"] {
+    --faculty-hero-bg:
+      radial-gradient(ellipse 51% 42% at 88% 14%, rgb(51 194 214 / 46%), transparent 80%),
+      radial-gradient(ellipse 61% 66% at 86% 110%, rgb(123 87 226 / 48%), transparent 92%), linear-gradient(118deg, #10182e, #19234a 60%, #282757);
+    --faculty-hero-art-opacity: 0.15;
+  }
+}

@@ -1,0 +1,55 @@
+/* Daylight: the original forest-green masthead with a wider pool of sunlight.
+   No data-theme attribute is also the no-script and first-paint fallback. */
+html:root:not([data-theme="dark"]) {
+  --site-reading: #fdfefb;
+  --site-raised: #fff;
+  --site-surface: #eef5ee;
+  --site-ink: #172f27;
+  --site-muted: #4a6357;
+  --site-line: #d2e2d7;
+  --site-accent: #116541;
+  --site-teal: #006547;
+  --site-shadow: rgb(9 48 32 / 10%);
+
+  --site-banner: #10392b;
+  --site-banner-end: #245539;
+  --site-banner-glow: rgb(152 212 107 / 32%);
+  --site-banner-text: #fcfff8;
+  --site-banner-muted: #deeee4;
+  --site-banner-link: #a5e9b4;
+
+  --faculty-hero-bg:
+    radial-gradient(ellipse 32% 90% at 87% 21%, rgb(201 232 139 / 56%), transparent 85%),
+    radial-gradient(ellipse 50% 102% at 79% 74%, rgb(44 162 107 / 60%), transparent 88%),
+    linear-gradient(112deg, #0e3026, var(--site-banner) 44%, var(--site-banner-end) 78%, #306643);
+  --faculty-hero-ink: var(--site-banner-text);
+  --faculty-hero-muted: var(--site-banner-muted);
+  --faculty-hero-accent: var(--site-banner-link);
+  --faculty-hero-line: rgb(221 248 214 / 33%);
+  --faculty-hero-action: #d0efc3;
+  --faculty-hero-action-hover: #efffe3;
+  --faculty-hero-action-ink: #103d2b;
+  --faculty-portrait-frame: rgb(248 255 229 / 66%);
+  --faculty-portrait-shadow: 0 24px 56px rgb(4 39 25 / 29%), 0 5px 16px rgb(4 39 25 / 16%);
+  --faculty-hero-art-opacity: 0.2;
+}
+
+html:root:not([data-theme="dark"]) #navbar {
+  --nav-rule: rgb(214 244 209 / 18%);
+  --nav-highlight: rgb(213 242 194 / 9%);
+}
+
+html:root:not([data-theme="dark"]) .post:not(.faculty-home) > .post-header::before {
+  background:
+    radial-gradient(ellipse 47% 115% at 90% 52%, var(--site-banner-glow), transparent 83%),
+    linear-gradient(110deg, var(--site-banner), var(--site-banner-end));
+}
+
+/* The white type spans the full narrow view, so keep the brighter light by the portrait. */
+@media (max-width: 42rem) {
+  html:root:not([data-theme="dark"]) {
+    --faculty-hero-bg:
+      radial-gradient(ellipse 55% 43% at 93% 15%, rgb(178 228 131 / 50%), transparent 80%),
+      radial-gradient(ellipse 64% 74% at 94% 60%, rgb(45 150 97 / 27%), transparent 94%), linear-gradient(118deg, #093629, #104230 63%, #185037);
+  }
+}
