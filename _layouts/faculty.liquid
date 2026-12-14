@@ -1,84 +1,65 @@
 ---
 layout: default
 ---
-<div class="post faculty-home">
-  <header class="post-header">
-    <div class="faculty-heading">
-      <p class="faculty-role">{{ page.position }}</p>
+<div class="post faculty-home research-home" id="profile">
+  <div class="post-header">
+    <div class="research-profile">
+      <p class="research-position">{{ page.position | escape }}</p>
       <h1 class="post-title">
         {% if site.title == 'blank' %}
-          {% if page.name_zh %}
-            <span lang="zh-CN">{{ page.name_zh }}</span>
-          {% endif %}
           {{ site.first_name | remove_first: page.name_zh | strip }}
           {{ site.middle_name }}
           {{ site.last_name }}
+          {% if page.name_zh -%}
+            <span lang="zh-CN">{{ page.name_zh | escape }}</span>
+          {%- endif %}
         {% else %}
           {{ site.title }}
         {% endif %}
       </h1>
+      <p class="research-affiliation">{{ page.subtitle }}</p>
     </div>
-    <p class="desc">{{ page.subtitle }}</p>
-    <div class="faculty-copy faculty-hero-lead">
-      <p class="faculty-lead">{{ page.research }}</p>
-      <nav class="faculty-links" aria-label="Academic profile">
-        <a href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a href="{{ '/projects/' | relative_url }}">Research projects</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
-      </nav>
+    <div class="research-claim">
+      <h2>{{ page.research | escape }}</h2>
     </div>
-    {% if page.profile.image %}
-      <div class="faculty-portrait">
-        {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
-        {%
-          include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800"
-          sizes="(max-width: 42rem) 29vw, (max-width: 75rem) 25vw, 18rem" cache_bust=true
-        %}
-      </div>
-    {% endif %}
-  </header>
-
+    <div class="faculty-portrait">
+      {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
+      {% include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800" sizes="(max-width: 42rem) 27vw, (max-width: 75rem) 23vw, 17rem" cache_bust=true %}
+    </div>
+    {% include journal-lenses.liquid %}
+  </div>
   <article>
-    {% if page.profile.more_info %}
-      <div class="faculty-intro">
-        <aside class="faculty-contact" aria-labelledby="office-heading">
-          <h2 id="office-heading">Office</h2>
-          <address>{{ page.profile.more_info }}</address>
-        </aside>
+    {% include journal.liquid %}
+    <div class="academic-life">
+      <section aria-labelledby="home-about" class="home-about" id="about">
+        <h2 id="home-about">Biography</h2>
+        <div class="faculty-bio">{{ content }}</div>
+        <div class="academic-directory">
+          <a href="{{ '/cv/' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
+          <a href="{{ '/projects/' | relative_url }}">Research projects <span aria-hidden="true">↗</span></a>
+          <a href="{{ '/repositories/' | relative_url }}">Research code &amp; data <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section aria-labelledby="home-news" class="home-news">
+        <h2 id="home-news">News</h2>
+        {% include news.liquid limit=true %}
+        <a class="home-news-more" href="{{ '/news/' | relative_url }}">All news <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <section aria-labelledby="contact-heading" class="research-contact" id="contact">
+      <div class="research-contact-overview">
+        <h2 id="contact-heading">Contact</h2>
+        <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
       </div>
-    {% endif %}
-
-    {% if page.selected_papers %}
-      <h2><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>
-      {% include selected_papers.liquid %}
-    {% endif %}
-
-    <h2>Biography</h2>
-    <div class="faculty-bio">{{ content }}</div>
-
-    {% if page.announcements and page.announcements.enabled %}
-      <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
-
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2><a href="{{ '/blog/' | relative_url }}">Latest posts</a></h2>
-      {% include latest_posts.liquid %}
-    {% endif %}
-
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
-    {% endif %}
-
-    {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
-      {% if site.plugins contains 'al_newsletter' %}
-        {% include plugins/al_newsletter_form_center_margin.liquid %}
-      {% else %}
-        {% include newsletter.liquid center=true %}
-      {% endif %}
-    {% endif %}
+      <address>{{ page.profile.more_info }}</address>
+      <nav aria-label="Research profiles" class="contact-profiles">
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid | url_encode }}">Google Scholar</a>
+        <a href="https://orcid.org/{{ site.data.socials.orcid_id | url_encode }}">ORCID</a>
+        <a href="https://www.researchgate.net/profile/{{ site.data.socials.research_gate_profile | url_encode }}/">ResearchGate</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId={{ site.data.socials.scopus_id | url_encode }}">Scopus</a>
+        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username | url_encode }}/">LinkedIn</a>
+        <a href="weixin://dl/chat?{{ site.data.socials.wechat_username | url_encode }}">WeChat</a>
+      </nav>
+    </section>
   </article>
 </div>

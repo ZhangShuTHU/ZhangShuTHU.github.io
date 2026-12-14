@@ -1,0 +1,40 @@
+---
+---
+{% capture metadata %}
+  <p class="issue-venue">
+    {{ entry.journal | escape }}
+    <span aria-hidden="true"> / </span>
+    <time datetime="{{ entry.year }}">{{ entry.year }}</time>
+  </p>
+{% endcapture %}
+{% capture paper_link -%}
+  <a id="{{ key | escape }}" href="{{ entry.html | escape }}">
+    {{- entry.title | escape }}
+    <span aria-hidden="true">↗</span>
+  </a>
+{%- endcapture %}
+{% if key == page.journal.lead %}
+  <div class="issue-cover-copy">
+    <div>
+      {{ metadata }}
+      <h4 id="journal-question">{{ paper_link }}</h4>
+    </div>
+    <p class="issue-paper-finding">{{ page.journal.finding | escape }}</p>
+  </div>
+{% else %}
+  {% assign brief = page.journal.related | where: 'key', key | first %}
+  <article class="issue-paper">
+    <div class="issue-figure-block">
+      <figure class="issue-mini issue-academic-plate">{% include journal-mini-art.liquid study=brief %}</figure>
+      <p class="issue-figure-source">
+        Data:
+        <a href="{{ brief.source | escape }}">{{ brief.source_note | escape }}</a>
+      </p>
+    </div>
+    <div class="issue-paper-text">
+      {{ metadata }}
+      <h4>{{ paper_link }}</h4>
+      <p class="issue-paper-finding">{{ brief.finding | escape }}</p>
+    </div>
+  </article>
+{% endif %}

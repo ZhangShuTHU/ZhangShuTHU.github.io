@@ -1,0 +1,92 @@
+{% case include.study.chart %}
+  {% when 'china-times' %}
+    <svg aria-label="{{ include.study.chart_alt | escape }}" class="ja" height="320" role="img" viewBox="0 0 600 320" width="600">
+      <title>In modeled China TIMES pathways for 2050, renewables provide about 90% of electricity generated and 60% of primary energy consumed. A separate final energy metric, electrification, reaches 30% in 2035 and nearly 60% in 2050.</title>
+      <path class="a-rule" d="M34 62L566 62"></path><text class="a-title" x="34" y="43">China TIMES pathways</text><text class="a-scale" text-anchor="end" x="566" y="43">Modeled shares (%)</text>
+      <path class="a-grid" d="M300 85L300 294"></path>
+      <text class="a-panel" x="34" y="87">A Renewables</text>
+      <text class="a-note" x="34" y="120">2050 · share of each total</text>
+      <path class="a-rule" d="M34 275L220 275"></path><path class="a-grid" d="M34 134L34 275"></path><path class="a-rule" d="M34 275L34 281"></path><text class="a-scale" text-anchor="middle" x="34" y="303">0</text><path class="a-grid" d="M127 134L127 275"></path><path class="a-rule" d="M127 275L127 281"></path><text class="a-scale" text-anchor="middle" x="127" y="303">50</text><path class="a-grid" d="M220 134L220 275"></path><path class="a-rule" d="M220 275L220 281"></path><text class="a-scale" text-anchor="middle" x="220" y="303">100</text>
+      <text class="a-label" x="34" y="153">Electricity generation</text>
+      <rect class="a-track" height="16" width="186" x="34" y="178"></rect>
+      <rect class="a-bar a-b" height="16" width="167.4" x="34" y="178"></rect><rect aria-hidden="true" class="motion-outcome-edge" height="16" width="167.4" x="34" y="178"></rect>
+      <text class="a-number a-b" text-anchor="end" x="277" y="189">≈90%</text>
+      <text class="a-label" x="34" y="220">Primary energy use</text>
+      <rect class="a-track" height="16" width="186" x="34" y="239"></rect>
+      <rect class="a-bar a-b" height="16" width="111.6" x="34" y="239"></rect><rect aria-hidden="true" class="motion-outcome-edge" height="16" width="111.6" x="34" y="239"></rect>
+      <text class="a-number a-b" text-anchor="end" x="277" y="250">≈60%</text>
+      <text class="a-panel" x="322" y="87">B Electrification</text>
+      <text class="a-note" x="322" y="120">Share of final energy</text>
+      <path class="a-rule" d="M322 275L508 275"></path><path class="a-grid" d="M322 134L322 275"></path><path class="a-rule" d="M322 275L322 281"></path><text class="a-scale" text-anchor="middle" x="322" y="303">0</text><path class="a-grid" d="M415 134L415 275"></path><path class="a-rule" d="M415 275L415 281"></path><text class="a-scale" text-anchor="middle" x="415" y="303">50</text><path class="a-grid" d="M508 134L508 275"></path><path class="a-rule" d="M508 275L508 281"></path><text class="a-scale" text-anchor="middle" x="508" y="303">100</text>
+      <text class="a-label" x="322" y="153">2035</text>
+      <rect class="a-track" height="16" width="186" x="322" y="178"></rect>
+      <rect class="a-bar a-v" height="16" width="55.8" x="322" y="178"></rect><rect aria-hidden="true" class="motion-outcome-edge" height="16" width="55.8" x="322" y="178"></rect>
+      <text class="a-number a-v" text-anchor="end" x="565" y="189">30%</text>
+      <text class="a-label" x="322" y="220">2050</text>
+      <rect class="a-track" height="16" width="186" x="322" y="239"></rect>
+      <rect class="a-bar a-v" height="16" width="111.6" x="322" y="239"></rect><rect aria-hidden="true" class="motion-outcome-edge" height="16" width="111.6" x="322" y="239"></rect>
+      <text class="a-number a-v" text-anchor="end" x="565" y="250">≈60%</text>
+    </svg>
+  {% when 'uncertainty' %}
+    <svg aria-label="{{ include.study.chart_alt | escape }}" class="ja" height="320" role="img" viewBox="0 0 600 320" width="600">
+      <title>Under a modeled 2025 emissions peak, the study reports 55% electrification in 2050, range 45–62%, and 59% renewables in primary energy supply, range 47–78%. These are reported scenario ranges rather than confidence intervals.</title>
+      <path class="a-rule" d="M34 62L566 62"></path><text class="a-title" x="34" y="43">PEAK25 · 2025 emissions peak</text><text class="a-scale" text-anchor="end" x="566" y="43">2050 · %</text>
+      <path class="a-rule" d="M42 275L556 275"></path><path class="a-grid" d="M42 80L42 275"></path><path class="a-rule" d="M42 275L42 281"></path><text class="a-scale" text-anchor="middle" x="42" y="303">0</text><path class="a-grid" d="M170.5 80L170.5 275"></path><path class="a-rule" d="M170.5 275L170.5 281"></path><text class="a-scale" text-anchor="middle" x="170.5" y="303">25</text><path class="a-grid" d="M299 80L299 275"></path><path class="a-rule" d="M299 275L299 281"></path><text class="a-scale" text-anchor="middle" x="299" y="303">50</text><path class="a-grid" d="M427.5 80L427.5 275"></path><path class="a-rule" d="M427.5 275L427.5 281"></path><text class="a-scale" text-anchor="middle" x="427.5" y="303">75</text><path class="a-grid" d="M556 80L556 275"></path><path class="a-rule" d="M556 275L556 281"></path><text class="a-scale" text-anchor="middle" x="556" y="303">100</text>
+      <text class="a-label" x="42" y="98">Electricity in final energy</text>
+      <text class="a-number a-b" text-anchor="end" x="556" y="98">55% · 45–62%</text>
+      <path class="a-grid" d="M42 140L556 140"></path>
+      <g class="a-b"><rect class="a-band" height="16" width="87.38" x="273.3" y="132"></rect><path aria-hidden="true" class="motion-range-halo" d="M273.3 140L360.68 140"></path><path class="a-bracket" d="M273.3 140L360.68 140"></path><path aria-hidden="true" class="motion-range-halo" d="M273.3 130L273.3 150"></path><path class="a-bracket" d="M273.3 130L273.3 150"></path><path aria-hidden="true" class="motion-range-halo" d="M360.68 130L360.68 150"></path><path class="a-bracket" d="M360.68 130L360.68 150"></path><circle class="a-dot" cx="324.7" cy="140" r="7"></circle></g>
+      <text class="a-label" x="42" y="201">Renewables in primary supply</text>
+      <text class="a-number a-v" text-anchor="end" x="556" y="201">59% · 47–78%</text>
+      <path class="a-grid" d="M42 243L556 243"></path>
+      <g class="a-v"><rect class="a-band" height="16" width="159.34" x="283.58" y="235"></rect><path aria-hidden="true" class="motion-range-halo" d="M283.58 243L442.92 243"></path><path class="a-bracket" d="M283.58 243L442.92 243"></path><path aria-hidden="true" class="motion-range-halo" d="M283.58 233L283.58 253"></path><path class="a-bracket" d="M283.58 233L283.58 253"></path><path aria-hidden="true" class="motion-range-halo" d="M442.92 233L442.92 253"></path><path class="a-bracket" d="M442.92 233L442.92 253"></path><circle class="a-dot" cx="345.26" cy="243" r="7"></circle></g>
+    </svg>
+  {% when 'wef' %}
+    <svg aria-label="{{ include.study.chart_alt | escape }}" class="ja" height="320" role="img" viewBox="0 0 600 320" width="600">
+      <title>Modeled power-sector water withdrawals in China in 2035. CN60E starts mitigation in 2025; its high-end case is 25–30 gigatonnes per year. CN60 starts in 2030; its low-end case is 55–65 gigatonnes per year. These bands describe the cases reported, not confidence intervals.</title>
+      <path class="a-rule" d="M34 62L566 62"></path><text class="a-title" x="34" y="43">Power-sector withdrawals</text><text class="a-scale" text-anchor="end" x="566" y="43">2035 · Gt/year</text>
+      <path class="a-rule" d="M42 275L556 275"></path><path class="a-grid" d="M42 80L42 275"></path><path class="a-rule" d="M42 275L42 281"></path><text class="a-scale" text-anchor="middle" x="42" y="303">0</text><path class="a-grid" d="M170.5 80L170.5 275"></path><path class="a-rule" d="M170.5 275L170.5 281"></path><text class="a-scale" text-anchor="middle" x="170.5" y="303">20</text><path class="a-grid" d="M299 80L299 275"></path><path class="a-rule" d="M299 275L299 281"></path><text class="a-scale" text-anchor="middle" x="299" y="303">40</text><path class="a-grid" d="M427.5 80L427.5 275"></path><path class="a-rule" d="M427.5 275L427.5 281"></path><text class="a-scale" text-anchor="middle" x="427.5" y="303">60</text><path class="a-grid" d="M556 80L556 275"></path><path class="a-rule" d="M556 275L556 281"></path><text class="a-scale" text-anchor="middle" x="556" y="303">80</text>
+      <text class="a-note" x="42" y="108">CN60E · 2025 start</text>
+      <text class="a-number a-b" text-anchor="end" x="556" y="108">25–30 · High end</text>
+      <path class="a-grid" d="M42 135L556 135"></path>
+      <g class="a-b"><rect class="a-band" height="16" width="32.125" x="202.625" y="127"></rect><path class="a-bracket" d="M202.625 135L234.75 135"></path><path class="a-bracket" d="M202.625 125L202.625 145"></path><path class="a-bracket" d="M234.75 125L234.75 145"></path></g>
+      <text class="a-note" x="42" y="201">CN60 · 2030 start</text>
+      <text class="a-number a-v" text-anchor="end" x="556" y="201">55–65 · Low end</text>
+      <path class="a-grid" d="M42 228L556 228"></path>
+      <g class="a-v"><rect class="a-band" height="16" width="64.25" x="395.375" y="220"></rect><path class="a-bracket" d="M395.375 228L459.625 228"></path><path class="a-bracket" d="M395.375 218L395.375 238"></path><path class="a-bracket" d="M459.625 218L459.625 238"></path></g>
+      <path class="a-dashed" d="M234.75 147L234.75 254"></path>
+      <path class="a-dashed" d="M395.375 254L395.375 241"></path>
+      <path aria-hidden="true" class="motion-gap-line" d="M234.75 254L395.375 254"></path><path class="a-measure" d="M234.75 254L395.375 254"></path>
+      <path aria-hidden="true" class="motion-gap-line" d="M234.75 250L234.75 258"></path><path class="a-measure" d="M234.75 250L234.75 258"></path>
+      <path aria-hidden="true" class="motion-gap-line" d="M395.375 250L395.375 258"></path><path class="a-measure" d="M395.375 250L395.375 258"></path>
+      <text class="a-scale motion-gap-label" text-anchor="middle" x="315.062" y="246">25 Gt/year gap</text>
+    </svg>
+  {% when 'sdg' %}
+    <svg aria-label="{{ include.study.chart_alt | escape }}" class="ja" height="320" role="img" viewBox="0 0 600 320" width="600">
+      <title>Premature deaths attributable to air pollution in China, millions per year. The historical 2020 estimate is 1.4. Modeled 2050 net-zero results are 1.8 under existing pollution controls (CN60) and 0.7 under stronger controls (CN60–SDG).</title>
+      <path class="a-rule" d="M34 62L566 62"></path><text class="a-title" x="34" y="43">Air pollution mortality</text><text class="a-scale" text-anchor="end" x="566" y="43">Million/year</text>
+      <defs><pattern height="9" id="jp-sdg-historical" patterntransform="rotate(38)" patternUnits="userSpaceOnUse" width="9"><path class="a-hatch" d="M0 0V9"></path></pattern></defs>
+      <path class="a-rule" d="M70 240L556 240"></path>
+      <text class="a-scale" text-anchor="end" x="57" y="246">0</text>
+      <path class="a-grid" d="M70 175L556 175"></path>
+      <text class="a-scale" text-anchor="end" x="57" y="181">1</text>
+      <path class="a-grid" d="M70 110L556 110"></path>
+      <text class="a-scale" text-anchor="end" x="57" y="116">2</text>
+      <rect class="a-bar a-muted" height="91" width="82" x="101" y="149"></rect>
+      <text class="a-number a-muted" text-anchor="middle" x="142" y="140">1.4</text>
+      <text class="a-label" text-anchor="middle" x="142" y="265">Historical</text>
+      <rect class="a-stripe" fill="url(#jp-sdg-historical)" height="91" width="82" x="101" y="149"></rect>
+      <rect class="a-bar a-v" height="117" width="82" x="272" y="123"></rect><rect aria-hidden="true" class="motion-projection-edge" height="117" width="82" x="272" y="123"></rect>
+      <text class="a-number a-v" text-anchor="middle" x="313" y="114">1.8</text>
+      <text class="a-label" text-anchor="middle" x="313" y="265">CN60</text>
+      <rect class="a-bar a-b" height="45.5" width="82" x="443" y="194.5"></rect><rect aria-hidden="true" class="motion-projection-edge" height="45.5" width="82" x="443" y="194.5"></rect>
+      <text class="a-number a-b" text-anchor="middle" x="484" y="185.5">0.7</text>
+      <text class="a-label" text-anchor="middle" x="484" y="265">CN60–SDG</text>
+      <path class="a-dashed" d="M225 89L225 285"></path>
+      <path class="a-rule" d="M261 277L535 277"></path>
+      <text class="a-note" text-anchor="middle" x="142" y="301">2020 estimate</text>
+      <text class="a-note" text-anchor="middle" x="398.5" y="79">2050 projections</text>
+      <text class="a-note" text-anchor="middle" x="313" y="301">Existing rules</text>
+      <text class="a-note" text-anchor="middle" x="484" y="301">Stricter rules</text>
+    </svg>
+{% endcase %}

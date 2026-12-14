@@ -1,0 +1,495 @@
+/* Publication archive: publication-specific tokens, reading controls, and one deliberate reveal. */
+.faculty-archive {
+  --archive-ink: var(--acad-ink, var(--site-ink));
+  --archive-muted: var(--acad-muted, var(--site-muted));
+  --archive-line: var(--acad-line, var(--site-line));
+  --archive-teal: var(--acad-teal, var(--site-link));
+  --archive-surface: var(--acad-surface, var(--site-surface));
+  --archive-raised: var(--acad-raised, var(--site-reading));
+  --archive-serif: var(--acad-serif, Georgia, "Times New Roman", serif);
+}
+
+.faculty-archive [hidden] {
+  display: none !important;
+}
+
+.archive-masthead {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 1.5rem;
+  padding-block: clamp(1.8rem, 3.55vw, 3.6rem) clamp(1.7rem, 3vw, 3.2rem);
+  color: var(--faculty-hero-ink, var(--site-banner-text));
+}
+
+.archive-masthead::before {
+  position: absolute;
+  inset: 0 calc(50% - 50vw);
+  z-index: -1;
+  content: "";
+  background: var(--faculty-hero-bg, var(--site-banner));
+}
+
+.archive-kicker {
+  margin: 0 0 0.65rem;
+  color: var(--faculty-hero-accent, var(--site-banner-link));
+  font-size: 0.75rem;
+  font-weight: 670;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.archive-kicker span {
+  color: var(--faculty-hero-accent, var(--site-banner-link));
+  margin-inline-start: 0.55rem;
+  padding-inline-start: 0.55rem;
+  border-inline-start: 1px solid currentColor;
+  font-weight: 530;
+  letter-spacing: 0.055em;
+}
+
+.faculty-archive .archive-masthead h1 {
+  margin: 0;
+  color: var(--faculty-hero-ink, var(--site-banner-text));
+  font-family: var(--archive-serif);
+  font-size: clamp(2.65rem, 7.1vw, 5.25rem);
+  font-weight: 500;
+  letter-spacing: -0.034em;
+  line-height: 0.98;
+}
+
+.faculty-archive .archive-masthead h1 span {
+  color: var(--faculty-hero-ink, var(--site-banner-text));
+}
+
+.archive-masthead h1 span[lang] {
+  margin-inline-start: 0.2em;
+  font-size: 0.46em;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.archive-masthead__description {
+  max-width: 58ch;
+  margin: 1.15rem 0 0;
+  color: var(--faculty-hero-muted, var(--site-banner-muted));
+  font-size: clamp(0.94rem, 1.4vw, 1.08rem);
+  line-height: 1.55;
+}
+
+.archive-masthead__index {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.3rem 0.05rem;
+  color: var(--faculty-hero-ink, var(--site-banner-text));
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: start;
+}
+
+.archive-masthead__index span {
+  color: var(--faculty-hero-ink, var(--site-banner-text));
+}
+
+.archive-masthead__rail {
+  width: 1.65rem;
+  height: 1.55rem;
+  background:
+    linear-gradient(currentColor, currentColor) 0 20% / 100% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) 0 50% / 67% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) 0 80% / 34% 1px no-repeat;
+  opacity: 0.64;
+}
+
+.archive-main {
+  min-width: 0;
+}
+
+.archive-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 33rem) auto;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0.8rem 2rem;
+  padding-block: clamp(1.5rem, 3vw, 2.25rem) clamp(1.05rem, 2vw, 1.45rem);
+  border-bottom: 1px solid var(--archive-line);
+}
+
+.archive-filter label {
+  display: block;
+  margin-block-end: 0.45rem;
+  color: var(--archive-ink);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.archive-filter label span {
+  margin-inline-start: 0.4rem;
+  color: var(--archive-muted);
+  font-size: 0.8rem;
+  font-weight: 450;
+}
+
+.archive-filter__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.post .archive-filter input#bibsearch {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 0.64rem 0.75rem;
+  border-color: var(--archive-line);
+  border-radius: 0.35rem;
+  background: var(--archive-raised);
+  color: var(--archive-ink);
+  font: inherit;
+}
+
+.post .archive-filter input#bibsearch::placeholder {
+  color: var(--archive-muted);
+  opacity: 1;
+}
+
+.faculty-archive :is(.archive-filter, .archive-empty, .archive-cite-bar) button {
+  min-height: 44px;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--archive-line);
+  border-radius: 0.35rem;
+  background: var(--archive-raised);
+  color: var(--archive-teal);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.faculty-archive :is(.archive-filter, .archive-empty, .archive-cite-bar) button:hover:not(:disabled) {
+  border-color: currentColor;
+  background: var(--archive-surface);
+}
+
+.faculty-archive .archive-filter button:disabled {
+  color: var(--archive-muted);
+  opacity: 0.65;
+  cursor: default;
+}
+
+.archive-status {
+  margin: 0;
+  color: var(--archive-muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.archive-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  gap: 0.35rem 1.35rem;
+}
+
+.archive-empty {
+  margin-block-start: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  border-inline-start: 2px solid var(--archive-teal);
+  background: var(--archive-surface);
+  color: var(--archive-muted);
+}
+
+.archive-empty p:first-child {
+  margin-block-end: 0.35rem;
+  color: var(--archive-ink);
+  font: 500 1.6rem/1.22 var(--archive-serif);
+}
+
+.archive-empty p + p {
+  margin-block-end: 0.7rem;
+}
+
+/* Keep in-page links below the fixed site navigation. */
+.faculty-archive :is(#bibsearch, #publication-results, .archive-results [id]) {
+  scroll-margin-top: 5.25rem;
+}
+
+.post .archive-results h2.bibliography {
+  margin-block-start: clamp(1.8rem, 3.4vw, 3rem);
+  padding-block-end: 0.45rem;
+  color: var(--archive-ink);
+}
+
+.archive-results ol.bibliography > li > .row:has(> .abbr) {
+  grid-template-columns: clamp(4.6rem, 9vw, 7.25rem) minmax(0, 1fr);
+  column-gap: clamp(1.05rem, 3.25vw, 3.15rem);
+}
+
+.archive-results ol.bibliography .abbr abbr.badge {
+  border-radius: 0.2rem;
+  font-size: 0.705rem;
+  font-weight: 660;
+}
+
+.archive-results ol.bibliography .abbr .preview {
+  border: 1px solid var(--archive-line);
+  background: #fff;
+}
+
+.archive-results ol.bibliography li .title {
+  margin: 0;
+  font-size: clamp(1.22rem, 1rem + 0.64vw, 1.55rem);
+  font-weight: 590;
+  line-height: 1.26;
+  overflow-wrap: anywhere;
+}
+
+.archive-results ol.bibliography li .periodical em {
+  color: var(--archive-teal);
+  font-weight: 590;
+}
+
+.archive-results ol.bibliography li .periodical:empty {
+  display: none;
+}
+
+.archive-results ol.bibliography li .links.archive-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  margin-block-start: 0.625rem;
+}
+
+.faculty-archive .archive-actions .archive-action {
+  display: inline-flex;
+  min-width: 0;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.38rem 0.48rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: var(--archive-teal);
+  font-size: 0.875rem;
+  font-weight: 580;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.faculty-archive .archive-actions .archive-action--primary {
+  padding-inline: 0.7rem;
+  border-color: var(--archive-line);
+  background: var(--archive-surface);
+}
+
+.faculty-archive .archive-actions .archive-action:is(:hover, :focus-visible, [aria-expanded="true"]) {
+  border-color: currentColor;
+  background: var(--archive-surface);
+  color: var(--archive-teal);
+  text-decoration: none;
+}
+
+.archive-action__chevron {
+  width: 0.32em;
+  height: 0.32em;
+  margin-inline: 0.1rem 0.11rem;
+  border-inline-end: 1.25px solid currentColor;
+  border-block-end: 1.25px solid currentColor;
+  transform: translateY(-0.08em) rotate(45deg);
+}
+
+.archive-action[aria-expanded="true"] .archive-action__chevron {
+  transform: translateY(0.06em) rotate(225deg);
+}
+
+.faculty-archive :is(button, summary):focus-visible {
+  outline: 2px solid var(--archive-teal);
+  outline-offset: 3px;
+}
+
+.archive-disclosure {
+  position: relative;
+  margin-block-start: 0.875rem;
+  padding: 0.95rem 1.05rem 0.9rem 1.2rem;
+  border: 1px solid var(--archive-line);
+  border-inline-start-color: transparent;
+  border-radius: 0.3rem;
+  background: var(--archive-surface);
+  color: var(--archive-ink);
+  text-align: start;
+}
+
+.archive-disclosure::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 2px;
+  content: "";
+  background: var(--archive-teal);
+  transform-origin: top;
+}
+
+.archive-disclosure :is(p, ul, ol) {
+  max-width: 72ch;
+  margin: 0;
+  line-height: 1.68;
+  overflow-wrap: anywhere;
+}
+
+.archive-disclosure p + p {
+  margin-block-start: 0.65rem;
+}
+
+.archive-disclosure pre {
+  margin-block: 0.3rem 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.archive-disclosure pre code {
+  white-space: inherit;
+}
+
+.archive-disclosure .copy {
+  display: none;
+}
+
+.archive-cite-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.65rem;
+  color: var(--archive-muted);
+  font-size: 0.8125rem;
+}
+
+.post .archive-main .archive-source,
+.post .archive-main .archive-source[open] {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--archive-muted);
+  font-size: 0.875rem;
+}
+
+.post .archive-main .archive-source > summary,
+.post .archive-main .archive-source[open] > summary {
+  display: list-item;
+  width: fit-content;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.65rem 0;
+  color: var(--archive-teal);
+  cursor: pointer;
+}
+
+.archive-source p {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: 0;
+  width: min(22rem, calc(100vw - 3rem));
+  margin: 0.4rem 0 0;
+  padding: 0.8rem;
+  border: 1px solid var(--archive-line);
+  border-radius: 0.25rem;
+  background: var(--archive-raised);
+  color: var(--archive-ink);
+  line-height: 1.6;
+}
+
+::highlight(publication-query) {
+  background: var(--archive-teal);
+  color: var(--archive-raised);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Draw an editorial margin rule exactly when the reader opens a detail. */
+  .archive-disclosure::before {
+    animation: archive-reading-rule 180ms cubic-bezier(0.22, 0.65, 0.3, 1) both;
+  }
+
+  .archive-action__chevron {
+    transition: transform 150ms ease;
+  }
+}
+
+@keyframes archive-reading-rule {
+  from {
+    opacity: 0.35;
+    transform: scaleY(0.15);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@media (max-width: 42rem) {
+  .archive-masthead {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .archive-masthead__index {
+    display: none;
+  }
+
+  .archive-toolbar {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+
+  .faculty-archive .archive-results ol.bibliography > li > .row:has(> .abbr) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.42rem;
+    margin: 0;
+  }
+
+  .faculty-archive .archive-results ol.bibliography > li > .row > :is(.abbr, .col-sm-8, .col-sm-10) {
+    float: none;
+    grid-column: 1;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .faculty-archive .archive-results ol.bibliography > li > .row > .abbr {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .faculty-archive .archive-results ol.bibliography > li .abbr:empty {
+    display: none;
+  }
+
+  .faculty-archive .archive-results ol.bibliography > li > .row .abbr .badge {
+    width: fit-content !important;
+    flex: 0 1 auto;
+    margin: 0;
+    padding-inline: 0.5rem;
+  }
+
+  .faculty-archive .archive-results ol.bibliography > li .abbr :is(figure, .preview) {
+    max-width: 2.15rem;
+  }
+
+  .archive-results ol.bibliography li .links.archive-actions {
+    gap: 0.2rem 0.35rem;
+  }
+}

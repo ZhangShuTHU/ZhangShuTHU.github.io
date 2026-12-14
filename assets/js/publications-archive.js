@@ -1,0 +1,133 @@
+import { highlightSearchTerm } from "./highlight-search-term.js";
+
+const archive = document.querySelector(".faculty-archive");
+
+if (archive) {
+  const root = archive.querySelector("#publication-results");
+  const toolbar = archive.querySelector("[data-publications-toolbar]");
+  const filter = toolbar.querySelector("#bibsearch");
+  const status = toolbar.querySelector("[data-publications-status]");
+  const empty = archive.querySelector("[data-publications-empty]");
+  const clearButtons = [...archive.querySelectorAll("[data-publications-clear]")];
+  const selector = "#publication-results .bibliography > li";
+  const indexFields =
+    ".abbr abbr, .title, .author, .periodical, .archive-disclosure--abstract, .archive-disclosure--cite code, .archive-disclosure--highlights";
+  const rows = [...root.querySelectorAll(".bibliography > li")];
+  const groups = [...root.querySelectorAll("ol.bibliography")].map((list) => ({
+    list,
+    rows: [...list.querySelectorAll(":scope > li")],
+    heading: list.previousElementSibling?.matches("h2.bibliography, h3.bibliography") ? list.previousElementSibling : null,
+  }));
+  const safelyDecode = (value) => {
+    try {
+      return decodeURIComponent(value);
+    } catch {
+      return value;
+    }
+  };
+
+  const updateResults = () => {
+    const query = filter.value.trim().toLowerCase();
+    if (window.CSS?.highlights && typeof Highlight === "function") {
+      highlightSearchTerm({ search: query, selector: `${selector} :is(${indexFields})`, customHighlightName: "publication-query" });
+    }
+
+    let count = 0;
+    for (const row of rows) {
+      row.hidden = !!query && ![...row.querySelectorAll(indexFields)].some((field) => field.textContent.toLowerCase().includes(query));
+      if (!row.hidden) count++;
+    }
+    for (const group of groups) {
+      group.list.hidden = group.rows.every((row) => row.hidden);
+      if (group.heading) group.heading.hidden = group.list.hidden;
+    }
+    root.hidden = count === 0;
+    empty.hidden = count > 0;
+    status.textContent = query ? `${count} of ${rows.length} publications` : `${rows.length} ${rows.length === 1 ? "publication" : "publications"}`;
+    clearButtons[0].disabled = !filter.value;
+  };
+
+  const readHash = () => {
+    const hash = safelyDecode(location.hash.slice(1));
+    const anchor = hash && document.getElementById(hash);
+    filter.value = anchor ? "" : hash;
+    updateResults();
+  };
+
+  let pendingFilter;
+  filter.addEventListener("input", () => {
+    clearTimeout(pendingFilter);
+    clearButtons[0].disabled = !filter.value;
+    pendingFilter = setTimeout(updateResults, 300);
+  });
+  for (const button of clearButtons) {
+    button.addEventListener("click", () => {
+      clearTimeout(pendingFilter);
+      filter.focus();
+      filter.value = "";
+      if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
+      updateResults();
+    });
+  }
+  window.addEventListener("hashchange", () => {
+    clearTimeout(pendingFilter);
+    readHash();
+  });
+  filter.closest(".archive-filter").hidden = false;
+  status.hidden = false;
+  readHash();
+
+  const close = (button, panel) => {
+    button.setAttribute("aria-expanded", "false");
+    panel.hidden = true;
+  };
+
+  for (const button of root.querySelectorAll("[data-publication-panel]")) {
+    const panel = document.getElementById(button.getAttribute("aria-controls"));
+    if (!panel) continue;
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      if (!panel.hidden) {
+        close(button, panel);
+        return;
+      }
+      for (const other of button.closest(".archive-actions").querySelectorAll('[aria-expanded="true"]')) {
+        const previousPanel = document.getElementById(other.getAttribute("aria-controls"));
+        if (previousPanel) close(other, previousPanel);
+      }
+      button.setAttribute("aria-expanded", "true");
+      panel.hidden = false;
+    });
+    const closeOnEscape = (event) => {
+      if (event.key !== "Escape" || event.defaultPrevented || panel.hidden) return;
+      event.preventDefault();
+      close(button, panel);
+      button.focus();
+    };
+    button.addEventListener("keydown", closeOnEscape);
+    panel.addEventListener("keydown", closeOnEscape);
+  }
+
+  for (const button of root.querySelectorAll("[data-publication-copy]")) {
+    const panel = button.closest(".archive-disclosure");
+    const code = panel.querySelector("code");
+    const copyStatus = panel.querySelector("[data-publication-copy-status]");
+    if (!code) continue;
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(code.innerText.trim());
+        copyStatus.textContent = "BibTeX copied.";
+      } catch {
+        const selection = window.getSelection();
+        if (selection) {
+          const range = document.createRange();
+          range.selectNodeContents(code);
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        copyStatus.textContent = "BibTeX selected. Copy it with your device’s copy shortcut.";
+      }
+    });
+  }
+}

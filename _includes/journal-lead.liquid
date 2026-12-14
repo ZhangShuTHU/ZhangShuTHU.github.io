@@ -1,0 +1,30 @@
+<article aria-labelledby="journal-question" class="issue-lead">
+  <figure class="issue-cover" id="cover-study">
+    <div aria-label="{{ page.journal.chart_alt | escape }}" class="issue-plate" role="img">
+      <div aria-hidden="true" class="plate-feature">
+        <div class="plate-focus">
+          <p>China <span>·</span> Summer workday, 2060</p>
+          <div class="plate-pair"><span class="plate-before">13.5</span><span class="plate-arrow">→</span><strong>7.2</strong></div>
+          <div class="plate-unit">Peak marginal cost <span> / </span> US¢ per kWh</div>
+        </div>
+      </div>
+      <div aria-hidden="true" class="plate-plot">
+        <div class="plate-legend">
+          <span class="plate-baseline">Baseline</span>
+          <span class="plate-response">Active demand response</span>
+        </div>
+        <div class="plate-graph">
+          <div class="plate-y"><span>15</span><span>10</span><span>5</span><span>0</span></div>
+          {% include journal-cover-art.liquid %}
+        </div>
+        <div class="plate-axis"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+      </div>
+    </div>
+    <figcaption>
+      Figure redrawn from <a href="{{ page.journal.source | escape }}">{{ page.journal.credit | escape }}</a>
+      <span aria-hidden="true"> · </span>
+      <a href="{{ page.journal.license_url | escape }}" rel="license">{{ page.journal.license_name | escape }}</a>
+    </figcaption>
+  </figure>
+  <div class="issue-story">{% bibliography --group_by none --template journal-paper --query @article[key={{page.journal.lead}}] %}</div>
+</article>

@@ -6,33 +6,40 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _includes/head.liquid
     upstream_sha256: 4e49d3921c880e78cab0158eeca453794c97f5ba26d0f494695fa793e56303a6
-    local_sha256: deec78f4bd354c940cd126ba9dc27bb364dd185eb002e9c194a38f9c27888900
-    acknowledged_at: "2026-12-14"
+    local_sha256: 92a9c1d04bca7561de86f37fb37b2dba3cc349174c080d44c3dfdc80ef6c7774
+    acknowledged_at: '2026-12-14'
   _includes/header.liquid:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: _includes/header.liquid
     upstream_sha256: c8663513baded68d9fa5fbe4d6363a976535bbe201efe5138243d0ff03101058
-    local_sha256: ad44d16ead2539f126ac6addc4a88e7dbc04aae487490b2d7fe19b475c6ef7dd
-    acknowledged_at: "2026-12-14"
+    local_sha256: 73d68abc0cb352ade7fd4fbb75c7e79203b86b7e9b0b072495bea69a1d3af033
+    acknowledged_at: '2026-12-14'
   _layouts/bib.liquid:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: _layouts/bib.liquid
     upstream_sha256: f3c547969ef76219ca1eb21df09dce5a3daf32a1f491b1586f68e3213fa35f53
-    local_sha256: dc2eda3b4d4cff99d9c64febe256e6e930950e64181dd4085bc907d15c29ae45
-    acknowledged_at: "2026-12-14"
+    local_sha256: b88e9fdb1c0ed0133e2aa9f514181cda7ebbbe311a01caa98a31c4ec67c305d6
+    acknowledged_at: '2026-12-14'
   _layouts/cv.liquid:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: _layouts/cv.liquid
     upstream_sha256: c586e8051e785b492a0f4452c4e06798d47a8c363d29487e48de4fcd9851700e
-    local_sha256: c913ebd7a827a7ae2c118f380a91f7e9aa39697209600e4be93db9fa36afe964
-    acknowledged_at: "2026-11-01"
+    local_sha256: aaade91a97ea8dcb2f42296fd1682de27050472847b5bec6dccdd830955dc8f7
+    acknowledged_at: '2026-11-01'
   assets/js/bibsearch.js:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: assets/js/bibsearch.js
     upstream_sha256: 959f7ee592686a73204b936eada490fe07f7bb6b723a8c8ee98266e4a71dd3fb
     local_sha256: f521500ba11550a1889324c0ad5c22e215d0b75ab020ff02792fc1e2307201ad
-    acknowledged_at: "2026-11-01"
+    acknowledged_at: '2026-11-01'
+  assets/js/nav-toggle.js:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: assets/js/nav-toggle.js
+    upstream_sha256: 1b93962a4ac50156b90dd4d97c69855676bddd57b905eaa38dd2fedf0378c4cc
+    local_sha256: 76883027be8ead91e26f4dbf6e73d6c9da0aa312fd8944d75b3b06999543edd5
+    acknowledged_at: '2026-12-14'

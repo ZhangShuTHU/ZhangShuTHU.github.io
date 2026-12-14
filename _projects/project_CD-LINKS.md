@@ -1,11 +1,19 @@
 ---
-layout: page
+layout: project
 title: CD-LINKS
 description: Linking Climate and Development Policies – Leveraging International Networks and Knowledge Sharing
 img: assets/img/CDLINKS.jpg
 date: 20190901
 category: Corporate-sponsored researches
 related_publications: False
+project_title_lang: "en"
+project_body_lang: "en"
+project_topic: "Climate and development"
+project_summary: "Connecting national and global climate pathways with broader sustainable development goals."
+project_source_url: "https://www.cd-links.org/"
+project_source_label: "CD-LINKS project website"
+project_image_width: 1024
+project_image_height: 600
 ---
 
 The CD-LINKS project brings together a consortium of seventeen leading international research organizations from around the globe to explore national and global transformation strategies for climate change and their linkages to a range of sustainable development objectives.
@@ -15,5 +23,3 @@ An important question for policy makers, in the G20 and beyond, is how to bring 
 The CD-LINKS project will change this, filling this critical knowledge gap and providing much-needed information for designing complementary climate-development policies. CD-LINKS has four overarching goals: (i) to gain an improved understanding of the linkages between climate change policies (mitigation/adaptation) and multiple sustainable development objectives, (ii) to broaden the evidence base in the area of policy effectiveness by exploring past and current policy experiences, (iii) to develop the next generation of globally consistent, national low-carbon development pathways, and (iv) to establish a research network and capacity building platform in order to leverage knowledge-exchange among institutions from Europe and other key players within the G20.
 
 Through six highly integrated work packages – from empirical research to model and scenario development – CD-LINKS will advance the state-of-the-art of climate-development policy analysis and modelling in a number of areas. The project aims to have a pronounced impact on the policy dialogue, both nationally and internationally: an important outcome of the project will be a list of country-specific policy recommendations for effectively managing the long-term transformation process. These recommendations will point out opportunities for policy synergies and at the same time respect political and institutional barriers to implementation.
-
-More information can be found at [Here](https://www.cd-links.org/).

@@ -1,0 +1,107 @@
+<div class="links archive-actions" role="group" aria-label="Publication resources">
+  {% if entry.html and entry.html != blank %}
+    {% assign article_link = entry.html %}
+    {% unless article_link contains '://' %}
+      {% assign article_link = article_link | prepend: '/assets/html/' | relative_url %}
+    {% endunless %}
+    <a href="{{ article_link }}" class="archive-action archive-action--primary academic-interactive">Article <span aria-hidden="true">↗</span></a>
+  {% endif %}
+  {% if entry.pdf and entry.pdf != blank %}
+    {% assign pdf_link = entry.pdf %}
+    {% unless pdf_link contains '://' %}
+      {% assign pdf_link = pdf_link | prepend: '/assets/pdf/' | relative_url %}
+    {% endunless %}
+    <a href="{{ pdf_link }}" class="archive-action academic-interactive">PDF <span aria-hidden="true">↓</span></a>
+  {% endif %}
+  {% if entry.abstract %}
+    {% assign panel_id = entry.key | append: '-archive-abstract' %}
+    <button
+      type="button"
+      class="archive-action academic-interactive"
+      data-publication-panel
+      hidden
+      aria-expanded="false"
+      aria-controls="{{ panel_id }}"
+    >
+      Abstract <span class="archive-action__chevron" aria-hidden="true"></span>
+    </button>
+  {% endif %}
+  {% if entry.bibtex_show %}
+    {% assign panel_id = entry.key | append: '-archive-cite' %}
+    <button
+      type="button"
+      class="archive-action academic-interactive"
+      data-publication-panel
+      hidden
+      aria-expanded="false"
+      aria-controls="{{ panel_id }}"
+    >
+      Cite <span class="archive-action__chevron" aria-hidden="true"></span>
+    </button>
+  {% endif %}
+  {% if entry.award %}
+    {% assign panel_id = entry.key | append: '-archive-highlights' %}
+    <button
+      type="button"
+      class="archive-action academic-interactive"
+      data-publication-panel
+      hidden
+      aria-expanded="false"
+      aria-controls="{{ panel_id }}"
+    >
+      {{ entry.award_name | default: 'Highlights' | escape }}
+      <span class="archive-action__chevron" aria-hidden="true"></span>
+    </button>
+  {% endif %}
+  {% if entry.arxiv and entry.arxiv != blank %}
+    <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="archive-action academic-interactive">arXiv</a>
+  {% endif %}
+  {% if entry.hal and entry.hal != blank %}
+    <a href="https://hal.science/{{ entry.hal }}" class="archive-action academic-interactive">HAL</a>
+  {% endif %}
+  {% if entry.supp and entry.supp != blank %}
+    {% assign supp_link = entry.supp %}
+    {% unless supp_link contains '://' %}
+      {% assign supp_link = supp_link | prepend: '/assets/pdf/' | relative_url %}
+    {% endunless %}
+    <a href="{{ supp_link }}" class="archive-action academic-interactive">Supplement</a>
+  {% endif %}
+  {% if entry.video and entry.video != blank and site.enable_video_embedding %}
+    {% assign panel_id = entry.key | append: '-archive-video' %}
+    <button
+      type="button"
+      class="archive-action academic-interactive"
+      data-publication-panel
+      hidden
+      aria-expanded="false"
+      aria-controls="{{ panel_id }}"
+    >
+      Video <span class="archive-action__chevron" aria-hidden="true"></span>
+    </button>
+  {% elsif entry.video and entry.video != blank %}
+    <a href="{{ entry.video }}" class="archive-action academic-interactive">Video</a>
+  {% endif %}
+  {% if entry.blog and entry.blog != blank %}
+    <a href="{{ entry.blog }}" class="archive-action academic-interactive">Blog</a>
+  {% endif %}
+  {% if entry.code and entry.code != blank %}
+    <a href="{{ entry.code }}" class="archive-action academic-interactive">Code</a>
+  {% endif %}
+  {% if entry.poster and entry.poster != blank %}
+    {% assign poster_link = entry.poster %}
+    {% unless poster_link contains '://' %}
+      {% assign poster_link = poster_link | prepend: '/assets/pdf/' | relative_url %}
+    {% endunless %}
+    <a href="{{ poster_link }}" class="archive-action academic-interactive">Poster</a>
+  {% endif %}
+  {% if entry.slides and entry.slides != blank %}
+    {% assign slides_link = entry.slides %}
+    {% unless slides_link contains '://' %}
+      {% assign slides_link = slides_link | prepend: '/assets/pdf/' | relative_url %}
+    {% endunless %}
+    <a href="{{ slides_link }}" class="archive-action academic-interactive">Slides</a>
+  {% endif %}
+  {% if entry.website and entry.website != blank %}
+    <a href="{{ entry.website }}" class="archive-action academic-interactive">Website</a>
+  {% endif %}
+</div>
