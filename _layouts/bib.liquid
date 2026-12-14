@@ -295,8 +295,9 @@
         {% assign entry_has_dimensions_badge = true %}
       {% endif %}
 
+      {% assign scholar_paper_id = entry.google_scholar_id | default: '' | strip %}
       {% assign entry_has_google_scholar_badge = false %}
-      {% if entry.google_scholar_id %}
+      {% if scholar_paper_id != blank %}
         {% assign entry_has_google_scholar_badge = true %}
       {% endif %}
 
@@ -309,18 +310,27 @@
       {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_inspirehep_badge or crossref_count != nil %}
         <div class="badges">
           {% if crossref_count != nil %}
-            <span class="badge text-bg-secondary" title="Crossref snapshot updated {{ site.data.crossref_citations.metadata.last_updated | escape }}">Crossref citations: {{ crossref_count }}</span>
+            <span class="crossref-citation-badge" title="Crossref snapshot updated {{ site.data.crossref_citations.metadata.last_updated | escape }}">
+              <span class="visually-hidden">Crossref citations: {{ crossref_count }}</span>
+              <span class="crossref-citation-badge__label" aria-hidden="true">
+                <svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 12 12" fill="currentColor">
+                  <path d="M1 7h2v4H1zm4-3h2v7H5zm4-3h2v10H9z"/>
+                </svg>
+                Crossref
+              </span>
+              <span class="crossref-citation-badge__count" aria-hidden="true">{{ crossref_count }}</span>
+            </span>
           {% endif %}
           {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
             {% assign scholar_userid = site.data.socials.scholar_userid %}
-            {% assign scholar_id = scholar_userid | append: ':' | append: entry.google_scholar_id %}
+            {% assign scholar_id = scholar_userid | append: ':' | append: scholar_paper_id %}
             {% assign citation_count = site.data.citations.papers[scholar_id].citations %}
             {% if citation_count == null %}
-              {% assign citation_count = site.data.citations.papers[entry.google_scholar_id].citations %}
+              {% assign citation_count = site.data.citations.papers[scholar_paper_id].citations %}
             {% endif %}
 
             <a
-              href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ scholar_userid }}&citation_for_view={{ scholar_userid }}:{{ entry.google_scholar_id }}"
+              href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ scholar_userid }}&citation_for_view={{ scholar_userid }}:{{ scholar_paper_id | url_encode }}"
               aria-label="Google Scholar link"
               title="Google Scholar snapshot from {{ site.data.citations.metadata.last_updated | escape }}"
               role="button"
