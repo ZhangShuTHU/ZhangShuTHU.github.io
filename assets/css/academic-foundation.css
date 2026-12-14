@@ -1,0 +1,156 @@
+/* Shared typography and colour. Load after site.css and before page components.
+   al_folio_core's initTheme resolves system/light/dark to html[data-theme]. */
+html:root {
+  color-scheme: light;
+  --site-reading: #fbfaf8;
+  --site-raised: #ffffff;
+  --site-surface: #f2f1f5;
+  --site-ink: #242033;
+  --site-muted: #605d6d;
+  --site-line: #dedbe4;
+  --site-accent: #660874;
+  --site-teal: #00545d;
+  --site-shadow: #211e340e;
+
+  /* These colours remain on dark backgrounds in both modes. */
+  --site-banner: #211e34;
+  --site-banner-end: #39304e;
+  --site-banner-glow: #664f830f;
+  --site-banner-text: #fcfaff;
+  --site-banner-muted: #d7d1e1;
+  --site-banner-link: #a1e3d8;
+
+  --site-serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  --site-sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --site-paper: var(--site-reading);
+  --site-link: var(--site-teal);
+  --site-focus: var(--site-accent);
+
+  /* Component aliases share one palette with the existing site and core theme. */
+  --acad-paper: var(--site-reading);
+  --acad-raised: var(--site-raised);
+  --acad-surface: var(--site-surface);
+  --acad-ink: var(--site-ink);
+  --acad-muted: var(--site-muted);
+  --acad-line: var(--site-line);
+  --acad-accent: var(--site-accent);
+  --acad-teal: var(--site-teal);
+  --acad-serif: var(--site-serif);
+  --acad-sans: var(--site-sans);
+  --acad-focus: var(--site-focus);
+
+  --global-bg-color: var(--site-reading);
+  --global-text-color: var(--site-ink);
+  --global-text-color-light: var(--site-muted);
+  --global-theme-color: var(--site-accent);
+  --global-highlight-color: var(--site-accent);
+  --global-hover-color: var(--site-teal);
+  --global-hover-text-color: var(--site-raised);
+  --global-code-bg-color: var(--site-surface);
+  --global-divider-color: var(--site-line);
+  --global-card-bg-color: var(--site-raised);
+  --global-footer-bg-color: var(--site-surface);
+  --global-footer-text-color: var(--site-muted);
+  --global-footer-link-color: var(--site-link);
+  --global-back-to-top-bg-color: var(--site-banner);
+  --global-back-to-top-text-color: var(--site-banner-text);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --site-reading: #171621;
+  --site-raised: #211f2d;
+  --site-surface: #272536;
+  --site-ink: #f0edf5;
+  --site-muted: #bbb7c9;
+  --site-line: #434052;
+  --site-accent: #dcabe2;
+  --site-teal: #84d1cc;
+  --site-banner: #171727;
+  --site-banner-end: #2d2940;
+  --site-shadow: #08071336;
+}
+
+body {
+  background-color: var(--site-reading);
+  color: var(--site-ink);
+  font-family: var(--site-sans);
+  line-height: 1.7;
+  accent-color: var(--site-accent);
+}
+
+::selection {
+  color: var(--site-raised);
+  background: var(--site-accent);
+}
+
+.post > .post-header .post-title,
+.post article > h2,
+.post article > .clearfix > h2 {
+  font-family: var(--site-serif);
+  font-kerning: normal;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.post > .post-header .post-title,
+.post > .post-header .post-title .font-weight-bold {
+  font-weight: 500;
+  letter-spacing: -0.022em;
+}
+
+.post article > h2,
+.post article > .clearfix > h2 {
+  font-size: clamp(1.5rem, 1.18rem + 1vw, 1.95rem);
+  line-height: 1.26;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+}
+
+.post article :is(p, li, td, dd, .author) > a:not(:where(.btn, [role="button"], :has(img, svg))),
+.post > .post-header .desc a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.19em;
+  text-decoration-skip-ink: auto;
+}
+
+.post article :is(p, li, td, dd, .author) > a:not(.btn):hover {
+  text-decoration-thickness: 2px;
+}
+
+.post :is(a, button, input, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--site-focus);
+  outline-offset: 4px;
+}
+
+.post > .post-header :focus-visible {
+  outline-color: var(--site-banner-link);
+}
+
+/* Keep changes of colour and interactions still, including the core theme fade. */
+html.transition,
+html.transition body,
+html.transition *,
+html.transition *::before,
+html.transition *::after {
+  transition-duration: 0s !important;
+}
+
+.projects .card,
+#navbar .social a {
+  transition: none;
+}
+
+.projects a:hover .card,
+#navbar .social a:hover {
+  transform: none;
+}
+
+@media (forced-colors: active) {
+  .post :focus-visible,
+  .post > .post-header :focus-visible {
+    outline-color: Highlight;
+  }
+}

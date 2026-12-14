@@ -1,0 +1,84 @@
+---
+layout: default
+---
+<div class="post faculty-home">
+  <header class="post-header">
+    <div class="faculty-heading">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          {% if page.name_zh %}
+            <span lang="zh-CN">{{ page.name_zh }}</span>
+          {% endif %}
+          {{ site.first_name | remove_first: page.name_zh | strip }}
+          {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      <p class="faculty-role">{{ page.position }}</p>
+    </div>
+    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.profile.image %}
+      <div class="faculty-portrait">
+        {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
+        {%
+          include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800"
+          sizes="(max-width: 42rem) 24vw, (max-width: 60rem) 12rem, 14rem" cache_bust=true
+        %}
+      </div>
+    {% endif %}
+  </header>
+
+  <article>
+    <div class="faculty-intro">
+      <div class="faculty-copy">
+        <p class="faculty-lead">{{ page.research }}</p>
+        <nav class="faculty-links" aria-label="Academic profile">
+          <a href="{{ '/publications/' | relative_url }}">Publications</a>
+          <a href="{{ '/projects/' | relative_url }}">Research projects</a>
+          <a href="{{ '/cv/' | relative_url }}">CV</a>
+        </nav>
+      </div>
+      {% if page.profile.more_info %}
+        <aside class="faculty-contact" aria-labelledby="office-heading">
+          <h2 id="office-heading">Office</h2>
+          <address>{{ page.profile.more_info }}</address>
+        </aside>
+      {% endif %}
+    </div>
+
+    {% if page.selected_papers %}
+      <h2><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>
+      {% include selected_papers.liquid %}
+    {% endif %}
+
+    <h2>Biography</h2>
+    <div class="faculty-bio">{{ content }}</div>
+
+    {% if page.announcements and page.announcements.enabled %}
+      <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+      {% include news.liquid limit=true %}
+    {% endif %}
+
+    {% if page.latest_posts and page.latest_posts.enabled %}
+      <h2><a href="{{ '/blog/' | relative_url }}">Latest posts</a></h2>
+      {% include latest_posts.liquid %}
+    {% endif %}
+
+    {% if page.social %}
+      <div class="social">
+        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+    {% endif %}
+
+    {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
+      {% if site.plugins contains 'al_newsletter' %}
+        {% include plugins/al_newsletter_form_center_margin.liquid %}
+      {% else %}
+        {% include newsletter.liquid center=true %}
+      {% endif %}
+    {% endif %}
+  </article>
+</div>
