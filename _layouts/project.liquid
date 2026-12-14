@@ -1,0 +1,80 @@
+---
+layout: default
+---
+{% assign title_lang = page.project_title_lang | default: 'en' %}
+{% assign body_lang = page.project_body_lang | default: 'en' %}
+{% if body_lang == 'zh-CN' %}
+  {% assign back_label = '全部项目' %}
+  {% assign overview_label = '项目概述' %}
+{% else %}
+  {% assign back_label = 'All projects' %}
+  {% assign overview_label = 'Project overview' %}
+{% endif %}
+<div class="academic-projects project-detail">
+  <nav class="project-return" aria-label="Project navigation">
+    <a class="project-link academic-interactive" href="{{ '/projects/' | relative_url }}" lang="{{ body_lang }}">
+      <span class="project-arrow project-arrow-back" aria-hidden="true">←</span> {{ back_label }}
+    </a>
+  </nav>
+
+  <div class="project-masthead project-detail-masthead">
+    <div class="project-masthead-copy">
+      <p class="project-kicker" lang="{{ body_lang }}">{{ page.project_topic | escape }}</p>
+      <h1 lang="{{ title_lang }}">{{ page.title | escape }}</h1>
+      {% if page.description %}
+        <p class="project-masthead-lead project-deck" lang="{{ body_lang }}">{{ page.description | escape }}</p>
+      {% endif %}
+      {% if page.project_summary %}
+        <p class="project-detail-summary" lang="{{ body_lang }}">{{ page.project_summary | escape }}</p>
+      {% endif %}
+
+      {% if page.project_source_url and page.project_source_label %}
+        {% assign source_url = page.project_source_url %}
+        {% assign first_char = source_url | slice: 0 %}
+        {% if first_char == '/' %}
+          {% assign source_url = source_url | relative_url %}
+          {% assign source_arrow = '→' %}
+        {% else %}
+          {% assign source_arrow = '↗' %}
+        {% endif %}
+        <a
+          class="project-link project-masthead-link project-source-link academic-interactive"
+          href="{{ source_url | escape }}"
+          lang="{{ body_lang }}"
+        >
+          {{ page.project_source_label | escape }}
+          <span class="project-arrow" aria-hidden="true">{{ source_arrow }}</span>
+        </a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="project-detail-body">
+    <article class="project-reading" aria-labelledby="project-overview" lang="{{ body_lang }}">
+      <h2 id="project-overview">{{ overview_label }}</h2>
+      {{ content }}
+    </article>
+    {% if page.img %}
+      {% assign image_stem = page.img | split: '.' | first %}
+      <div class="project-detail-visual" aria-hidden="true">
+        <picture>
+          {% if page.project_image_width >= 800 %}
+            <source
+              type="image/webp"
+              srcset="{{ image_stem | append: '-480.webp' | relative_url }} 480w, {{ image_stem | append: '-800.webp' | relative_url }} 800w"
+              sizes="(max-width: 42rem) 85vw, (max-width: 56rem) 30vw, 290px"
+            >
+          {% endif %}
+          <img
+            src="{{ page.img | relative_url }}"
+            width="{{ page.project_image_width }}"
+            height="{{ page.project_image_height }}"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          >
+        </picture>
+      </div>
+    {% endif %}
+  </div>
+</div>

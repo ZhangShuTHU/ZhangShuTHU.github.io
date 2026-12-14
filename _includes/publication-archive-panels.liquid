@@ -1,0 +1,26 @@
+{% if entry.abstract %}
+  <div class="archive-disclosure archive-disclosure--abstract" id="{{ entry.key }}-archive-abstract" hidden>
+    <p>{{ entry.abstract }}</p>
+  </div>
+{% endif %}
+{% if entry.bibtex_show %}
+  <div class="archive-disclosure archive-disclosure--cite" id="{{ entry.key }}-archive-cite" hidden>
+    <div class="archive-cite-bar">
+      <button type="button" class="academic-interactive" data-publication-copy hidden>Copy BibTeX</button>
+      <span role="status" aria-live="polite" data-publication-copy-status></span>
+    </div>
+    {% highlight bibtex %}
+    {{- entry.bibtex | hideCustomBibtex -}}
+    {% endhighlight %}
+  </div>
+{% endif %}
+{% if entry.award %}
+  <div class="archive-disclosure archive-disclosure--highlights" id="{{ entry.key }}-archive-highlights" hidden>
+    {{ entry.award | markdownify }}
+  </div>
+{% endif %}
+{% if entry.video and site.enable_video_embedding %}
+  <div class="archive-disclosure archive-disclosure--video" id="{{ entry.key }}-archive-video" hidden>
+    {% include video.liquid path=entry.video class="img-fluid rounded z-depth-1" controls=true %}
+  </div>
+{% endif %}

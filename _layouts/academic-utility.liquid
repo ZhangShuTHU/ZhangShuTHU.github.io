@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<div class="post utility-page utility-{{ page.utility_kind | default: 'generic' }}" lang="{{ page.lang | default: site.lang }}">
+  <div class="post-header utility-masthead">
+    {% if page.utility_eyebrow %}
+      <p class="utility-kicker">{{ page.utility_eyebrow | escape }}</p>
+    {% endif %}
+    <h1 class="post-title" id="utility-page-title">
+      {% if page.utility_heading_zh %}
+        <span lang="zh-CN">{{ page.utility_heading_zh | escape }}</span><span class="utility-heading-separator" aria-hidden="true"> / </span>
+      {% endif %}
+      {{ page.utility_heading | default: page.title | escape }}
+    </h1>
+    {% if page.utility_kind == 'news-detail' %}
+      <p class="post-description utility-article-date">
+        <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+      </p>
+    {% elsif page.description %}
+      <p class="post-description">{{ page.description | escape }}</p>
+    {% endif %}
+  </div>
+  <article class="utility-body" aria-labelledby="utility-page-title">
+    {{ content }}
+  </article>
+</div>

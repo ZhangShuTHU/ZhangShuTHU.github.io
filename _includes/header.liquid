@@ -2,7 +2,7 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% if page.permalink != '/' %}
+      {% if page.permalink != '/' or page.research_headline or page.journal %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
           {% if site.title == 'blank' %}
             {% if site.first_name %}
@@ -47,11 +47,14 @@
 
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/' | relative_url }}">
-              {{- about_title }}
+            <a
+              class="nav-link"
+              href="{{ '/' | relative_url }}"
               {% if page.permalink == '/' %}
-                <span class="sr-only">(current)</span>
+                aria-current="page"
               {% endif %}
+            >
+              {{- about_title }}
             </a>
           </li>
 
@@ -62,33 +65,41 @@
               {% if p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}
-                  {% if page.title == child.title %}
+                  {% if page.url == child.permalink %}
+                    {% assign has_active_child = true %}
+                  {% elsif child.permalink == '/projects/' and page.collection == 'projects' %}
                     {% assign has_active_child = true %}
                   {% endif %}
                 {% endfor %}
                 <li class="nav-item dropdown {% if page.title == p.title or has_active_child %}active{% endif %}">
-                  <a
+                  <button
                     class="nav-link dropdown-toggle"
-                    href="#"
-                    id="navbarDropdown"
-                    role="button"
+                    type="button"
+                    id="navbarDropdown-{{ forloop.index }}"
                     data-nav-dropdown-toggle="true"
-                    aria-haspopup="true"
+                    aria-controls="navbarDropdown-menu-{{ forloop.index }}"
                     aria-expanded="false"
                   >
                     {{- p.title }}
                     {% if page.title == p.title or has_active_child %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
-                  </a>
-                  <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown">
+                  </button>
+                  <div
+                    class="dropdown-menu dropdown-menu-right"
+                    id="navbarDropdown-menu-{{ forloop.index }}"
+                    aria-labelledby="navbarDropdown-{{ forloop.index }}"
+                  >
                     {% for child in p.children %}
                       {% if child.title == 'divider' %}
                         <div class="dropdown-divider"></div>
                       {% else %}
                         <a
-                          class="dropdown-item {% if page.title == child.title %}active{% endif %}"
+                          class="dropdown-item {% if page.url == child.permalink %}active{% endif %}"
                           href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | relative_url }}{% endif %}"
+                          {% if page.url == child.permalink %}
+                            aria-current="page"
+                          {% endif %}
                         >
                           {{- child.title -}}
                         </a>
@@ -106,11 +117,14 @@
                   {%- else -%}
                     {%- assign url = p.url -%}
                   {%- endif %}
-                  <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
-                    {% if page.url contains p.url %}
-                      <span class="sr-only">(current)</span>
+                  <a
+                    class="nav-link"
+                    href="{{ url | relative_url }}"
+                    {% if page.url == p.url %}
+                      aria-current="page"
                     {% endif %}
+                  >
+                    {{- p.title }}
                   </a>
                 </li>
               {% endif %}

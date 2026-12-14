@@ -1,47 +1,30 @@
 ---
-layout: page
+layout: academic-utility
+utility_kind: resources
+utility_style: true
 permalink: /repositories/
-title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+title: "Research code & data"
+description: "Public code, data, and model resources used in my published research."
 nav: false
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
+<link rel="stylesheet" href="{{ '/assets/css/academic-resources.css' | relative_url | bust_file_cache }}">
 
-## GitHub users
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
-
----
-
-{% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
-</div>
-{% endif %}
+<section class="research-resources" aria-label="Research resources">
+  <article class="research-resource">
+    <p class="research-resource__source">Nature Communications · 2022</p>
+    <h2><a class="academic-interactive" href="https://zenodo.org/records/5717886">China-TIMES-MCA: code and data</a></h2>
+    <p>Sampling inputs, MATLAB data-transfer scripts, and R code and data for Figure 5 of the probabilistic net-zero study.</p>
+  </article>
+  <article class="research-resource">
+    <p class="research-resource__source">Nature Communications · 2026</p>
+    <h2><a class="academic-interactive" href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71410-2/MediaObjects/41467_2026_71410_MOESM3_ESM.xlsx">Energy system flexibility: source data</a></h2>
+    <p>The publisher’s Excel workbook includes the hourly marginal electricity costs used in the homepage figure.</p>
+  </article>
+  <article class="research-resource">
+    <p class="research-resource__source">IEA ETSAP · Model framework</p>
+    <h2><a class="academic-interactive" href="https://github.com/etsap-TIMES/TIMES_model">The TIMES model generator</a></h2>
+    <p>The open-source energy-system optimization framework behind China TIMES. This repository contains the general model generator, not the China-specific inputs.</p>
+  </article>
+</section>

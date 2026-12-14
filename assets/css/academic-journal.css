@@ -1,0 +1,2131 @@
+/* Homepage-only research dossier. The archival bibliography is unchanged. */
+.faculty-journal {
+  --issue-accent: #245c43;
+  --issue-accent-2: #584874;
+  --issue-line: #c9d8cc;
+  --issue-mini-paper: #f2f6ef;
+  --plate-paper: #102c23;
+  --plate-paper-edge: #071e19;
+  --plate-ink: #f1f8ed;
+  --plate-muted: #d4e4d7;
+  --plate-a: #e5d9fb;
+  --plate-b: #c2ee98;
+  --plate-rule: #6a947b;
+  --plate-glow: #2e6045;
+  --issue-serif: var(--acad-serif);
+  --issue-sans: var(--acad-sans);
+  padding-top: clamp(1.65rem, 5vw, 4.35rem);
+  color: var(--acad-ink);
+}
+
+html[data-theme="dark"] .faculty-journal {
+  --issue-accent: #a6e2df;
+  --issue-accent-2: #cbbdff;
+  --issue-line: #34405d;
+  --issue-mini-paper: #192136;
+  --plate-paper: #171d39;
+  --plate-paper-edge: #101427;
+  --plate-ink: #f3f2ff;
+  --plate-muted: #cbd2ef;
+  --plate-a: #d6c3ff;
+  --plate-b: #9ceee8;
+  --plate-rule: #69729c;
+  --plate-glow: #2d365d;
+}
+
+.faculty-journal ol.bibliography,
+.faculty-journal ol.bibliography > li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.research-home .issue-lenses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: clamp(1.15rem, 2.5vw, 2.15rem);
+  margin-bottom: clamp(1.4rem, 3vw, 2.25rem);
+  border-block: 1px solid var(--issue-line);
+}
+
+.research-home .issue-lens {
+  display: block;
+  padding: 0.95rem clamp(0.8rem, 2vw, 1.5rem) 0.9rem;
+  color: var(--acad-ink) !important;
+  text-decoration: none;
+}
+
+.research-home .issue-lens + .issue-lens {
+  border-left: 1px solid var(--issue-line);
+}
+
+.research-home .issue-lens:is(:hover, :focus-visible) {
+  background: var(--issue-mini-paper);
+  color: var(--issue-accent) !important;
+  text-decoration: none;
+}
+
+.research-home .lens-label {
+  display: flex;
+  align-items: baseline;
+  gap: 0.57rem;
+  margin-bottom: 0.45rem;
+}
+
+.research-home .lens-label strong {
+  color: var(--acad-ink);
+  font: 500 clamp(1.05rem, 2.1vw, 1.42rem)/1.15 var(--issue-serif);
+  letter-spacing: -0.025em;
+}
+
+.research-home .lens-label .lens-no {
+  color: var(--issue-accent);
+  font: 650 0.63rem/1.4 var(--issue-sans);
+  letter-spacing: normal;
+}
+
+.research-home .lens-label .lens-arrow {
+  margin-left: auto;
+  color: var(--issue-accent);
+  font: 600 0.94rem/1 var(--issue-sans);
+}
+
+.research-home .lens-evidence {
+  display: grid;
+  grid-template-columns: 2.55rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.25rem;
+  font: 500 0.765rem/1.45 var(--issue-sans);
+}
+
+.research-home .lens-evidence span {
+  color: var(--acad-muted);
+  text-wrap: pretty;
+}
+
+.research-home .lens-evidence svg {
+  width: 100%;
+  height: auto;
+  color: var(--issue-accent);
+}
+
+.research-home .lens-network svg {
+  color: var(--issue-accent-2);
+}
+
+.research-home .lens-evidence svg path {
+  stroke: currentColor;
+  stroke-width: 1.4px;
+  fill: none;
+}
+
+.research-home .lens-evidence svg circle {
+  fill: currentColor;
+  stroke: var(--acad-paper);
+  stroke-width: 1;
+}
+
+.research-home .lens-resolution {
+  display: grid;
+  align-content: center;
+  gap: 0.22rem;
+}
+
+.research-home .lens-resolution > span {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: 2.68rem minmax(0, 1fr);
+  column-gap: 0.48rem;
+}
+
+.research-home .lens-resolution b {
+  color: var(--issue-accent);
+  font: 650 0.57rem/1.8 var(--issue-sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.faculty-journal .issue-cover {
+  margin: 0;
+  scroll-margin-top: 5.25rem;
+}
+
+.faculty-journal .issue-plate {
+  display: grid;
+  grid-template-columns: minmax(0, 0.83fr) minmax(0, 1.17fr);
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding: clamp(1.4rem, 3.7vw, 3.4rem);
+  border: 1px solid var(--plate-glow);
+  background:
+    radial-gradient(ellipse at 88% 88%, var(--plate-glow), transparent 73%), linear-gradient(110deg, var(--plate-paper-edge), var(--plate-paper));
+  color: var(--plate-ink);
+}
+
+.faculty-journal .plate-feature {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  align-items: end;
+  min-width: 0;
+}
+
+.faculty-journal .plate-kicker {
+  font: 650 0.6875rem/1.55 var(--issue-sans);
+  letter-spacing: normal;
+  text-transform: none;
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  color: var(--plate-muted);
+}
+
+.faculty-journal .plate-kicker span {
+  width: 1.1rem;
+  height: 1px;
+  background: var(--plate-b);
+}
+
+.faculty-journal .plate-focus {
+  margin-top: 0.9rem;
+}
+
+.faculty-journal .plate-focus p,
+.faculty-journal .plate-unit {
+  margin: 0;
+  color: var(--plate-muted);
+  font: 500 clamp(0.78rem, 1.2vw, 0.95rem)/1.5 var(--issue-sans);
+}
+
+.faculty-journal .plate-focus p span,
+.faculty-journal .plate-unit span {
+  margin-inline: 0.22rem;
+  opacity: 0.75;
+}
+
+.faculty-journal .plate-pair {
+  display: flex;
+  align-items: baseline;
+  gap: 0.18em;
+  margin: 0.08em 0 0.15em;
+  color: var(--plate-ink) !important;
+  font: 400 clamp(2.5rem, 6.5vw, 6.15rem)/0.96 var(--issue-serif);
+  letter-spacing: -0.065em;
+  white-space: nowrap;
+}
+
+.faculty-journal .plate-pair .plate-before {
+  color: var(--plate-a) !important;
+}
+
+.faculty-journal .plate-pair .plate-arrow {
+  font-size: 0.52em;
+  color: var(--plate-muted);
+}
+
+.faculty-journal .plate-pair strong {
+  font-weight: 400;
+  color: var(--plate-b);
+}
+
+.faculty-journal .plate-plot {
+  min-width: 0;
+  display: grid;
+  row-gap: 0.48rem;
+  justify-items: stretch;
+  font: 520 0.735rem/1.1 var(--issue-sans);
+  color: var(--plate-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.faculty-journal .plate-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 0.42rem 0.88rem;
+  margin-bottom: 0.5rem;
+}
+
+.faculty-journal .plate-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--plate-ink);
+}
+
+.faculty-journal .plate-legend span::before {
+  content: "";
+  width: 1.1rem;
+  border-top: 2px solid var(--plate-b);
+}
+
+.faculty-journal .plate-legend .plate-baseline::before {
+  border-top: 2px dashed var(--plate-a);
+}
+
+.faculty-journal .plate-graph {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  min-height: clamp(8rem, 18vw, 15.5rem);
+}
+
+.faculty-journal .plate-y {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  margin-block: -0.365rem -0.27rem;
+}
+
+.faculty-journal .plate-chart {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.faculty-journal .plate-rule {
+  stroke: var(--plate-rule);
+  stroke-width: 1px;
+  opacity: 0.48;
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.faculty-journal .plate-fill {
+  fill: var(--plate-b);
+  opacity: 0.1;
+}
+
+.faculty-journal .plate-series {
+  stroke: var(--plate-b);
+  stroke-width: 2.8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.faculty-journal .plate-series.plate-baseline {
+  stroke: var(--plate-a);
+  stroke-width: 2.3px;
+  stroke-dasharray: 5 4.25;
+}
+
+.faculty-journal .plate-axis {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.15rem;
+  margin-top: 0.2rem;
+  margin-left: 1.75rem;
+}
+
+.faculty-journal :is(.plate-axis, .plate-y) > span,
+.faculty-journal .plate-focus p > span,
+.faculty-journal .plate-unit > span,
+.faculty-journal .plate-arrow {
+  color: var(--plate-muted) !important;
+}
+
+.faculty-journal .issue-cover figcaption {
+  padding: 0.55rem 0 0;
+  color: var(--acad-muted);
+  text-align: end;
+  font: 400 0.76rem/1.5 var(--issue-sans);
+}
+
+.faculty-journal .issue-cover figcaption a,
+.faculty-journal .issue-paper-link cite a {
+  text-decoration: underline;
+  text-decoration-color: var(--issue-line);
+  text-underline-offset: 0.22em;
+}
+
+.faculty-journal .issue-story {
+  display: grid;
+  grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.07fr);
+  align-items: baseline;
+  column-gap: clamp(2.5rem, 6vw, 6.5rem);
+  row-gap: 1rem;
+  margin-top: clamp(1.35rem, 3vw, 2.5rem);
+  padding-bottom: clamp(2.25rem, 6vw, 4.5rem);
+}
+
+.faculty-journal .issue-story h3 {
+  margin: 0;
+  font: 400 clamp(1.95rem, 4.1vw, 3.7rem)/1.06 var(--issue-serif);
+  letter-spacing: -0.037em;
+  text-wrap: balance;
+}
+
+.faculty-journal .issue-story-text > p {
+  margin: 0 0 0.8rem;
+  font: 400 clamp(0.95rem, 1.45vw, 1.06rem)/1.65 var(--issue-sans);
+}
+
+.faculty-journal .issue-paper-link cite {
+  font: 400 0.83rem/1.45 var(--issue-sans);
+}
+
+.faculty-journal .issue-paper-link cite a {
+  color: var(--acad-muted) !important;
+}
+
+.faculty-journal .issue-venue {
+  color: var(--issue-accent);
+  margin: 0 0 0.36rem;
+  font: 650 0.76rem/1.45 var(--issue-sans);
+  letter-spacing: 0.01em;
+}
+
+.faculty-journal .issue-venue time {
+  font-weight: 550;
+  color: var(--acad-muted);
+}
+
+.faculty-journal .issue-theme {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 2.2fr);
+  column-gap: clamp(1.5rem, 5vw, 4.5rem);
+  border-top: 1px solid var(--issue-line);
+  scroll-margin-top: 5.25rem;
+}
+
+.faculty-journal .issue-theme header {
+  padding: clamp(1.35rem, 3vw, 2rem) 0 0;
+}
+
+.faculty-journal .issue-theme header .issue-kicker {
+  margin: 0 0 0.55rem;
+}
+
+.faculty-journal .issue-theme .issue-kicker span {
+  margin-left: 0.32em;
+}
+
+.faculty-journal .issue-theme h3 {
+  margin: 0;
+  font: 400 clamp(1.6rem, 2.95vw, 2.8rem)/1.05 var(--issue-serif);
+  letter-spacing: -0.04em;
+}
+
+.faculty-journal .issue-theme-deck {
+  color: var(--acad-muted);
+  font: 400 0.85rem/1.55 var(--issue-sans);
+  margin-top: 0.7rem;
+  max-width: 24ch;
+}
+
+.faculty-journal .issue-theme li + li {
+  border-top: 1px solid var(--issue-line);
+}
+
+.faculty-journal .issue-paper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 31%);
+  align-items: center;
+  column-gap: clamp(0.8rem, 2.4vw, 2rem);
+  padding: clamp(1.25rem, 3vw, 1.9rem) 0;
+}
+
+.faculty-journal .issue-paper h4 {
+  margin: 0;
+  font: 400 clamp(1.14rem, 1.93vw, 1.6rem)/1.2 var(--issue-serif);
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
+}
+
+.faculty-journal .issue-paper h4 a {
+  color: var(--acad-ink) !important;
+}
+
+.faculty-journal .issue-paper h4 a span,
+.faculty-journal .issue-paper-link a span {
+  margin-left: 0.26em;
+  color: var(--issue-accent);
+  font: 600 0.62em/1 var(--issue-sans);
+  vertical-align: 0.13em;
+}
+
+.faculty-journal .issue-paper-finding {
+  margin: 0.5rem 0 0;
+  color: var(--acad-muted);
+  font: 400 0.88rem/1.55 var(--issue-sans);
+}
+
+.faculty-journal .issue-mini {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  background: var(--issue-mini-paper);
+  padding: 0.42rem 0.18rem;
+}
+
+.faculty-journal .issue-mini svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  font-family: var(--issue-sans);
+  overflow: visible;
+}
+
+.faculty-journal .mini-label {
+  fill: var(--acad-ink);
+  font-size: 14px;
+  font-weight: 550;
+}
+
+.faculty-journal .mini-unit {
+  fill: var(--acad-muted);
+  font-size: 12px;
+}
+
+.faculty-journal .mini-a {
+  --mini-value: var(--issue-accent);
+}
+
+.faculty-journal .mini-b {
+  --mini-value: var(--issue-accent-2);
+}
+
+.faculty-journal .mini-number {
+  fill: var(--mini-value);
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.faculty-journal .mini-number:not([text-anchor]) {
+  text-anchor: end;
+}
+
+.faculty-journal .mini-track {
+  stroke: var(--issue-line);
+  stroke-width: 1.4px;
+}
+
+.faculty-journal .mini-mark {
+  stroke: var(--mini-value);
+  stroke-width: 3.8px;
+  fill: none;
+}
+
+.faculty-journal .mini-hair {
+  stroke: var(--mini-value);
+  stroke-width: 1px;
+  fill: none;
+}
+
+.faculty-journal .mini-dot {
+  fill: var(--mini-value);
+  stroke: var(--issue-mini-paper);
+  stroke-width: 1px;
+}
+
+.faculty-journal .issue-footer {
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--issue-line);
+  text-align: end;
+  background: none;
+}
+
+.faculty-journal .issue-footer a {
+  color: var(--issue-accent) !important;
+  font: 650 0.875rem/1.4 var(--issue-sans);
+  min-height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.faculty-journal :is(a:hover, .issue-paper h4 a:hover, .issue-paper-link cite a:hover) {
+  color: var(--issue-accent) !important;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.2em;
+}
+
+.faculty-home .journal-contact {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--acad-line);
+  border-bottom: 0;
+}
+
+@media (max-width: 52rem) {
+  .faculty-journal .issue-theme {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .faculty-journal .issue-paper {
+    grid-template-columns: minmax(0, 1fr) minmax(172px, 33%);
+  }
+
+  .faculty-journal .issue-theme-deck {
+    max-width: none;
+    margin-bottom: 0.28rem;
+  }
+
+  .faculty-journal .plate-pair {
+    font-size: clamp(2.3rem, 7vw, 4rem);
+  }
+}
+
+@media (max-width: 42rem) {
+  .faculty-journal .issue-theme {
+    display: block;
+  }
+
+  .faculty-journal .issue-plate,
+  .faculty-journal .issue-story {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .faculty-journal .plate-pair {
+    font-size: clamp(3.15rem, 12vw, 4.65rem);
+  }
+
+  .faculty-journal .plate-kicker {
+    font-size: 0.625rem;
+  }
+
+  .faculty-journal .plate-focus {
+    margin-top: 1rem;
+  }
+
+  .faculty-journal .plate-legend {
+    justify-content: start;
+    column-gap: 0.7rem;
+  }
+
+  .faculty-journal .plate-graph {
+    min-height: clamp(7rem, 28vw, 13rem);
+  }
+
+  .faculty-journal .issue-cover figcaption {
+    text-align: start;
+    max-width: 38ch;
+  }
+
+  .faculty-journal .issue-story {
+    padding-bottom: 1.9rem;
+  }
+
+  .faculty-journal .issue-theme-deck {
+    max-width: 42ch;
+    margin-bottom: 0.3rem;
+  }
+}
+
+@media (max-width: 31rem) {
+  .faculty-journal .issue-paper {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.88rem;
+  }
+
+  .faculty-journal .issue-paper h4 {
+    font-size: 1.28rem;
+  }
+
+  .faculty-journal .issue-mini {
+    width: min(100%, 234px);
+  }
+
+  .faculty-journal .issue-span,
+  .faculty-journal .issue-kicker {
+    font-size: 0.625rem;
+    letter-spacing: normal;
+  }
+
+  .faculty-journal .plate-axis,
+  .faculty-journal .plate-plot {
+    font-size: 0.68rem;
+  }
+}
+
+.faculty-journal .issue-scale-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(122px, 29%);
+  align-items: center;
+  column-gap: clamp(0.75rem, 2.55vw, 2rem);
+  padding-block: clamp(1.05rem, 2.8vw, 1.7rem);
+}
+
+.faculty-journal .issue-scale-item + .issue-scale-item {
+  border-top: 1px solid var(--issue-line);
+}
+
+.faculty-journal .scale-track {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 0.7rem 0.75rem 0.8rem;
+  background: var(--issue-mini-paper);
+}
+
+.faculty-journal .scale-track > span {
+  color: var(--issue-accent);
+  font: 650 0.625rem/1.4 var(--issue-sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.faculty-journal .scale-track > div {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  font: 600 0.72rem/1.4 var(--issue-sans);
+  color: var(--acad-ink);
+}
+
+.faculty-journal .scale-track > div i {
+  min-width: 0.5rem;
+  height: 1px;
+  flex: 1;
+  background: var(--issue-accent);
+}
+
+.faculty-journal .scale-note {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.faculty-journal .scale-note h4 {
+  margin: 0;
+  font: 400 clamp(1.1rem, 1.85vw, 1.57rem) / 1.2 var(--issue-serif);
+  letter-spacing: -0.015em;
+  color: var(--acad-ink);
+}
+
+.faculty-journal .scale-note p {
+  margin: 0.36rem 0 0.34rem;
+  color: var(--acad-muted);
+  font: 400 0.88rem/1.55 var(--issue-sans);
+}
+
+.faculty-journal .scale-note > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  min-height: 1.65rem;
+  color: var(--issue-accent) !important;
+  font: 550 0.75rem/1.35 var(--issue-sans);
+  text-decoration: underline;
+  text-decoration-color: var(--issue-line);
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 42rem) {
+  .research-home .issue-lenses {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .research-home .issue-lens {
+    display: grid;
+    grid-template-columns: minmax(6.5rem, 0.82fr) minmax(0, 1.18fr);
+    align-items: center;
+    column-gap: 0.65rem;
+    padding: 0.62rem 0;
+  }
+
+  .research-home .issue-lens + .issue-lens {
+    border-left: 0;
+    border-top: 1px solid var(--issue-line);
+  }
+
+  .research-home .lens-label {
+    margin: 0;
+    gap: 0.35rem;
+  }
+
+  .research-home .lens-label .lens-arrow {
+    margin-left: 0;
+    font-size: 0.8rem;
+  }
+
+  .research-home .lens-evidence {
+    grid-template-columns: 2.1rem minmax(0, 1fr);
+    gap: 0.38rem;
+    font-size: 0.6975rem;
+  }
+
+  .research-home .lens-resolution > span {
+    grid-template-columns: 2.05rem minmax(0, 1fr);
+    column-gap: 0.42rem;
+  }
+
+  .research-home .lens-resolution b {
+    font-size: 0.52rem;
+  }
+
+  .faculty-journal .issue-scale-item {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.75rem;
+  }
+
+  .faculty-journal .scale-track,
+  .faculty-journal .scale-note {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .faculty-journal .scale-track {
+    width: min(100%, 235px);
+  }
+}
+
+@media (max-width: 350px) {
+  .research-home .issue-lens {
+    grid-template-columns: minmax(6.2rem, 0.8fr) minmax(0, 1.2fr);
+    column-gap: 0.5rem;
+  }
+  .research-home .lens-label strong {
+    font-size: 1rem;
+  }
+  .research-home .lens-evidence {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+  }
+}
+
+/* The first view is a faculty profile with a research index, not a separate cover page. */
+.research-home {
+  --issue-serif: var(--acad-serif);
+  --issue-sans: var(--acad-sans);
+}
+
+.research-home > .post-header {
+  display: grid;
+  --home-rail: clamp(11.5rem, 21vw, 15rem);
+  --home-gap: clamp(2rem, 7.5vw, 7rem);
+  grid-template-columns: minmax(0, 1fr) var(--home-rail);
+  grid-template-rows: auto auto auto;
+  grid-template-areas: "identity portrait" "claim portrait" "lenses lenses";
+  align-items: start;
+  column-gap: var(--home-gap);
+  row-gap: 0;
+  padding-block: clamp(2.15rem, 4.2vw, 3.55rem) 0;
+}
+
+.research-home .research-profile {
+  grid-area: identity;
+}
+
+.research-home .research-position {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 0.35rem;
+  color: var(--faculty-hero-accent) !important;
+  font: 650 clamp(0.64rem, 1.2vw, 0.74rem)/1.55 var(--issue-sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.research-home .research-position::before {
+  content: "";
+  height: 1px;
+  width: 1.55rem;
+  background: currentColor;
+}
+
+.research-home > .post-header .post-title {
+  margin: 0;
+  color: var(--faculty-hero-ink) !important;
+  font: 400 clamp(1.85rem, 4.2vw, 3.65rem)/1.04 var(--issue-serif);
+  letter-spacing: -0.032em;
+}
+
+.research-home > .post-header .post-title [lang="zh-CN"] {
+  display: inline-block;
+  margin: 0 0 0 0.18em;
+  color: var(--faculty-hero-muted) !important;
+  font-size: 0.66em;
+  letter-spacing: 0.02em;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+}
+
+.research-home .research-affiliation {
+  margin: 0.52rem 0 0;
+  color: var(--faculty-hero-muted) !important;
+  font: 500 clamp(0.81rem, 1.25vw, 0.99rem)/1.55 var(--issue-sans);
+}
+
+.research-home .research-affiliation a {
+  color: inherit !important;
+  text-decoration: underline;
+  text-decoration-color: var(--faculty-hero-line);
+  text-underline-offset: 0.19em;
+}
+
+.research-home .research-affiliation a:last-child {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+
+.research-home .research-claim {
+  grid-area: claim;
+  margin: clamp(1.4rem, 3vw, 2.45rem) 0 clamp(1.35rem, 3.4vw, 2.35rem);
+}
+
+.research-home .research-claim h2 {
+  max-width: 17ch;
+  margin: 0;
+  color: var(--faculty-hero-ink) !important;
+  font: 400 clamp(2.7rem, 6vw, 5.3rem)/0.99 var(--issue-serif);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.research-home .research-claim .faculty-lead {
+  margin-top: 0.8rem;
+  max-width: 44ch;
+  color: var(--faculty-hero-muted) !important;
+  font: 450 clamp(1rem, 1.6vw, 1.17rem)/1.55 var(--issue-sans);
+  text-wrap: pretty;
+}
+
+.research-home > .post-header .faculty-portrait {
+  grid-area: portrait;
+  align-self: center;
+  margin-bottom: 1.55rem;
+}
+
+.research-home .research-lens-band {
+  --issue-accent: var(--faculty-hero-accent);
+  --issue-accent-2: var(--faculty-hero-ink);
+  --issue-line: var(--faculty-hero-line);
+  --issue-mini-paper: rgb(255 255 255 / 8%);
+  --acad-ink: var(--faculty-hero-ink);
+  --acad-muted: var(--faculty-hero-muted);
+  --acad-paper: var(--site-banner);
+  grid-area: lenses;
+}
+
+.research-home .research-lens-band .issue-lenses {
+  margin: 0;
+  border-bottom: 0;
+}
+
+.research-home .research-lens-band .issue-lens {
+  padding-block: clamp(0.85rem, 2vw, 1.22rem);
+}
+
+.research-home .research-lens-band .lens-evidence span,
+.research-home .research-lens-band .lens-label strong,
+.research-home .research-lens-band .lens-label .lens-no,
+.research-home .research-lens-band .lens-label .lens-arrow {
+  color: var(--faculty-hero-ink) !important;
+}
+
+.research-home .research-lens-band .lens-evidence svg {
+  color: var(--faculty-hero-accent);
+}
+
+.research-home .research-lens-band .lens-resolution b,
+.research-home .research-lens-band .lens-label .lens-no,
+.research-home .research-lens-band .lens-label .lens-arrow {
+  color: var(--faculty-hero-accent) !important;
+}
+
+.research-home .research-lens-band .issue-lens:hover .lens-label strong {
+  text-decoration: underline;
+  text-decoration-color: var(--faculty-hero-line);
+  text-underline-offset: 0.24em;
+}
+
+.research-home article > .faculty-journal {
+  padding-top: clamp(1.85rem, 5vw, 3.9rem);
+  scroll-margin-top: 65px;
+}
+
+.research-home .research-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--issue-line);
+}
+
+.research-home .research-section-heading h2 {
+  margin: 0;
+  font: 400 clamp(1.65rem, 2.9vw, 2.5rem)/1.05 var(--issue-serif);
+  letter-spacing: -0.03em;
+  color: var(--acad-ink);
+}
+
+.research-home .research-section-heading span {
+  font: 650 0.67rem/1.45 var(--issue-sans);
+  color: var(--issue-accent);
+  text-align: end;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.research-home .faculty-journal .issue-theme {
+  display: block;
+  padding-block: clamp(1.8rem, 4.9vw, 4.1rem) clamp(1.8rem, 4.25vw, 3.5rem);
+}
+
+.research-home .faculty-journal .issue-theme:first-of-type {
+  border-top: 0;
+}
+
+.research-home .faculty-journal .chapter-heading {
+  display: grid;
+  grid-template-columns: minmax(6.4rem, 0.48fr) minmax(0, 2.52fr);
+  column-gap: clamp(1.3rem, 5vw, 5.5rem);
+  align-items: baseline;
+  padding: 0 0 clamp(1.18rem, 2.6vw, 2.25rem);
+}
+
+.research-home .chapter-label {
+  display: flex;
+  gap: 0.48rem;
+  align-items: baseline;
+  white-space: nowrap;
+}
+
+.research-home .chapter-label span {
+  color: var(--issue-accent);
+  font: 650 0.72rem/1.5 var(--issue-sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.research-home .chapter-label span:first-of-type {
+  border-right: 1px solid var(--issue-line);
+  padding-right: 0.48rem;
+}
+
+.research-home .faculty-journal .chapter-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.9fr);
+  column-gap: 1.8rem;
+  align-items: baseline;
+}
+
+.research-home .faculty-journal .chapter-heading h3 {
+  margin: 0;
+  font: 400 clamp(1.95rem, 3.45vw, 3.15rem)/1.04 var(--issue-serif);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.research-home .faculty-journal .chapter-heading .issue-theme-deck {
+  margin: 0;
+  max-width: 34ch;
+  font-size: 0.9rem;
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography > li {
+  border-top: 1px solid var(--issue-line);
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography > li:first-child {
+  padding-right: clamp(0.8rem, 2.8vw, 2.25rem);
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography > li + li {
+  border-left: 1px solid var(--issue-line);
+  padding-left: clamp(0.8rem, 2.8vw, 2.25rem);
+}
+
+.research-home .faculty-journal .chapter-content .issue-paper {
+  grid-template-columns: minmax(0, 1fr) minmax(192px, 37%);
+  align-items: start;
+  gap: 0.8rem clamp(0.75rem, 1.6vw, 1.45rem);
+  padding: clamp(0.9rem, 2.2vw, 1.45rem) 0 0;
+}
+
+.research-home .faculty-journal .chapter-content .issue-mini {
+  align-self: center;
+}
+
+.research-home .faculty-journal .chapter-content .issue-story {
+  padding-bottom: clamp(1.45rem, 3vw, 2.5rem);
+}
+
+.research-home .faculty-journal .issue-scale-evidence {
+  border-top: 1px solid var(--issue-line);
+}
+
+.research-home .faculty-journal .issue-scale-item {
+  padding-block: clamp(1rem, 2.85vw, 1.75rem);
+}
+
+.research-home .faculty-journal .issue-scale-item:last-child {
+  padding-bottom: 0;
+}
+
+.research-home .faculty-journal .issue-footer {
+  text-align: left;
+}
+
+.research-home .academic-life {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 0.87fr);
+  gap: clamp(1.75rem, 7vw, 6rem);
+  margin-top: clamp(2.6rem, 7vw, 5.5rem);
+  padding-block: 1.5rem clamp(2rem, 4.5vw, 3.25rem);
+  border-top: 1px solid var(--acad-line);
+}
+
+.research-home .academic-life h2,
+.research-home .research-contact h2 {
+  margin: 0 0 0.65rem;
+  font: 400 clamp(1.45rem, 2.55vw, 1.95rem)/1.15 var(--issue-serif);
+  letter-spacing: -0.023em;
+  color: var(--acad-ink);
+}
+
+.research-home .academic-life .faculty-bio {
+  margin: 0;
+}
+
+.research-home .academic-life .faculty-bio p,
+.research-home .home-news .news td {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--acad-muted);
+}
+
+.research-home .academic-directory,
+.research-home .contact-profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.15rem;
+}
+
+.research-home .academic-directory {
+  margin-top: 0.9rem;
+}
+
+.research-home .academic-directory a,
+.research-home .home-news-more,
+.research-home .contact-profiles a,
+.research-home .research-contact-overview a {
+  color: var(--acad-teal) !important;
+  font: 600 0.82rem/1.4 var(--issue-sans);
+  text-decoration: underline;
+  text-decoration-color: var(--acad-line);
+  text-underline-offset: 0.24em;
+}
+
+.research-home .home-news .news {
+  margin-top: 0;
+}
+
+.research-home .home-news .news .table-responsive {
+  max-height: none !important;
+}
+
+.research-home .home-news .news table :is(th, td) {
+  padding-block: 0.28rem;
+  vertical-align: baseline;
+}
+
+.research-home .home-news-more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.85rem;
+  gap: 0.36rem;
+  margin-top: 0.5rem;
+}
+
+.research-home .research-contact {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: start;
+  gap: 0.95rem clamp(1rem, 5vw, 4rem);
+  padding-block: 1.2rem 0.25rem;
+  border-top: 1px solid var(--acad-line);
+}
+
+.research-home .research-contact h2 {
+  font-size: clamp(1.35rem, 2vw, 1.6rem);
+}
+
+.research-home .research-contact address,
+.research-home .research-contact address p {
+  margin: 0;
+  font: 400 0.83rem/1.56 var(--issue-sans);
+  color: var(--acad-muted);
+}
+
+.research-home .research-contact address p:first-child {
+  margin-bottom: 0.24rem;
+}
+
+.research-home .contact-profiles a {
+  min-height: 1.65rem;
+  line-height: 1.65rem;
+}
+
+.research-home #about,
+.research-home #contact {
+  scroll-margin-top: 5.25rem;
+}
+
+@media (max-width: 64rem) {
+  .research-home .faculty-journal .chapter-heading {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.55rem;
+  }
+
+  .research-home .faculty-journal .chapter-overview {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.55rem;
+  }
+
+  .research-home .faculty-journal .chapter-heading h3 {
+    max-width: 24ch;
+  }
+
+  .research-home .faculty-journal .chapter-heading .issue-theme-deck {
+    max-width: 56ch;
+  }
+
+  .research-home .faculty-journal .chapter-content > .bibliography {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .research-home .faculty-journal .chapter-content > .bibliography > li:first-child,
+  .research-home .faculty-journal .chapter-content > .bibliography > li + li {
+    padding-inline: 0;
+    border-left: 0;
+  }
+
+  .research-home .faculty-journal .chapter-content > .bibliography > li:not(:last-child) {
+    padding-bottom: clamp(0.9rem, 2.2vw, 1.45rem);
+  }
+
+  .research-home .faculty-journal .chapter-content .issue-paper {
+    grid-template-columns: minmax(0, 1fr) minmax(174px, 29%);
+  }
+}
+
+@media (max-width: 42rem) {
+  .research-home > .post-header {
+    --home-rail: clamp(4.75rem, 28vw, 8rem);
+    --home-gap: 0.85rem;
+    grid-template-areas: "identity portrait" "claim claim" "lenses lenses";
+    padding-top: clamp(1.45rem, 5.7vw, 2.25rem);
+  }
+
+  .research-home .research-profile {
+    align-self: center;
+  }
+
+  .research-home > .post-header .post-title {
+    font-size: clamp(1.8rem, 7.3vw, 3rem);
+    text-wrap: pretty;
+  }
+
+  .research-home > .post-header .faculty-portrait {
+    margin-bottom: 0;
+  }
+
+  .research-home .research-position {
+    letter-spacing: normal;
+  }
+
+  .research-home .research-position::before {
+    width: 1rem;
+  }
+
+  .research-home .research-claim {
+    margin-block: 1.32rem 1.15rem;
+  }
+
+  .research-home .research-claim h2 {
+    max-width: 19ch;
+    text-wrap: pretty;
+    font-size: clamp(2.25rem, 9.7vw, 3.65rem);
+  }
+
+  .research-home .research-claim .faculty-lead {
+    margin-top: 0.62rem;
+  }
+
+  .research-home .research-lens-band .issue-lens {
+    padding-block: 0.53rem;
+  }
+
+  .research-home .research-lens-band .issue-lens:last-child {
+    padding-bottom: 0.85rem;
+  }
+
+  .research-home .academic-life,
+  .research-home .research-contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 31rem) {
+  .research-home .faculty-journal .chapter-content .issue-paper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Five text roles and a common rhythm for the research homepage.
+   Small SVG labels remain native to their chart coordinate systems. */
+.research-home {
+  --type-note: 0.8125rem;
+  --type-body: 1rem;
+  --type-item: 1.25rem;
+  --type-heading: clamp(1.65rem, 2.4vw, 2rem);
+  --type-display: clamp(2.1rem, 4.2vw, 3.55rem);
+  --lead-note: 1.42;
+  --lead-body: 1.6;
+  --lead-item: 1.23;
+  --lead-heading: 1.14;
+  --lead-display: 1.09;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --column-gap: clamp(var(--space-4), 3vw, var(--space-6));
+}
+
+.research-home .research-claim h2 {
+  max-width: 19ch;
+  font: 400 var(--type-display) / var(--lead-display) var(--issue-serif);
+  letter-spacing: -0.035em;
+}
+
+.research-home > .post-header .post-title,
+.research-home .research-section-heading h2,
+.research-home .faculty-journal .chapter-heading h3,
+.research-home .faculty-journal .issue-story h3,
+.research-home .academic-life h2,
+.research-home .research-contact h2 {
+  font: 400 var(--type-heading) / var(--lead-heading) var(--issue-serif);
+  letter-spacing: -0.022em;
+}
+
+.research-home > .post-header .post-title [lang="zh-CN"] {
+  font-size: var(--type-item);
+  letter-spacing: normal;
+}
+
+.research-home .lens-label strong,
+.research-home .faculty-journal .issue-paper h4,
+.research-home .faculty-journal .scale-note h4 {
+  font: 400 var(--type-item) / var(--lead-item) var(--issue-serif);
+  letter-spacing: -0.008em;
+}
+
+.research-home .research-affiliation,
+.research-home .research-claim .faculty-lead,
+.research-home .faculty-journal .chapter-heading .issue-theme-deck,
+.research-home .faculty-journal .issue-paper-finding,
+.research-home .faculty-journal .issue-story-text > p,
+.research-home .faculty-journal .scale-note p,
+.research-home .academic-life .faculty-bio p,
+.research-home .home-news .news td,
+.research-home .research-contact address,
+.research-home .research-contact address p {
+  font: 400 var(--type-body) / var(--lead-body) var(--issue-sans);
+}
+
+.research-home .lens-label .lens-no,
+.research-home .lens-label .lens-arrow,
+.research-home .lens-evidence,
+.research-home .lens-resolution b,
+.research-home .research-position,
+.research-home .chapter-number,
+.research-home .faculty-journal .issue-venue,
+.research-home .faculty-journal .issue-paper-link cite,
+.research-home .faculty-journal .plate-kicker,
+.research-home .faculty-journal .plate-plot,
+.research-home .faculty-journal .plate-axis,
+.research-home .faculty-journal .plate-unit,
+.research-home .faculty-journal .plate-focus p,
+.research-home .faculty-journal .issue-cover figcaption,
+.research-home .faculty-journal .scale-track > span,
+.research-home .faculty-journal .scale-track > div,
+.research-home .faculty-journal .scale-note > a,
+.research-home .academic-directory a,
+.research-home .home-news .news th,
+.research-home .home-news-more,
+.research-home .research-contact-overview a,
+.research-home .contact-profiles a,
+.research-home .faculty-journal .issue-footer a {
+  font: 500 var(--type-note) / var(--lead-note) var(--issue-sans);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.research-home .research-position::before {
+  display: none;
+}
+
+.research-home .research-position,
+.research-home .lens-label .lens-no,
+.research-home .chapter-number,
+.research-home .faculty-journal .issue-venue,
+.research-home .faculty-journal .scale-track > span {
+  font-weight: 600;
+}
+
+.research-home > .post-header {
+  column-gap: var(--column-gap);
+  padding-top: clamp(var(--space-5), 4vw, var(--space-7));
+}
+
+.research-home .research-affiliation {
+  margin-top: var(--space-2);
+}
+
+.research-home .research-claim {
+  margin-block: var(--space-5) var(--space-6);
+}
+
+.research-home .research-claim .faculty-lead {
+  margin-top: var(--space-3);
+  max-width: 47ch;
+}
+
+.research-home > .post-header .faculty-portrait {
+  align-self: center;
+  margin-bottom: var(--space-4);
+}
+
+.research-home .research-lens-band .issue-lens {
+  min-width: 0;
+  padding: var(--space-4) var(--space-5);
+}
+
+.research-home .research-lens-band .issue-lens:first-child {
+  padding-left: 0;
+}
+
+.research-home .research-lens-band .lens-label .lens-no {
+  margin-right: var(--space-1);
+}
+
+.research-home .research-lens-band .lens-label {
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.research-home .research-lens-band .lens-evidence {
+  gap: var(--space-2);
+}
+
+.research-home .research-lens-band .lens-resolution {
+  gap: var(--space-1);
+}
+
+.research-home .research-lens-band .lens-resolution > span {
+  grid-template-columns: 2.9rem minmax(0, 1fr);
+  column-gap: var(--space-2);
+}
+
+.research-home article > .faculty-journal {
+  padding-top: var(--space-7);
+}
+
+.research-home .research-section-heading {
+  padding-bottom: var(--space-3);
+}
+
+.research-home .faculty-journal .issue-theme {
+  padding-block: var(--space-6);
+}
+
+.research-home .faculty-journal .chapter-heading {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--column-gap);
+  align-items: start;
+  padding-bottom: var(--space-5);
+}
+
+.research-home .chapter-title {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.research-home .chapter-number {
+  color: var(--issue-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.research-home .faculty-journal .chapter-heading h3 {
+  max-width: 27ch;
+  text-wrap: pretty;
+}
+
+.research-home .faculty-journal .chapter-heading .issue-theme-deck {
+  max-width: 45ch;
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography {
+  column-gap: var(--column-gap);
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography > li:first-child,
+.research-home .faculty-journal .chapter-content > .bibliography > li + li {
+  padding-inline: 0;
+  border-left: 0;
+}
+
+.research-home .faculty-journal .chapter-content .issue-paper {
+  gap: var(--space-3) var(--space-4);
+  padding-top: var(--space-4);
+  align-items: start;
+}
+
+.research-home .faculty-journal .chapter-content .issue-mini {
+  align-self: start;
+  padding: var(--space-2) var(--space-1);
+}
+
+.research-home .faculty-journal .issue-plate {
+  gap: var(--column-gap);
+  padding: var(--space-6);
+}
+
+.research-home .faculty-journal .plate-pair,
+.research-home .faculty-journal .plate-pair strong {
+  font: 400 var(--type-heading) / var(--lead-heading) var(--issue-serif);
+  letter-spacing: -0.018em;
+}
+
+.research-home .faculty-journal .plate-pair .plate-arrow {
+  font-size: var(--type-item);
+}
+
+.research-home .faculty-journal .plate-graph {
+  min-height: clamp(7.5rem, 14vw, 12rem);
+}
+
+.research-home .faculty-journal .plate-kicker {
+  gap: var(--space-2);
+}
+
+.research-home .faculty-journal .plate-focus p,
+.research-home .faculty-journal .plate-unit {
+  margin-block: var(--space-1);
+}
+
+.research-home .faculty-journal .chapter-content .issue-story {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--column-gap);
+  margin-top: var(--space-4);
+  padding-bottom: var(--space-5);
+  row-gap: var(--space-3);
+  align-items: start;
+}
+
+.research-home .faculty-journal .issue-scale-item {
+  column-gap: var(--column-gap);
+  padding-block: var(--space-4);
+}
+
+.research-home .faculty-journal .issue-footer {
+  padding-top: var(--space-3);
+}
+
+.research-home .academic-life {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--column-gap);
+  margin-top: var(--space-7);
+  padding-block: var(--space-5) var(--space-6);
+}
+
+.research-home .academic-life h2,
+.research-home .research-contact h2 {
+  margin-bottom: var(--space-3);
+}
+
+.research-home .academic-life .faculty-bio p + p {
+  margin-top: var(--space-3);
+}
+
+.research-home .academic-directory,
+.research-home .home-news-more {
+  margin-top: var(--space-3);
+}
+
+.research-home .research-contact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--column-gap);
+  padding-block: var(--space-5) var(--space-3);
+}
+
+.research-home .research-contact-overview a {
+  overflow-wrap: anywhere;
+}
+
+.research-home .contact-profiles a {
+  min-height: 1.65rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+body:has(.research-home) #navbar .nav-item > .nav-link {
+  font: 500 0.8125rem/1.42 var(--acad-sans);
+}
+
+@media (max-width: 64rem) {
+  .research-home .chapter-title {
+    grid-template-columns: 1.4rem minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 42rem) {
+  .research-home > .post-header {
+    column-gap: var(--space-3);
+    padding-top: var(--space-5);
+  }
+
+  .research-home .research-position {
+    margin-bottom: var(--space-1);
+  }
+
+  .research-home .research-claim {
+    margin-block: var(--space-5);
+  }
+
+  .research-home .research-claim .faculty-lead,
+  .research-home .research-affiliation {
+    margin-top: var(--space-2);
+  }
+
+  .research-home > .post-header .faculty-portrait {
+    margin-bottom: 0;
+  }
+
+  .research-home .research-lens-band .issue-lens {
+    grid-template-columns: minmax(7.1rem, 0.89fr) minmax(0, 1.11fr);
+    gap: var(--space-2);
+    padding: var(--space-2) 0;
+  }
+
+  .research-home .research-lens-band .issue-lens:last-child {
+    padding-bottom: var(--space-3);
+  }
+
+  .research-home .research-lens-band .lens-label {
+    gap: 0.32rem;
+    margin-bottom: 0;
+  }
+
+  .research-home .research-lens-band .lens-label .lens-no {
+    margin-right: 0;
+  }
+
+  .research-home .research-lens-band .lens-label strong {
+    font-size: var(--type-body);
+  }
+
+  .research-home .research-lens-band .lens-evidence {
+    grid-template-columns: 1.45rem minmax(0, 1fr);
+    gap: var(--space-1);
+  }
+
+  .research-home .research-lens-band .lens-resolution > span {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    column-gap: var(--space-1);
+  }
+
+  .research-home article > .faculty-journal {
+    padding-top: var(--space-6);
+  }
+
+  .research-home .faculty-journal .chapter-heading,
+  .research-home .faculty-journal .chapter-content .issue-story,
+  .research-home .academic-life,
+  .research-home .research-contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .research-home .faculty-journal .chapter-heading {
+    row-gap: var(--space-3);
+    padding-bottom: var(--space-4);
+  }
+
+  .research-home .faculty-journal .issue-theme,
+  .research-home .academic-life,
+  .research-home .research-contact {
+    padding-block: var(--space-5);
+  }
+
+  .research-home .faculty-journal .issue-plate {
+    padding: var(--space-4);
+  }
+
+  .research-home .faculty-journal .plate-focus {
+    margin-top: var(--space-3);
+  }
+
+  .research-home .academic-life {
+    margin-top: var(--space-6);
+    row-gap: var(--space-5);
+  }
+
+  .research-home .research-contact {
+    row-gap: var(--space-4);
+  }
+}
+
+/* Let the figures lead. Keep the existing five text roles and grid edges. */
+.research-home .research-claim h2 {
+  max-width: none;
+}
+
+.research-home .faculty-journal .chapter-heading {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.research-home .faculty-journal .chapter-heading h3 {
+  max-width: 38ch;
+}
+
+.research-home .faculty-journal .chapter-content .issue-paper {
+  grid-template-columns: minmax(195px, 46%) minmax(0, 1fr);
+}
+
+.research-home .faculty-journal .chapter-content .issue-mini {
+  padding: 0;
+}
+
+.research-home .faculty-journal .chapter-content .issue-story {
+  display: block;
+  margin-top: var(--space-4);
+  padding-bottom: var(--space-5);
+}
+
+.research-home .faculty-journal .issue-cover-copy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--column-gap);
+  row-gap: var(--space-3);
+  align-items: end;
+}
+
+.research-home .faculty-journal .issue-cover-copy h4 {
+  margin: 0;
+  font: 400 var(--type-item) / var(--lead-item) var(--issue-serif);
+  letter-spacing: -0.008em;
+  text-wrap: pretty;
+}
+
+.research-home .faculty-journal .issue-cover-copy h4 a {
+  color: var(--acad-ink) !important;
+}
+
+.research-home .faculty-journal .issue-cover-copy h4 a span {
+  color: var(--issue-accent);
+  margin-left: var(--space-1);
+  font-size: 0.72em;
+}
+
+.research-home .faculty-journal .issue-cover-copy .issue-paper-finding {
+  margin: 0;
+}
+
+.research-home .faculty-journal .plate-feature {
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.research-home .faculty-journal .scale-citations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--column-gap);
+  row-gap: var(--space-3);
+  padding-top: var(--space-4);
+}
+
+.research-home .faculty-journal .scale-citation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+
+.research-home .faculty-journal .scale-citation > span,
+.research-home .faculty-journal .scale-citation > a {
+  font: 500 var(--type-note) / var(--lead-note) var(--issue-sans);
+}
+
+.research-home .faculty-journal .scale-citation > span {
+  color: var(--acad-muted);
+}
+
+.research-home .faculty-journal .scale-citation > a {
+  color: var(--issue-accent) !important;
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.6rem;
+  gap: var(--space-1);
+  text-decoration: underline;
+  text-decoration-color: var(--issue-line);
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 64rem) {
+  .research-home .faculty-journal .chapter-content .issue-paper {
+    grid-template-columns: minmax(183px, 39%) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 42rem) {
+  .research-home .faculty-journal .issue-cover-copy,
+  .research-home .faculty-journal .scale-citations {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 31rem) {
+  .research-home .faculty-journal .chapter-content .issue-paper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .research-home .faculty-journal .chapter-content .issue-mini {
+    width: min(100%, 275px);
+  }
+}
+
+.faculty-journal .plate-peak-guide {
+  stroke: var(--plate-rule);
+  opacity: 0.82;
+  stroke-width: 1.1px;
+  stroke-dasharray: 2.2 3;
+  vector-effect: non-scaling-stroke;
+}
+.faculty-journal .plate-peak {
+  stroke: var(--plate-paper);
+  stroke-width: 1.5px;
+  vector-effect: non-scaling-stroke;
+}
+.faculty-journal .plate-peak.plate-baseline {
+  fill: var(--plate-a);
+}
+.faculty-journal .plate-peak.plate-response {
+  fill: var(--plate-b);
+}
+.faculty-journal .plate-glaze-stop {
+  stop-color: var(--plate-b);
+}
+.faculty-journal .plate-fill {
+  fill: url(#plate-demand-glaze);
+  opacity: 1;
+}
+
+/* Each secondary publication opens with a full illustration, on the same
+   column edges as the lead and the surrounding research index. */
+.research-home .faculty-journal .chapter-content > .bibliography {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--column-gap);
+  row-gap: var(--space-5);
+}
+
+.research-home .faculty-journal .chapter-content > .bibliography > li {
+  padding-bottom: 0;
+}
+
+.research-home .faculty-journal .chapter-content .issue-paper {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-3);
+}
+
+.research-home .faculty-journal .chapter-content .issue-mini {
+  width: 100%;
+  max-width: none;
+  align-self: start;
+  padding: 0;
+}
+
+.research-home .faculty-journal .chapter-content .issue-paper-text {
+  min-width: 0;
+}
+
+.research-home .faculty-journal .chapter-content .issue-paper-finding {
+  max-width: 50ch;
+}
+
+@media (max-width: 42rem) {
+  .research-home .faculty-journal .chapter-content > .bibliography {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.research-home .faculty-journal .issue-figure-block {
+  min-width: 0;
+}
+
+.research-home .faculty-journal .issue-figure-source {
+  margin: var(--space-1) 0 0;
+  color: var(--acad-muted);
+  font: 400 var(--type-note) / var(--lead-note) var(--issue-sans);
+}
+
+.research-home .faculty-journal .issue-figure-source a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+  text-decoration: underline;
+  text-decoration-color: var(--issue-line);
+  text-underline-offset: 0.18em;
+}
+
+/* Scientific plates for four secondary papers; the lead figure is unaffected. */
+.faculty-journal .issue-mini.issue-academic-plate {
+  margin: 0;
+  padding: 0;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--plate-ink);
+  border: 1px solid var(--plate-glow);
+  background-color: var(--plate-paper);
+  background-image:
+    radial-gradient(ellipse at 79% 15%, var(--plate-glow), transparent 83%), linear-gradient(114deg, var(--plate-paper-edge), var(--plate-paper));
+}
+.faculty-journal .issue-mini.issue-academic-plate .ja {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--issue-sans, Arial, sans-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  overflow: hidden;
+}
+.ja .a-b {
+  --a-data: var(--plate-b);
+}
+.ja .a-v {
+  --a-data: var(--plate-a);
+}
+.ja .a-muted {
+  --a-data: var(--plate-muted);
+}
+.ja :is(.a-title, .a-label, .a-note, .a-scale, .a-panel, .a-number) {
+  font-size: 22px;
+  fill: var(--plate-ink);
+}
+.ja .a-title {
+  font-size: 25px;
+  font-weight: 625;
+}
+.ja .a-panel {
+  font-size: 23px;
+  font-weight: 580;
+}
+.ja .a-note,
+.ja .a-scale {
+  fill: var(--plate-muted);
+}
+.ja .a-number {
+  fill: var(--a-data);
+  font-weight: 650;
+}
+.ja .a-rule,
+.ja .a-grid,
+.ja .a-dashed,
+.ja .a-measure {
+  fill: none;
+  stroke: var(--plate-rule);
+  stroke-width: 1.6px;
+}
+.ja .a-grid {
+  opacity: 0.48;
+}
+.ja .a-dashed {
+  stroke-dasharray: 4 5;
+  opacity: 0.73;
+}
+.ja .a-measure {
+  stroke: var(--plate-muted);
+  opacity: 0.7;
+}
+.ja .a-bracket {
+  fill: none;
+  stroke: var(--a-data);
+  stroke-width: 3.6px;
+}
+.ja .a-band {
+  fill: var(--a-data);
+  opacity: 0.25;
+}
+.ja .a-dot {
+  fill: var(--a-data);
+  stroke: var(--plate-paper);
+  stroke-width: 2.4px;
+}
+.ja .a-bar {
+  fill: var(--a-data);
+}
+.ja .a-track {
+  fill: var(--plate-rule);
+  opacity: 0.44;
+}
+.ja .a-hatch {
+  stroke: var(--plate-paper);
+  stroke-width: 2.6px;
+  opacity: 0.72;
+}
+
+/* Optional, local SVG highlights. The underlying marks, axes and page never move. */
+.research-home .chapter-toggle {
+  display: none;
+}
+
+.research-home .faculty-journal :is(.motion-outcome-edge, .motion-range-halo, .motion-gap-line, .motion-projection-edge, .motion-peak-ring) {
+  fill: none;
+  opacity: 0;
+  pointer-events: none;
+  vector-effect: non-scaling-stroke;
+}
+
+@supports selector(section:has(input:checked)) {
+  .research-home .chapter-toggle {
+    display: inline-flex;
+    color: var(--issue-accent);
+    cursor: pointer;
+    justify-self: end;
+    align-self: center;
+    align-items: center;
+    gap: var(--space-2);
+    min-block-size: 44px;
+    width: fit-content;
+    margin: 0;
+    padding-inline: var(--space-2);
+    font: 500 var(--type-note) / var(--lead-note) var(--issue-sans);
+  }
+
+  @media (min-width: 55rem) {
+    .research-home .faculty-journal .chapter-heading {
+      grid-template-columns: minmax(0, 1fr) max-content;
+      align-items: center;
+    }
+  }
+
+  .research-home .chapter-toggle input {
+    flex: 0 0 1em;
+    width: 1em;
+    height: 1em;
+    margin: 0;
+    accent-color: var(--issue-accent);
+    cursor: pointer;
+  }
+
+  .research-home .chapter-toggle:focus-within {
+    outline: 2px solid var(--issue-accent);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+
+  .research-home .chapter-toggle input:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  .research-home .chapter-toggle:hover span {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  /* Sectors: fixed bar outlines, then the adjacent reported scenario intervals. */
+  .research-home .motion-outcome-edge {
+    stroke: var(--plate-ink);
+    stroke-width: 1.15px;
+  }
+  .research-home .motion-range-halo {
+    stroke: var(--a-data);
+    stroke-width: 4px;
+    stroke-linecap: round;
+  }
+  #coupled-sectors:has(.chapter-toggle input:checked) .motion-outcome-edge {
+    opacity: 0.78;
+  }
+  #coupled-sectors:has(.chapter-toggle input:checked) .motion-range-halo {
+    opacity: 0.4;
+  }
+
+  /* Linked systems: highlight each actual comparison together, not as a time series. */
+  .research-home .motion-gap-line {
+    stroke: var(--plate-ink);
+    stroke-width: 1.75px;
+  }
+  .research-home .motion-projection-edge {
+    stroke: var(--plate-ink);
+    stroke-width: 1.1px;
+  }
+  #linked-systems:has(.chapter-toggle input:checked) :is(.motion-gap-line, .motion-projection-edge) {
+    opacity: 0.85;
+  }
+  #linked-systems:has(.chapter-toggle input:checked) .motion-gap-label {
+    fill: var(--plate-ink);
+  }
+
+  /* Scale: stationary rings identify the reported peak times; both curves stay put. */
+  .research-home .motion-peak-ring {
+    stroke: var(--plate-ink);
+    stroke-width: 1.65px;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  #modeling-scales:has(.chapter-toggle input:checked) .motion-peak-ring {
+    opacity: 0.9;
+  }
+
+  @media (max-width: 42rem) {
+    .research-home .chapter-toggle {
+      justify-self: start;
+      margin-inline-start: 1.4rem;
+      margin-block-start: calc(-1 * var(--space-2));
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .research-home .motion-outcome-edge {
+      transition: opacity 180ms ease-out;
+    }
+    .research-home .motion-range-halo {
+      transition: opacity 210ms ease-out;
+    }
+    #coupled-sectors:has(.chapter-toggle input:checked) .motion-range-halo {
+      transition-delay: 90ms;
+    }
+    .research-home :is(.motion-gap-line, .motion-projection-edge) {
+      transition: opacity 210ms ease-in-out;
+    }
+    .research-home .motion-gap-label {
+      transition: fill 210ms ease-in-out;
+    }
+    #modeling-scales:has(.chapter-toggle input:checked) .motion-peak-ring {
+      animation: research-peak-focus 260ms ease-out both;
+    }
+  }
+}
+
+@keyframes research-peak-focus {
+  from {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+  to {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+}
+
+@media print {
+  .research-home .chapter-toggle {
+    display: none;
+  }
+  .research-home :is(.motion-outcome-edge, .motion-range-halo, .motion-gap-line, .motion-projection-edge, .motion-peak-ring) {
+    display: none;
+  }
+}

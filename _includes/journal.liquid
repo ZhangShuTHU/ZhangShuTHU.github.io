@@ -1,0 +1,31 @@
+<section aria-labelledby="journal-heading" class="faculty-journal" id="selected-research">
+  <header class="research-section-heading">
+    <h2 id="journal-heading">Research</h2>
+  </header>
+  {% for theme in page.journal.themes %}
+    {% assign journal_keys = theme.keys | join: '||key=' %}
+    <section id="{{ theme.id | escape }}" class="issue-theme" aria-labelledby="{{ theme.id | escape }}-heading">
+      <header class="chapter-heading">
+        <div class="chapter-title">
+          <span class="chapter-number" aria-hidden="true">{{ theme.number }}</span>
+          <h3 id="{{ theme.id | escape }}-heading">{{ theme.title | escape }}</h3>
+        </div>
+        <label class="chapter-toggle">
+          <input type="checkbox" aria-controls="{{ theme.id | escape }}-figures">
+          <span>{{ theme.highlight | escape }}</span>
+        </label>
+      </header>
+      <div class="chapter-content" id="{{ theme.id | escape }}-figures">
+        {% if theme.id == 'modeling-scales' %}
+          {% include journal-lead.liquid %}
+          {% include journal-scales.liquid %}
+        {% else %}
+          {% bibliography --group_by none --template journal-paper --query @article[key={{journal_keys}}] %}
+        {% endif %}
+      </div>
+    </section>
+  {% endfor %}
+  <footer class="issue-footer">
+    <a href="{{ '/publications/' | relative_url }}">View all publications <span aria-hidden="true">↗</span></a>
+  </footer>
+</section>

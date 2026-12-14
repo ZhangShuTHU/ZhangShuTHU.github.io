@@ -124,6 +124,9 @@
   <link rel="stylesheet" href="{{ '/assets/css/al-folio-cv.css' | relative_url | bust_file_cache }}">
 {% endif %}
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+{% if page.utility_alternate %}
+  <link rel="alternate" hreflang="{{ page.utility_alternate_lang }}" href="{{ page.utility_alternate | absolute_url }}">
+{% endif %}
 
 {% if site.enable_darkmode %}
   <!-- Dark Mode -->
@@ -207,6 +210,28 @@
   {% include plugins/al_marimo_styles.liquid %}
 {% endif %}
 
+{% if site.back_to_top %}
+  <script>
+    // The bundled template calls this even if the CDN is unreachable.
+    // The actual library replaces this no-op when its classic script loads.
+    window.addBackToTop = window.addBackToTop || function () {};
+  </script>
+{% endif %}
+
+<script>
+  document.documentElement.classList.add('academic-nav-js');
+  // If the site script fails to load, leave all navigation destinations visible.
+  window.addEventListener(
+    'DOMContentLoaded',
+    () => {
+      if (!document.querySelector('#navbar[data-nav-ready]')) {
+        document.documentElement.classList.remove('academic-nav-js');
+      }
+    },
+    { once: true }
+  );
+</script>
+
 <!-- Site colors and compact content styles. -->
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-foundation.css' | relative_url | bust_file_cache }}">
@@ -216,3 +241,17 @@
 <link rel="stylesheet" href="{{ '/assets/css/academic-composition.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-daylight.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-night.css' | relative_url | bust_file_cache }}">
+
+{% if page.layout == 'publications' %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic-publications.css' | relative_url | bust_file_cache }}">
+{% endif %}
+{% if page.layout == 'project' or page.layout == 'project-index' %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic-projects.css' | relative_url | bust_file_cache }}">
+{% endif %}
+{% if page.utility_style %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic-utility.css' | relative_url | bust_file_cache }}">
+{% endif %}
+{% if page.layout == 'faculty' and page.selected_papers and page.journal %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic-journal.css' | relative_url | bust_file_cache }}">
+{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/academic-motion.css' | relative_url | bust_file_cache }}">

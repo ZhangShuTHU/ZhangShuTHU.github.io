@@ -53,3 +53,23 @@ html:root:not([data-theme="dark"]) .post:not(.faculty-home) > .post-header::befo
       radial-gradient(ellipse 64% 74% at 94% 60%, rgb(45 150 97 / 27%), transparent 94%), linear-gradient(118deg, #093629, #104230 63%, #185037);
   }
 }
+
+/* Preserve the portrait spotlight, shading just the reading band below it. */
+@media (min-width: 42.01rem) {
+  html:root:not([data-theme="dark"]) .research-home > .post-header::before {
+    background: linear-gradient(180deg, transparent 42%, rgb(4 40 27 / 42%) 67%, rgb(4 40 27 / 45%)), var(--faculty-hero-bg);
+  }
+
+  html:root:not([data-theme="dark"]) .research-lens-band {
+    --faculty-hero-accent: #cef5d6;
+  }
+}
+
+/* Keep small labels and long project descriptions legible over the side light. */
+html:root:not([data-theme="dark"]) .faculty-archive .archive-masthead::before {
+  background: linear-gradient(105deg, transparent 39%, rgb(4 40 27 / 32%) 78%), var(--faculty-hero-bg);
+}
+
+html:root:not([data-theme="dark"]) .academic-projects .project-masthead {
+  --site-banner-glow: rgb(152 212 107 / 18%);
+}
