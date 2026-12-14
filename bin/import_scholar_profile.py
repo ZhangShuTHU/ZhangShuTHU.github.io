@@ -2,9 +2,11 @@
 """Import counts from locally saved Google Scholar profile HTML without network access."""
 import argparse
 import os
-from datetime import datetime, timezone
-from pathlib import Path
 import re
+from datetime import date, datetime
+from pathlib import Path
+from tempfile import NamedTemporaryFile
+from zoneinfo import ZoneInfo
 from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
@@ -42,37 +44,81 @@ def read_pages(paths, user_id):
     return papers
 
 
+def displayed_ids(path, user_id):
+    # The site's BibTeX uses one literal braced or quoted Scholar ID per line.
+    ids = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not re.match(r"\s*google_scholar_id\s*=", line, re.I):
+            continue
+        match = re.fullmatch(r'\s*google_scholar_id\s*=\s*(?:\{([\w-]*)\}|"([\w-]*)")\s*,?\s*', line, re.I | re.ASCII)
+        if not match:
+            raise ValueError(f"{path.name}: unexpected Google Scholar ID format")
+        paper_id = match.group(1) or match.group(2)
+        if paper_id:
+            ids.add(f"{user_id}:{paper_id}")
+    if not ids:
+        raise ValueError(f"{path.name}: no displayed Google Scholar IDs")
+    return ids
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("html", type=Path, nargs="+", help="HTML files saved from the Scholar profile")
     p.add_argument("--apply", action="store_true", help="save validated counts; default is preview only")
+    p.add_argument("--snapshot-date", type=date.fromisoformat, help="date the HTML was saved (YYYY-MM-DD; default is today in Beijing)")
     args = p.parse_args()
+    today = datetime.now(ZoneInfo("Asia/Shanghai")).date()
+    snapshot_date = args.snapshot_date or today
+    if snapshot_date > today:
+        p.error("snapshot date cannot be in the future")
     config = Path("_data/socials.yml")
     output = Path("_data/citations.yml")
     saved = yaml.safe_load(output.read_text(encoding="utf-8"))
     user_id = yaml.safe_load(config.read_text(encoding="utf-8"))["scholar_userid"]
     try:
         imported = read_pages(args.html, user_id)
+        expected = displayed_ids(Path("_bibliography/papers.bib"), user_id)
     except (OSError, ValueError) as e:
         p.error(str(e))
     if not isinstance(saved, dict) or not isinstance(saved.get("papers"), dict):
         p.error("expected an existing citations.yml with a papers mapping")
     previous = saved["papers"]
-    merged = {**previous, **imported}
-    changed = sum(previous.get(key) != item for key,item in imported.items())
-    print(f"Validated {len(imported)} publication rows; {changed} changed; {len(previous.keys() - imported.keys())} prior rows retained.")
-    if args.apply and changed:
-        metadata = saved.setdefault("metadata", {})
-        metadata["last_updated"] = datetime.now(timezone.utc).date().isoformat()
-        metadata["update_method"] = "saved Google Scholar profile HTML"
-        metadata["papers_refreshed"] = len(imported)
-        saved["papers"] = merged
-        temp = output.with_suffix(".yml.tmp")
-        temp.write_text(yaml.safe_dump(saved, sort_keys=True, width=1000, allow_unicode=True), encoding="utf-8")
-        os.replace(temp, output)
-        print(f"Updated {output}. Review the diff before committing.")
-    elif not args.apply:
+    missing = expected - imported.keys()
+    matched = {key: imported[key] for key in sorted(expected & imported.keys())}
+    changed = sum(previous.get(key) != item for key, item in matched.items())
+    print(f"Matched {len(matched)}/{len(expected)} displayed publications; {changed} updates.")
+    if missing:
+        print("Missing IDs:", ", ".join(sorted(missing)))
+        if args.apply:
+            p.error("incomplete snapshot; show all publications and save the page again")
+    if not args.apply:
         print("Preview only. No files changed.")
+        return
+
+    metadata = saved.setdefault("metadata", {})
+    old_date = metadata.get("last_updated")
+    if old_date and date.fromisoformat(str(old_date)) > snapshot_date:
+        p.error("snapshot is older than the data already on the website")
+    metadata.update(
+        last_updated=snapshot_date.isoformat(),
+        update_method="saved Google Scholar profile HTML",
+        papers_refreshed=len(matched),
+    )
+    saved["papers"] = {**previous, **matched}
+    serialized = yaml.safe_dump(saved, sort_keys=True, width=1000, allow_unicode=True)
+    if serialized == output.read_text(encoding="utf-8"):
+        print("The snapshot has not changed.")
+        return
+    temp = None
+    try:
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, prefix=".citations-", delete=False) as handle:
+            temp = Path(handle.name)
+            handle.write(serialized)
+        os.replace(temp, output)
+    finally:
+        if temp:
+            temp.unlink(missing_ok=True)
+    print(f"Updated {output}. Review the diff before committing.")
 
 
 if __name__ == "__main__":
