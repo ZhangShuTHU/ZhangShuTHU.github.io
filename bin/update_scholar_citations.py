@@ -41,7 +41,8 @@ def get_scholar_citations() -> None:
     print(f"Fetching citations for Google Scholar ID: {SCHOLAR_USER_ID}")
     today = datetime.now().strftime("%Y-%m-%d")
 
-    # Check if the output file was already updated today
+    existing_data = {}
+    # Preserve the last known counts if Google Scholar cannot be read.
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r") as f:
@@ -52,9 +53,6 @@ def get_scholar_citations() -> None:
                 and "last_updated" in existing_data["metadata"]
             ):
                 print(f"Last updated on: {existing_data['metadata']['last_updated']}")
-                if existing_data["metadata"]["last_updated"] == today:
-                    print("Citations data is already up-to-date. Skipping fetch.")
-                    return
         except Exception as e:
             print(
                 f"Warning: Could not read existing citation data from {OUTPUT_FILE}: {e}. The file may be missing or corrupted."
@@ -109,13 +107,18 @@ def get_scholar_citations() -> None:
             )
 
     # Compare new data with existing data
-    if existing_data and existing_data.get("papers") == citation_data["papers"]:
+    if not citation_data["papers"]:
+        print("No usable publication records returned. Keeping the existing citation data.")
+        sys.exit(1)
+
+    if isinstance(existing_data, dict) and existing_data.get("papers") == citation_data["papers"]:
         print("No changes in citation data. Skipping file update.")
         return
 
     try:
-        with open(OUTPUT_FILE, "w") as f:
-            yaml.dump(citation_data, f, width=1000, sort_keys=True)
+        with open(OUTPUT_FILE + ".tmp", "w", encoding="utf-8") as f:
+            yaml.safe_dump(citation_data, f, width=1000, sort_keys=True)
+        os.replace(OUTPUT_FILE + ".tmp", OUTPUT_FILE)
         print(f"Citation data saved to {OUTPUT_FILE}")
     except Exception as e:
         print(
