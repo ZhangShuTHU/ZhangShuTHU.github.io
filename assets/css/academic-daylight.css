@@ -23,7 +23,7 @@ html:root:not([data-theme="dark"]) {
     radial-gradient(ellipse 50% 102% at 79% 74%, rgb(44 162 107 / 60%), transparent 88%),
     linear-gradient(112deg, #0e3026, var(--site-banner) 44%, var(--site-banner-end) 78%, #306643);
   --faculty-hero-ink: var(--site-banner-text);
-  --faculty-hero-muted: var(--site-banner-muted);
+  --faculty-hero-muted: #f2fbf3;
   --faculty-hero-accent: var(--site-banner-link);
   --faculty-hero-line: rgb(221 248 214 / 33%);
   --faculty-hero-action: #d0efc3;
