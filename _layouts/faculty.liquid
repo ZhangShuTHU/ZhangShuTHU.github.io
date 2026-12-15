@@ -26,10 +26,9 @@ layout: default
       {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
       {% include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800" sizes="(max-width: 42rem) 27vw, (max-width: 75rem) 23vw, 17rem" cache_bust=true %}
     </div>
-    {% include journal-lenses.liquid %}
   </div>
   <article>
-    {% include journal.liquid %}
+    {% include research-framework.liquid %}
     <div class="academic-life">
       <section aria-labelledby="home-about" class="home-about" id="about">
         <h2 id="home-about">Biography</h2>

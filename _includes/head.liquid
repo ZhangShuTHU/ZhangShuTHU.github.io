@@ -251,7 +251,8 @@
 {% if page.utility_style %}
   <link rel="stylesheet" href="{{ '/assets/css/academic-utility.css' | relative_url | bust_file_cache }}">
 {% endif %}
-{% if page.layout == 'faculty' and page.selected_papers and page.journal %}
+{% if page.layout == 'faculty' and page.research_framework %}
   <link rel="stylesheet" href="{{ '/assets/css/academic-journal.css' | relative_url | bust_file_cache }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic-framework.css' | relative_url | bust_file_cache }}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/academic-motion.css' | relative_url | bust_file_cache }}">

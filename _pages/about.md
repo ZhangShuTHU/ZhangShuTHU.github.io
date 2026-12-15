@@ -26,57 +26,7 @@ latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
-selected_papers: true
-# Curated homepage only. Paper titles, venues, dates and DOI links come from papers.bib.
-journal:
-  lead: "NC2026"
-  finding: "On a modeled summer workday in 2060, shifting demand cuts peak marginal electricity cost from 13.5 to 7.2 US¢/kWh."
-  chart_alt: "Modeled hourly marginal electricity cost in China on a summer workday in 2060. The baseline (CN60) peaks at 13.5 US cents per kWh; with active demand response (CN60-LM), the peak is 7.2."
-  source: "https://www.nature.com/articles/s41467-026-71410-2/figures/8"
-  credit: "Zhang & Chen, Fig. 8e"
-  license_name: "CC BY 4.0"
-  license_url: "https://creativecommons.org/licenses/by/4.0/"
-  themes:
-    - id: coupled-sectors
-      number: "01"
-      title: "Multi-sector pathways to carbon neutrality"
-      highlight: "Highlight modeled outcomes"
-      keys: [Engineering2022, NC2022]
-    - id: linked-systems
-      number: "02"
-      title: "Energy–food–water–air quality nexus"
-      highlight: "Highlight scenario comparisons"
-      keys: [EST2026, NS2024]
-    - id: modeling-scales
-      number: "03"
-      title: "Energy systems modeling across time and space"
-      highlight: "Highlight peak hours"
-      keys: [NC2026]
-  related:
-    - key: Engineering2022
-      chart: china-times
-      finding: "By 2050, renewables supply about 90% of electricity and 60% of primary energy in the modeled pathways."
-      chart_alt: "In modeled China TIMES pathways for 2050, renewables provide about 90% of electricity generated and 60% of primary energy consumed. A separate final energy metric, electrification, reaches 30% in 2035 and nearly 60% in 2050."
-      source: "https://doi.org/10.1016/j.eng.2021.09.004"
-      source_note: "Figs. 3–5 and results"
-    - key: NC2022
-      chart: uncertainty
-      finding: "Under a modeled 2025 emissions peak, China’s 2050 electrification reaches 55%, with a range of 45–62%."
-      chart_alt: "Under a modeled 2025 emissions peak, the study reports 55% electrification in 2050, range 45–62%, and 59% renewables in primary energy supply, range 47–78%. These are reported scenario ranges rather than confidence intervals."
-      source: "https://doi.org/10.1038/s41467-021-27671-0"
-      source_note: "Abstract and results"
-    - key: EST2026
-      chart: wef
-      finding: "In 2035, even the highest modeled power-sector withdrawals with early action are below the lowest case with a later start."
-      chart_alt: "Modeled power-sector water withdrawals in China in 2035. CN60E starts mitigation in 2025; its high-end case is 25–30 gigatonnes per year. CN60 starts in 2030; its low-end case is 55–65 gigatonnes per year. These bands describe the cases reported, not confidence intervals."
-      source: "https://doi.org/10.1021/acs.est.6c03030"
-      source_note: "Fig. 6b and results"
-    - key: NS2024
-      chart: sdg
-      finding: "In 2050, the stronger-controls scenario projects 0.7 million premature deaths from air pollution per year, versus 1.8 million under existing rules."
-      chart_alt: "Premature deaths attributable to air pollution in China, millions per year. The historical 2020 estimate is 1.4. Modeled 2050 net-zero results are 1.8 under existing pollution controls (CN60) and 0.7 under stronger controls (CN60–SDG)."
-      source: "https://doi.org/10.1038/s41893-024-01400-z"
-      source_note: "Fig. 1t and results"
+research_framework: true
 social: false # includes social icons at the bottom of the page
 ---
 
