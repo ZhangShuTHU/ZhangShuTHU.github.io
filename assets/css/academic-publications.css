@@ -217,6 +217,33 @@
   margin-block-end: 0.7rem;
 }
 
+.archive-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.1rem;
+  margin-block-start: 0.2rem;
+}
+
+.archive-sections a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: var(--archive-teal);
+  font-size: 0.875rem;
+  font-weight: 590;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.archive-sections a:focus-visible {
+  outline: 2px solid var(--archive-teal);
+  outline-offset: 3px;
+}
+
+.post .archive-sections:not([hidden]) ~ .archive-results h2.bibliography:first-child {
+  margin-block-start: clamp(0.8rem, 1.8vw, 1.7rem);
+}
+
 /* Keep in-page links below the fixed site navigation. */
 .faculty-archive :is(#bibsearch, #publication-results, .archive-results [id]) {
   scroll-margin-top: 5.25rem;

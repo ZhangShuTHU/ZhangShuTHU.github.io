@@ -36,8 +36,32 @@
   outline-offset: 0.22rem;
 }
 
-.research-resource p:last-child {
+.research-resource > p:not(.research-resource__source) {
   max-inline-size: 70ch;
   margin: 0;
   line-height: 1.58;
+}
+
+.research-resource__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin-block-start: 0.24rem;
+}
+
+.research-resource__actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  min-block-size: 44px;
+  color: var(--acad-teal, var(--site-link));
+  font-size: 0.9375rem;
+  font-weight: 620;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.research-resource__actions a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 0.22rem;
 }
