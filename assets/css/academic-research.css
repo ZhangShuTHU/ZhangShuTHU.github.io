@@ -115,6 +115,26 @@
   color: var(--acad-accent, var(--site-link));
 }
 
+.publication-author-note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  margin-inline-start: 0.12rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.2rem;
+  background: transparent;
+  color: inherit;
+  cursor: help;
+}
+
+.publication-author-note:hover {
+  color: var(--site-link);
+}
+
 .publications .periodical em {
   color: var(--acad-ink, var(--site-ink));
 }

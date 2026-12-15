@@ -19,8 +19,12 @@ nav_order: 4
   </article>
   <article class="research-resource">
     <p class="research-resource__source">Nature Communications · 2026</p>
-    <h2><a class="academic-interactive" href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71410-2/MediaObjects/41467_2026_71410_MOESM3_ESM.xlsx">Energy system flexibility: source data</a></h2>
-    <p>The publisher’s Excel workbook includes the hourly marginal electricity costs used in the homepage figure.</p>
+    <h2>Energy system flexibility: source data</h2>
+    <p>Publisher’s source-data workbook for the study of energy system flexibility and China’s net-zero transition.</p>
+    <div class="research-resource__actions">
+      <a class="academic-interactive" href="https://www.nature.com/articles/s41467-026-71410-2">Read article <span aria-hidden="true">↗</span></a>
+      <a class="academic-interactive" href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71410-2/MediaObjects/41467_2026_71410_MOESM3_ESM.xlsx">Download source data (XLSX) <span aria-hidden="true">↓</span></a>
+    </div>
   </article>
   <article class="research-resource">
     <p class="research-resource__source">IEA ETSAP · Model framework</p>

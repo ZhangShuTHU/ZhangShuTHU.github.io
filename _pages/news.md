@@ -26,7 +26,7 @@ permalink: /news/
               <h3>{{ item.utility_heading | default: item.title | escape }}</h3>
               {% if item.news_summary %}<p class="utility-news-excerpt">{{ item.news_summary | escape }}</p>{% endif %}
               <a class="utility-read-more academic-interactive" href="{{ item.url | relative_url }}" aria-label="Read update: {{ item.utility_heading | default: item.title | escape }}">
-                Read update <span aria-hidden="true">↗</span>
+                Read update <span aria-hidden="true">→</span>
               </a>
             </div>
           </li>

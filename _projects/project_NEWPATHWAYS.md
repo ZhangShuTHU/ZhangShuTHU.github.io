@@ -14,6 +14,16 @@ project_source_url: "https://newpathways.eu/"
 project_source_label: "NEWPATHWAYS project website"
 project_image_width: 400
 project_image_height: 142
+project_facts:
+  role: Project member
+  period_label: EU grant period
+  start: "2025-01"
+  start_text: Jan 2025
+  end: "2028-06"
+  end_text: Jun 2028
+  period_source: https://cordis.europa.eu/project/id/101183367
+  publication_title: Exploring the feasible net-zero transition pathway in China considering energy system flexibility
+  publication_url: https://www.nature.com/articles/s41467-026-71410-2
 ---
 
 There is an urgent need to strengthen collective action to limit global warming to levels consistent with the long-term objective of the Paris Agreement. The NEWPATHWAYS project aims to inform solutions to strengthen action by developing and analysing next-generation Paris-aligned global and national low-emission transformation pathways for the next global stocktake in 2028.

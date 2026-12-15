@@ -8,6 +8,7 @@ if (archive) {
   const filter = toolbar.querySelector("#bibsearch");
   const status = toolbar.querySelector("[data-publications-status]");
   const empty = archive.querySelector("[data-publications-empty]");
+  const sections = archive.querySelector("[data-publications-sections]");
   const clearButtons = [...archive.querySelectorAll("[data-publications-clear]")];
   const selector = "#publication-results .bibliography > li";
   const indexFields =
@@ -43,6 +44,7 @@ if (archive) {
     }
     root.hidden = count === 0;
     empty.hidden = count > 0;
+    if (sections) sections.hidden = !!query;
     status.textContent = query ? `${count} of ${rows.length} publications` : `${rows.length} ${rows.length === 1 ? "publication" : "publications"}`;
     clearButtons[0].disabled = !filter.value;
   };
@@ -76,6 +78,34 @@ if (archive) {
   filter.closest(".archive-filter").hidden = false;
   status.hidden = false;
   readHash();
+
+  for (const trigger of root.querySelectorAll(".publication-author-note")) {
+    const note = document.getElementById(trigger.getAttribute("aria-describedby"));
+    if (note) {
+      // Preserve structured line breaks through HTML minification. The theme renders this as plain text.
+      trigger.dataset.content = Array.from(note.childNodes, (node) => (node.nodeName === "BR" ? "\n" : node.textContent)).join("");
+    }
+    let afterTap;
+    trigger.addEventListener("click", () => {
+      trigger.focus({ preventScroll: true });
+      cancelAnimationFrame(afterTap);
+      // Touch can emit a mouseleave after focus. Reuse the theme's focus handler once the tap settles.
+      afterTap = requestAnimationFrame(() => {
+        if (document.activeElement !== trigger) return;
+        const bubble = document.querySelector(".af-popover");
+        if (!bubble || bubble.hidden) trigger.dispatchEvent(new Event("focus"));
+      });
+    });
+    trigger.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      cancelAnimationFrame(afterTap);
+      const bubble = document.querySelector(".af-popover:not([hidden])");
+      if (bubble?.textContent === trigger.dataset.content) {
+        bubble.hidden = true;
+        event.preventDefault();
+      }
+    });
+  }
 
   const close = (button, panel) => {
     button.setAttribute("aria-expanded", "false");

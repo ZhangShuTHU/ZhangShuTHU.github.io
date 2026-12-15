@@ -3,16 +3,25 @@ layout: default
 ---
 {% assign title_lang = page.project_title_lang | default: 'en' %}
 {% assign body_lang = page.project_body_lang | default: 'en' %}
+{% assign facts = page.project_facts %}
 {% if body_lang == 'zh-CN' %}
   {% assign back_label = '全部项目' %}
   {% assign overview_label = '项目概述' %}
+  {% assign return_nav_label = '项目导航' %}
+  {% assign facts_role_label = '我的角色' %}
+  {% assign facts_period_label = '项目周期' %}
+  {% assign facts_publication_label = '相关论文' %}
 {% else %}
   {% assign back_label = 'All projects' %}
   {% assign overview_label = 'Project overview' %}
+  {% assign return_nav_label = 'Project navigation' %}
+  {% assign facts_role_label = 'My role' %}
+  {% assign facts_period_label = 'Project period' %}
+  {% assign facts_publication_label = 'Related publication' %}
 {% endif %}
 <div class="academic-projects project-detail">
-  <nav class="project-return" aria-label="Project navigation">
-    <a class="project-link academic-interactive" href="{{ '/projects/' | relative_url }}" lang="{{ body_lang }}">
+  <nav class="project-return" aria-label="{{ return_nav_label }}" lang="{{ body_lang }}">
+    <a class="project-link academic-interactive" href="{{ '/projects/' | relative_url }}#project-archive">
       <span class="project-arrow project-arrow-back" aria-hidden="true">←</span> {{ back_label }}
     </a>
   </nav>
@@ -49,8 +58,49 @@ layout: default
     </div>
   </div>
 
-  <div class="project-detail-body">
+  <div class="project-detail-body{% if facts %} project-detail-body--facts{% endif %}">
     <article class="project-reading" aria-labelledby="project-overview" lang="{{ body_lang }}">
+      {% if facts %}
+        <dl class="project-facts">
+          {% if facts.role %}
+            <div>
+              <dt>{{ facts_role_label }}</dt>
+              <dd>{{ facts.role | escape }}</dd>
+            </div>
+          {% endif %}
+          {% if facts.start and facts.end %}
+            <div>
+              <dt>{{ facts.period_label | default: facts_period_label | escape }}</dt>
+              {% capture period -%}
+                <time datetime="{{ facts.start | escape }}">{{ facts.start_text | escape }}</time> – <time datetime="{{ facts.end | escape }}">{{ facts.end_text | escape }}</time>
+              {%- endcapture %}
+              <dd>
+                {% if facts.period_source %}
+                  <a class="academic-interactive" href="{{ facts.period_source | escape }}">{{ period }}</a>
+                {% else %}
+                  {{ period }}
+                {% endif %}
+              </dd>
+            </div>
+          {% endif %}
+          {% if facts.publication_title and facts.publication_url %}
+            <div class="project-facts__publication">
+              <dt>{{ facts_publication_label }}</dt>
+              <dd>
+                <a
+                  class="academic-interactive"
+                  href="{{ facts.publication_url | escape }}"
+                  {% if facts.publication_lang %}
+                    lang="{{ facts.publication_lang | escape }}"
+                  {% endif %}
+                >
+                  {{- facts.publication_title | escape -}}
+                </a>
+              </dd>
+            </div>
+          {% endif %}
+        </dl>
+      {% endif %}
       <h2 id="project-overview">{{ overview_label }}</h2>
       {{ content }}
     </article>

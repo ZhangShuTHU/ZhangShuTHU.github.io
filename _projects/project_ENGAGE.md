@@ -14,6 +14,16 @@ project_source_url: "https://engage-climate.org/"
 project_source_label: "ENGAGE project website"
 project_image_width: 332
 project_image_height: 190
+project_facts:
+  role: Project member
+  period_label: EU grant period
+  start: "2019-09"
+  start_text: Sep 2019
+  end: "2023-12"
+  end_text: Dec 2023
+  period_source: https://cordis.europa.eu/project/id/821471
+  publication_title: Targeting net-zero emissions while advancing other sustainable development goals in China
+  publication_url: https://www.nature.com/articles/s41893-024-01400-z
 ---
 
 ENGAGE is a consortium of international and multidisciplinary leading research groups that aims to co-produce knowledge for designing cost-effective, technologically sound, socially and politically feasible pathways that can meet the objectives of the Paris Agreement. ENGAGE will also quantify avoided climate change impacts at the regional and national levels and identify concrete policy portfolios that maximise co-benefits and minimise trade-offs.
