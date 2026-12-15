@@ -171,16 +171,31 @@
         </span>
       {% endif %}
       {% if entry.annotation %}
-        <i
-          class="fa-solid fa-circle-info ml-1"
+        {% comment %}Escape the annotation before allowing only exact line-break tags.{% endcomment %}
+        {% assign annotation_lines = entry.annotation
+          | escape
+          | replace: '&lt;br/&gt;', '<br>'
+          | replace: '&lt;br /&gt;', '<br>'
+          | replace: '&lt;br&gt;', '<br>'
+        %}
+        {% assign annotation_fallback = annotation_lines | replace: '<br>', ' ' %}
+        {% assign annotation_id = entry.key | append: '-author-annotation' %}
+        <button
+          type="button"
+          class="publication-author-note"
+          aria-label="Author notes"
+          aria-describedby="{{ annotation_id | escape }}"
           data-toggle="popover"
           data-placement="top"
-          data-html="true"
-          data-content="{{ entry.annotation | escape }}"
+          data-content="{{ annotation_fallback }}"
         >
-        </i>
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+        </button>
       {% endif %}
     </div>
+    {% if entry.annotation %}
+      <span id="{{ annotation_id | escape }}" hidden>{{ annotation_lines }}</span>
+    {% endif %}
 
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}

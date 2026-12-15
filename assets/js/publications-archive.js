@@ -79,6 +79,34 @@ if (archive) {
   status.hidden = false;
   readHash();
 
+  for (const trigger of root.querySelectorAll(".publication-author-note")) {
+    const note = document.getElementById(trigger.getAttribute("aria-describedby"));
+    if (note) {
+      // Preserve structured line breaks through HTML minification. The theme renders this as plain text.
+      trigger.dataset.content = Array.from(note.childNodes, (node) => (node.nodeName === "BR" ? "\n" : node.textContent)).join("");
+    }
+    let afterTap;
+    trigger.addEventListener("click", () => {
+      trigger.focus({ preventScroll: true });
+      cancelAnimationFrame(afterTap);
+      // Touch can emit a mouseleave after focus. Reuse the theme's focus handler once the tap settles.
+      afterTap = requestAnimationFrame(() => {
+        if (document.activeElement !== trigger) return;
+        const bubble = document.querySelector(".af-popover");
+        if (!bubble || bubble.hidden) trigger.dispatchEvent(new Event("focus"));
+      });
+    });
+    trigger.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      cancelAnimationFrame(afterTap);
+      const bubble = document.querySelector(".af-popover:not([hidden])");
+      if (bubble?.textContent === trigger.dataset.content) {
+        bubble.hidden = true;
+        event.preventDefault();
+      }
+    });
+  }
+
   const close = (button, panel) => {
     button.setAttribute("aria-expanded", "false");
     panel.hidden = true;
