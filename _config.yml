@@ -192,8 +192,9 @@ scholar:
   query: "@*"
   group_by: type, year
   group_order: descending
-  sort_by: year, month
-  order: descending, descending
+  # Give accepted records without a publication date a stable place in the archive.
+  sort_by: accepted_pending, year, month
+  order: descending, descending, descending
   type_order:
     - unpublished
     - article
@@ -216,6 +217,8 @@ enable_publication_badges:
   inspirehep: false
 filtered_bibtex_keywords:
   - abbr
+  - accepted_cite_key
+  - accepted_pending
   - abstract
   - additional_info
   - annotation

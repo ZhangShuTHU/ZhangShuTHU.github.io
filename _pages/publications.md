@@ -7,8 +7,6 @@ heading_zh: 论著
 description: Research on energy system modeling, climate policy, and the water–energy–food nexus.
 nav: true
 nav_order: 1
-publisher_link_notes:
-  NC2026-2: Publisher link not listed
 ---
 
 <section class="archive-toolbar" aria-label="Find publications" data-publications-toolbar>

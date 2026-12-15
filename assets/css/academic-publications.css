@@ -327,13 +327,6 @@
   text-decoration: none;
 }
 
-.archive-link-status {
-  align-self: center;
-  color: var(--archive-muted);
-  font-size: 0.8125rem;
-  line-height: 1.4;
-}
-
 .archive-action__chevron {
   width: 0.32em;
   height: 0.32em;

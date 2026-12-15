@@ -217,9 +217,22 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
+    {% assign display_note = entry.note | strip %}
+    {% if entry.accepted_pending == 'true' %}
+      {% assign display_note = 'Accepted, not yet published' %}
+    {% endif %}
     <div class="periodical">
-      {{ entry.note | strip }}
+      {{ display_note }}
     </div>
+
+    {% if entry.bibtex_show %}
+      {% assign display_bibtex = entry.bibtex | hideCustomBibtex %}
+      {% if entry.accepted_pending == 'true' %}
+        {% assign source_bibtex_header = entry.key | prepend: '@article{' %}
+        {% assign accepted_bibtex_header = entry.accepted_cite_key | default: entry.key | prepend: '@unpublished{' %}
+        {% assign display_bibtex = display_bibtex | replace_first: source_bibtex_header, accepted_bibtex_header %}
+      {% endif %}
+    {% endif %}
 
     {% if in_publications_archive %}
       {% include publication-archive-tools.liquid %}
@@ -464,7 +477,7 @@
         <!-- Hidden bibtex block -->
         <div class="bibtex hidden">
           {% highlight bibtex %}
-          {{- entry.bibtex | hideCustomBibtex -}}
+          {{- display_bibtex -}}
           {% endhighlight %}
         </div>
       {% endif %}
