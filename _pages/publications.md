@@ -7,6 +7,8 @@ heading_zh: 论著
 description: Research on energy system modeling, climate policy, and the water–energy–food nexus.
 nav: true
 nav_order: 1
+publisher_link_notes:
+  NC2026-2: Publisher link not listed
 ---
 
 <section class="archive-toolbar" aria-label="Find publications" data-publications-toolbar>
@@ -26,6 +28,22 @@ nav_order: 1
   </div>
 </section>
 
+{% capture grouped_publications %}{% bibliography -f papers --group_by type --group_order ascending %}{% endcapture %}
+{% assign preferred_sections = 'Journal Articles|Technical Reports|Theses' | split: '|' %}
+
+{% comment %} Jekyll Scholar 7.x emits group headings without IDs. Add IDs only to these existing, recognized groups. {% endcomment %}
+<nav class="archive-sections" aria-label="Publication sections" data-publications-sections>
+  {% for section in preferred_sections %}
+    {% assign section_id = section | slugify %}
+    {% capture original_heading %}<h2 class="bibliography">{{ section }}</h2>{% endcapture %}
+    {% if grouped_publications contains original_heading %}
+      {% capture linked_heading %}<h2 class="bibliography" id="{{ section_id }}" tabindex="-1">{{ section }}</h2>{% endcapture %}
+      {% assign grouped_publications = grouped_publications | replace_first: original_heading, linked_heading %}
+      <a class="academic-interactive" href="#{{ section_id }}">{{ section }}</a>
+    {% endif %}
+  {% endfor %}
+</nav>
+
 <div class="archive-empty" data-publications-empty hidden>
   <p>No matching publications</p>
   <p>Try a different author, year, or keyword.</p>
@@ -33,5 +51,5 @@ nav_order: 1
 </div>
 
 <div id="publication-results" class="publications archive-results">
-  {% bibliography -f papers --group_by type --group_order ascending %}
+  {{ grouped_publications }}
 </div>

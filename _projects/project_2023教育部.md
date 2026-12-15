@@ -14,6 +14,15 @@ project_source_url: "/SummaryCN/"
 project_source_label: "中文项目列表"
 project_image_width: 1280
 project_image_height: 720
+project_facts:
+  role: 项目骨干
+  start: "2023-01"
+  start_text: 2023年1月
+  end: "2025-10"
+  end_text: 2025年10月
+  publication_title: Exploring the feasible net-zero transition pathway in China considering energy system flexibility
+  publication_url: https://www.nature.com/articles/s41467-026-71410-2
+  publication_lang: en
 ---
 
 应对气候变化是全人类共同的事业，也是中国可持续发展的内在需要。2020年9月22日，习近平总书记在第七十五届联合国大会一般性辩论上提出中国将提高国家自主贡献力度，力争于2030年前达到碳排放峰值，并努力争取2060年前实现碳中和。2020年10月，党的十九届五中全会提出推动能源清洁低碳安全高效利用，降低碳排放强度，支持有条件的地方率先达到碳排放峰值，制定2030年前碳排放达峰行动方案。

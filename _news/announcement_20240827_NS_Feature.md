@@ -12,7 +12,7 @@ news_category: "Publication"
 news_summary: "The journal selected our paper on advancing sustainable development goals alongside net-zero emissions."
 ---
 
-Our article in Nature Sustainability was selected as a featured article.
+Our paper [Targeting net-zero emissions while advancing other sustainable development goals in China](https://www.nature.com/articles/s41893-024-01400-z) was featured in *Nature Sustainability*.
 
 {% include figure.liquid path="assets/img/NS_Featured.jpeg" alt="Nature Sustainability article feature" width="2149" height="2872" sizes="(max-width: 40rem) 88vw, 32rem" loading="lazy" zoomable=true %}
 

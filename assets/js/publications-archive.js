@@ -8,6 +8,7 @@ if (archive) {
   const filter = toolbar.querySelector("#bibsearch");
   const status = toolbar.querySelector("[data-publications-status]");
   const empty = archive.querySelector("[data-publications-empty]");
+  const sections = archive.querySelector("[data-publications-sections]");
   const clearButtons = [...archive.querySelectorAll("[data-publications-clear]")];
   const selector = "#publication-results .bibliography > li";
   const indexFields =
@@ -43,6 +44,7 @@ if (archive) {
     }
     root.hidden = count === 0;
     empty.hidden = count > 0;
+    if (sections) sections.hidden = !!query;
     status.textContent = query ? `${count} of ${rows.length} publications` : `${rows.length} ${rows.length === 1 ? "publication" : "publications"}`;
     clearButtons[0].disabled = !filter.value;
   };

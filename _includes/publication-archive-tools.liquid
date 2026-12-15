@@ -104,4 +104,8 @@
   {% if entry.website and entry.website != blank %}
     <a href="{{ entry.website }}" class="archive-action academic-interactive">Website</a>
   {% endif %}
+  {% assign publisher_link_note = page.publisher_link_notes[entry.key] %}
+  {% if publisher_link_note and entry.html == blank and entry.doi == blank %}
+    <span class="archive-link-status">{{ publisher_link_note | escape }}</span>
+  {% endif %}
 </div>
