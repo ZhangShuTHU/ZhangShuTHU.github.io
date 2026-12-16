@@ -125,17 +125,7 @@ When using `pdf`, `poster`, `preview`, or similar fields:
 
 ## Validation
 
-### Before Committing BibTeX Changes
-
-1. **Syntax check:** Verify no unclosed braces or quotes
-2. **Build test:**
-   ```bash
-   docker compose down
-   docker compose up
-   # Check output for "ERROR" or "Invalid bibtex"
-   # Publications should render at http://localhost:8080/publications/
-   ```
-3. **Publication page:** Open publications page and verify entries display correctly
+Check braces, quotes and citation keys. For rendered changes follow the [site validation scope](../../AGENTS.md), check the build for invalid references and inspect the affected entries at `/publications/`.
 
 ### Common BibTeX Build Errors
 
@@ -163,12 +153,3 @@ When using `pdf`, `poster`, `preview`, or similar fields:
 
 - Delete or comment out (prefix with `%`) the entire entry
 - No broken reference check needed; Jekyll-Scholar handles missing keys gracefully
-
-## Trust These Instructions
-
-When working with BibTeX:
-
-- Follow the standard format shown in examples above
-- Always test locally with `docker compose up` after changes
-- Check the publications page at http://localhost:8080/publications to verify display
-- Only search for additional details if encountering error messages not mentioned here

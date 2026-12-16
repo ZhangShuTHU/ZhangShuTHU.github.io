@@ -214,18 +214,7 @@ def hello():
 
 ## Testing & Validation
 
-### Before Committing
-
-1. **Frontmatter syntax:** Verify YAML is valid (no unclosed quotes, proper indentation)
-2. **Date format:** Check `YYYY-MM-DD` format is correct
-3. **Build test:**
-   ```bash
-   docker compose down
-   docker compose up
-   # Wait for "Server running" message
-   # Navigate to your content in browser
-   # Verify formatting, images, and links work
-   ```
+Check content frontmatter, ISO dates, filenames and image paths. Follow the [site validation scope](../../AGENTS.md) to inspect formatting, images and links on affected pages.
 
 ### Common Issues
 
@@ -261,17 +250,4 @@ The Prettier formatter applies to markdown files:
 - **Code blocks:** Proper fence syntax
 - **Spacing:** Consistent blank lines
 
-**Always run before committing:**
-
-```bash
-npx prettier --write .
-```
-
-## Trust These Instructions
-
-When creating or editing content:
-
-- Follow the frontmatter structure for your content type
-- Test locally with `docker compose up` to verify appearance
-- Check date format, filename format, and image paths
-- Only search for advanced features if frontmatter or markdown error messages appear
+Format the edited content files with the project Prettier settings.

@@ -8,11 +8,8 @@ applyTo: "_config.yml,_data/**/*.yml"
 
 ### Critical Settings for Agents
 
-When modifying `_config.yml`, always update these in pairs:
+Preserve `url: https://zhang-shu.top` with an empty `baseurl`. Check related metadata when it changes.
 
-- **url** and **baseurl** must be consistent:
-  - Personal site: `url: https://username.github.io`, `baseurl:` (leave empty)
-  - Project site: `url: https://username.github.io`, `baseurl: /projectname/`
 - **title, first_name, last_name** – Site header and metadata
 - **description** – Used in RSS feeds and metadata
 - **lang** – Language code (e.g., "en", "fr")
@@ -89,26 +86,9 @@ custom_social:
 
 For more information, see the [jekyll-socials documentation](https://github.com/george-gca/jekyll-socials).
 
-### cv.yml
+### Bilingual CV
 
-CV content in **RenderCV format** (recommended approach for generating professional CVs).
-
-**Format:** [RenderCV](https://rendercv.com/) YAML format — human-readable and designed specifically for professional resumes with automatic PDF generation capability.
-
-**Key Files:**
-
-- [`_data/cv.yml`](_data/cv.yml) — Main CV content in RenderCV format
-- [`assets/rendercv/design.yaml`](assets/rendercv/design.yaml) — Design and styling customization
-- [`assets/rendercv/locale.yaml`](assets/rendercv/locale.yaml) — Localization and text formatting
-- [`assets/rendercv/settings.yaml`](assets/rendercv/settings.yaml) — RenderCV-specific settings
-
-**Usage:** Rendered by `cv.liquid` layout on CV page; displayed in `about.liquid` on home page.
-
-**Automatic PDF Generation:** When using RenderCV format, a GitHub Actions workflow (`render-cv.yml`) automatically generates a PDF version whenever you push changes to `_data/cv.yml`. The generated PDF is saved to `assets/rendercv/rendercv_output/` and can be linked via `cv_pdf` setting in `_config.yml`.
-
-**Alternative Format (JSONResume):** For an alternative format, see `assets/json/resume.json` which uses the [JSONResume](https://jsonresume.org/) standard. Switch between formats using the `cv_format` frontmatter variable in `_pages/cv.md` (options: `rendercv` or `jsonresume`).
-
-**For more details:** See [CUSTOMIZE.md § Modifying the CV information](CUSTOMIZE.md#modifying-the-cv-information) for setup, switching formats, and PDF generation configuration.
+The [CV page](../../_pages/cv.md) selects `cv_pdf_en` and `cv_pdf_cn` in `assets/pdf/`. The [local layout](../../_layouts/cv.liquid) supplies language switching and the mobile fallback. Check both PDFs after a change. This site does not run a RenderCV publishing workflow.
 
 ### citations.yml
 
@@ -192,32 +172,9 @@ Update these in `_config.yml`:
 3. Include `url:` and `affiliation:` fields
 4. This maps author names in BibTeX to profile links
 
-## Validation Before Committing
+## Validation
 
-**Always run these checks:**
-
-1. **YAML syntax check:**
-
-   ```bash
-   # Run Jekyll build to validate YAML
-   docker compose down
-   docker compose up
-   # Wait for "Server running" message
-   # Check output for "YAML parse error" messages
-   ```
-
-2. **Prettier format check:**
-
-   ```bash
-   npx prettier _config.yml _data/ --check
-   npx prettier . --write  # Fix formatting
-   ```
-
-3. **Visual verification:**
-   - Open http://localhost:8080
-   - Check that your changes appear correctly
-   - Verify navigation, social links, and metadata work
-   - Check site title and description in page source
+Check changed YAML for syntax, two-space indentation and quoted special characters. Follow the [site validation scope](../../AGENTS.md). For metadata or social changes, verify the generated title, description, navigation and affected links.
 
 ## Common Issues
 
@@ -238,13 +195,3 @@ Update these in `_config.yml`:
 - Verify `_data/socials.yml` has correct entries
 - Check icon identifiers exist in Font Awesome or Academicons
 - Ensure `url:` field is not empty
-
-## Trust These Instructions
-
-When working with YAML configuration:
-
-- Always test locally with `docker compose up` after changes
-- Quote any string containing special characters
-- Keep indentation consistent (2 spaces)
-- Check output for YAML parse errors before committing
-- Only search for additional details if encountering error messages not mentioned here

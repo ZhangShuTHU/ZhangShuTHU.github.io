@@ -24,16 +24,9 @@ This al-folio repository uses Liquid templating extensively. When modifying `.li
 - `| date: format` – Date filtering
 - `| where: "key", "value"` – Collection filtering
 
-### Important al-folio Liquid Components
+### Site overrides
 
-- `_includes/citation.liquid` – Bibliography entry rendering
-- `_includes/distill_scripts.liquid` – Distill.pub specific scripts
-- `_includes/footer.liquid` – Site footer
-- `_includes/head.liquid` – Page <head> section
-- `_includes/header.liquid` – Site header/navigation
-- `_includes/projects.liquid` – Project display
-- `_includes/scripts.liquid` – Global scripts
-- `_includes/selected_papers.liquid` – Featured publications display
+Local includes are `head.liquid` and `header.liquid`. Publication and CV overrides live in `_layouts/bib.liquid` and `_layouts/cv.liquid`. Inspect the owning gem for other shared components. Follow the [override contract](../../AGENTS.md).
 
 ### Prettier Formatting for Liquid
 
@@ -42,7 +35,7 @@ Prettier with `@shopify/prettier-plugin-liquid` enforces formatting:
 - Single quotes around strings in Liquid tags
 - Consistent spacing
 - Indentation with 2 spaces
-- Run `npx prettier . --write` before committing
+- Format only the edited templates before accepting checksums
 
 ## Common Modification Patterns
 
@@ -64,37 +57,6 @@ Prettier with `@shopify/prettier-plugin-liquid` enforces formatting:
 - Some SCSS variables can be controlled via Liquid logic
 - Avoid mixing complex Liquid with CSS; keep templates focused
 
-## Validation Before Committing
+## Validation
 
-**Always run these checks:**
-
-1. **Prettier format check:**
-
-   ```bash
-   npx prettier _includes/ _layouts/ --check
-   npx prettier . --write  # Fix formatting
-   ```
-
-2. **Build test:**
-
-   ```bash
-   docker compose down
-   docker compose up
-   # Wait 30 seconds, check for errors in output
-   # No "Unknown tag" messages should appear
-   ```
-
-3. **Visual verification:**
-   - Open http://localhost:8080
-   - Check that your changes rendered correctly
-   - Verify no broken layout or missing content
-
-## Trust These Instructions
-
-When working with Liquid templates:
-
-- Use `_includes/` and `_layouts/` as reference for syntax patterns
-- Follow existing formatting in files (Prettier will enforce consistency)
-- Always test locally before pushing (build must succeed)
-- For configuration changes, see yaml-configuration.instructions.md
-- Only search for additional details if error messages reference unfamiliar Liquid tags or Jekyll concepts
+Follow the [site validation scope](../../AGENTS.md). Check the build for unknown tags, inspect affected pages for layout and missing content, and verify the corresponding override checksums.

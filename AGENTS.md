@@ -2,6 +2,10 @@
 
 This is a customized user site. The v1 starter provides configuration and dependency wiring; versioned gems own the runtime. Read [upstream AGENTS.md](https://github.com/alshedivat/al-folio/blob/main/AGENTS.md) and [BOUNDARIES.md](https://github.com/alshedivat/al-folio/blob/main/docs/BOUNDARIES.md) before changing runtime behavior.
 
+## Task references
+
+For customization and documentation work, consult the matching [customization](.github/agents/customize.agent.md) or [documentation](.github/agents/docs.agent.md) brief. Select only the affected file guidance in [.github/instructions](.github/instructions/) using its `applyTo` patterns. See [setup](INSTALL.md), [quick start](QUICKSTART.md), [customization](CUSTOMIZE.md) or [troubleshooting](TROUBLESHOOTING.md) when that question arises. The local site contract governs conflicts with generic starter examples.
+
 ## Site contract
 
 - Preserve `url: https://zhang-shu.top` and an empty `baseurl` together.
@@ -22,8 +26,10 @@ Shared runtime fixes belong in the owning plugin repository. Intentional user-si
 
 ## Validation
 
-Use Docker (`docker compose up --build`) and inspect http://localhost:8080. Builds go to container-local `/tmp/_site`. Validate home, publications, CV, projects, repositories, news and project details, `/Summary/`, and `/SummaryCN/`; verify navigation, search, publication toggles, image zoom, language switching, and dark mode at desktop and mobile widths.
+For guidance or documentation edits, check links, changed files and the diff. Format only the intended files with the project Prettier settings. Follow [.github/GIT_WORKFLOW.md](.github/GIT_WORKFLOW.md) when committing.
 
-Run `bundle exec al-folio upgrade audit` and `bundle exec al-folio upgrade overrides audit --fail-on-stale` inside the container. Format changes with Prettier before accepting override checksums. Before committing, run `npx prettier . --write` and the Docker build/visual checks. Stage only intended changes, following [.github/GIT_WORKFLOW.md](.github/GIT_WORKFLOW.md).
+For rendered changes, build with Docker (`docker compose up --build`, container-local `/tmp/_site`) and inspect affected pages and interactions at http://localhost:8080. For shared layout, navigation, CSS, plugin, dependency or deployment changes, and before release, cover home, publications, CV, projects, repositories, news and project details, `/Summary/`, and `/SummaryCN/`. Verify navigation, search, publication toggles, image zoom, language switching, and dark mode at desktop and mobile widths.
+
+For upgrades, dependency or override changes, and before release, run `bundle exec al-folio upgrade audit` and `bundle exec al-folio upgrade overrides audit --fail-on-stale` inside the container. Format overrides before accepting their checksums. Stage only intended files.
 
 See [the migration report](docs/migration-v1.html) for the reviewed boundary decisions and validation results.
