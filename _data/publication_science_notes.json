@@ -16,7 +16,7 @@
   },
   "Energy2026": {
     "title": "Hourly forecasts reveal grid adequacy risks",
-    "desc": "Climate-conditioned hourly electricity load is simulated over 30 provinces and 8,760 hours. The study tests more than 300 transmission and storage configurations per transition scenario.",
+    "desc": "Climate-conditioned hourly electricity load is simulated over 30 provinces and 8,760 hours. The study tests more than 300 transmission and storage configurations per transition scenario. Targeted expansion increases national system adequacy by 16.25%.",
     "source": "Published abstract. The +16.25% adequacy value is reported by the study, not a change in percentage points."
   },
   "EST2026": {
@@ -67,7 +67,7 @@
   "Engineering2022": {
     "title": "In 2050, clean power outruns economy-wide renewables",
     "desc": "The China TIMES scenarios yield about 90% renewables in electricity generation versus about 60% in total energy consumption in 2050.",
-    "source": "Published abstract. The bars use distinct denominators; total energy is measured on a calorific-value basis."
+    "source": "Published abstract. The four cases cross peak years (2025 and 2030) with carbon-neutral years (2055 and 2060), as specified in Table 1. The bars use distinct denominators; total energy is measured on a calorific-value basis."
   },
   "NC2022": {
     "title": "An early peak still leaves wide technology choices",
@@ -81,7 +81,7 @@
   },
   "ICAE2020": {
     "title": "Energy storage charging shifts from night to day",
-    "desc": "With rapid deployment of EVs and renewables, China TIMES projects that the operating mode of energy storage switches from charging at night to charging during the day.",
+    "desc": "In the China TIMES scenarios, higher night EV load and a daytime net-load trough from distributed PV shift energy storage from night charging and day discharging to day charging and night discharging.",
     "source": "Published abstract. These are representative periods, not clock-hour estimates or charging curves."
   },
   "AE2020": {
