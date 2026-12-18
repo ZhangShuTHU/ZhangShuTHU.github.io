@@ -60,7 +60,7 @@ def dist(x,y,w,h,k,shift=0):
 def figure_coal():
     a=sections((28,298,"Plant-level operating data"),(351,744,"Nonlinear part-load response"),(845,1128,"National attribution"))
     a+=node(118,142,refined_plant,"Coal-fired units","bio",1.28)+node(253,254,calendar,"Monthly records","bio",1.06)
-    a+=conn([(154,157),(178,157),(178,250),(210,250)],"bio")
+    a+=conn([(216,157),(216,207),(253,207),(253,222)],"bio")
     for i,(s,k) in enumerate((("Output factor","land"),("Fuel use per kWh","water"),("CO₂ per kWh","forest"))):
         yy=108+i*50
         a+=dot(285,yy,3.7,k)+sub(304,yy+5,s,k,"start")+L([(263,227),(263,yy),(280,yy)],k,1.0)
@@ -87,7 +87,7 @@ def figure_comparison():
     a+=conn([(424,209),(524,209)],"bio")
     a+=grid(360,289,9,3,12,12,"bio",{(i,j) for i,j in product(range(9),range(3)) if (2*i+j)%5<2})
     a+=sub(420,351,"Published scenario outputs")
-    a+=L([(480,301),(552,301)],"muted",1,True)+conn([(552,301),(577,301),(577,247)],"forest",True)
+    a+=L([(480,301),(552,301)],"muted",1,True)+conn([(552,301),(577,301),(577,270)],"forest",True)
     a+=conn([(622,210),(682,210),(682,154),(716,154)],"forest")
     a+=conn([(682,210),(682,289),(716,289)],"water")
     for y,k,lo,hi,mid,label in [(154,"forest",77,97,80,"Non-fossil primary energy"),(289,"water",56,77,62,"End-use electrification")]:
@@ -122,11 +122,10 @@ def figure_policy_ccus():
     for x,y,k,fn,s in [(98,113,"bio",refined_plant,"China pilots"),(98,281,"water",lambda:stacks("water"),"International cases")]:
         a+=node(x,y,fn,s,k,1.02)
         a+=conn([(149,y+18),(209,y+18),(245,205),(295,205)],k,False,1.45)
-    a+=title(268,237,"Comparative review","muted")
     a+=rail(313,857,205,"bio",(339,467,632,795,851))
     for x,k,ico,s,v in [(467,"bio",lambda:chip("bio"),"High costs","Technology R&D"),(632,"forest",corridor,"Fragmented chain","Shared infrastructure"),(795,"land",lamp,"Immature markets","Rules and incentives")]:
-        a+=group(x,103,.95,ico())+title(x,74,s,k)
-        a+=L([(x,149),(x,195)],k,1.05,True)
+        a+=group(x,118,.88,ico())+title(x,66,s,k)
+        a+=L([(x,164),(x,195)],k,1.05,True)
         a+=conn([(x,221),(x,286)],k)
         a+=sub(x,312,v,k)
     a+=conn([(851,205),(952,205)],"forest")+node(1007,187,steel_shop,"Scale-up","forest",1.1)
@@ -134,7 +133,7 @@ def figure_policy_ccus():
     return 382,a
 
 def figure_materials():
-    a=sections((29,277,"PV and wind sub-technology shares"),(347,762,"Dynamic material-flow accounting"),(838,1130,"Material implications"))
+    a=sections((29,277,"PV and wind sub-technology shares"),(347,815,"Dynamic material-flow accounting"),(865,1130,"Material implications"))
     for y,k,fn,tech in [(101,"forest",solar,"PV variants"),(252,"water",turbine,"Wind variants")]:
         a+=group(82,y,.95,fn())+title(85,y+63,tech,k)+grid(146,y-16,6,3,13,13,k,{(0,1),(1,2),(2,0),(3,2),(4,0),(5,1)})
         a+=conn([(231,y),(272,y),(272,177),(325,177)],k)
@@ -143,9 +142,9 @@ def figure_materials():
     a+=node(566,161,coil,"Material inflows","land",1.12)+conn([(615,176),(687,176)],"land")
     a+=grid(710,135,7,3,14,14,"bio",{(i,j) for i,j in product(range(7),range(3)) if i+7*j<19})
     a+=sub(758,203,"19 materials","bio")+conn([(818,168),(876,168)],"bio")
-    a+=big(996,149,"56×","bio")+sub(996,177,"PV gallium demand in thin-film case")
-    a+=big(996,271,"52.2 Mt","forest")+sub(996,300,"Cumulative net-zero demand to 2060")
-    a+=conn([(553,236),(553,293),(721,293),(721,217)],"water",True)
+    a+=big(996,149,"56×","bio")+sub(1005,185,"PV gallium demand|in thin-film case")
+    a+=big(996,271,"52.2 Mt","forest")+sub(1005,300,"Cumulative net-zero|demand to 2060")
+    a+=conn([(553,252),(553,293),(721,293),(721,225)],"water",True)
     a+=sub(633,322,"Include demand beyond power","water")
     return 395,a
 
@@ -157,9 +156,9 @@ def figure_provincial():
     a+=node(370,170,solar,"Generation","forest",1.03)
     a+=node(548,170,lattice_pylon,"Grid and dispatch","water",1.03)
     a+=node(708,170,battery,"Storage","bio",.96)
-    a+=rail(413,671,189,"water",(453,495,600,650))
-    a+=conn([(704,239),(704,292),(546,292),(546,239)],"bio",True)
-    a+=sub(625,324,"Balance supply over time and space","bio")
+    a+=conn([(425,183),(490,183)],"water")+conn([(603,183),(652,183)],"water")
+    a+=conn([(704,258),(704,304),(546,304),(546,258)],"bio",True)
+    a+=sub(625,332,"Balance supply over time and space","bio")
     a+=conn([(757,186),(830,186)],"forest")
     a+=L([(832,185),(1108,185)],"muted",2)+dot(889,185,7,"forest")+dot(1065,185,7,"bio")
     a+=big(889,151,"≈2050","forest")+sub(889,218,"Named provincial examples")
@@ -167,7 +166,7 @@ def figure_provincial():
     return 400,a
 
 def figure_corridors():
-    a=sections((28,265,"Province-level resource mismatch"),(325,724,"Endogenous interprovincial exchange"),(789,1132,"Selected corridors in 2060"))
+    a=sections((28,280,"Provincial resource mismatch"),(325,724,"Endogenous interprovincial exchange"),(789,1132,"Selected corridors in 2060"))
     a+=node(82,107,turbine,"Western resources","forest",.95)+group(233,120,.75,battery)
     a+=node(151,294,lambda:home("land"),"Eastern demand","land",1.18)
     a+=conn([(269,131),(301,131),(301,211),(344,211)],"forest")
@@ -189,13 +188,13 @@ def figure_sdg():
     a+=node(103,105,calendar,"Net-zero pathways","bio",.98)+node(103,299,lambda:chip("forest"),"SDG measures","forest",1.20)
     a+=conn([(154,123),(220,123),(239,207),(313,207)],"bio")
     a+=conn([(156,313),(220,313),(239,207)],"forest")
-    for x,y,k,fn,lbl in [(411,111,"forest",solar,"Energy"),(663,111,"water",refined_water if 'refined_water' in globals() else well_section,"Water"),(411,301,"land",refined_field,"Food and land"),(663,301,"bio",sky,"Air quality")]:
+    for x,y,k,fn,lbl in [(411,111,"forest",solar,"Energy"),(663,111,"water",well_section,"Water"),(411,301,"land",refined_field,"Food and land"),(663,301,"bio",sky,"Air quality")]:
         a+=node(x,y,fn,lbl,k,1.03)
-    a+=L([(455,122),(614,122)],"water",1.55,True)+L([(455,315),(614,315)],"bio",1.55,True)
-    a+=L([(410,177),(410,254)],"forest",1.55,True)+L([(665,177),(665,254)],"water",1.55,True)
+    a+=L([(466,122),(607,122)],"water",1.55,True)+L([(483,315),(608,315)],"bio",1.55,True)
+    a+=L([(410,197),(410,257)],"forest",1.55,True)+L([(665,201),(665,252)],"water",1.55,True)
     a+=node(533,198,lambda:chip("bio"),"Linked assessment","bio",.76)
-    a+=conn([(705,126),(846,126)],"forest")
-    a+=conn([(705,317),(783,317),(783,295),(846,295)],"land")
+    a+=conn([(720,126),(846,126)],"forest")
+    a+=conn([(720,317),(783,317),(783,295),(846,295)],"land")
     a+=title(867,127,"Energy and water gains","forest","start")
     a+=title(867,298,"Energy and food risks","land","start")
     a+=sub(867,333,"Demand, irrigation and diets","muted","start")
@@ -213,8 +212,8 @@ def figure_shared_ccus():
     a+=conn([(760,220),(817,220),(817,119),(871,119)],"bio")+conn([(817,220),(817,304),(871,304)],"water")
     a+=node(922,113,soil_storage,"Onshore storage","bio",.92)
     a+=node(922,291,well_section,"Offshore storage","water",1.01)
-    a+=sub(1109,257,"2050","muted","end")
-    a+=sub(1109,283,"1.74 Gt CO₂ / yr","bio","end")
+    a+=sub(1120,257,"2050","muted","end")
+    a+=sub(1120,283,"1.74 Gt CO₂ / yr","bio","end")
     return 397,a
 
 def figure_industry():
@@ -223,8 +222,8 @@ def figure_industry():
     a+=grid(49,215,6,2,21,18,"bio",{(i,j) for i,j in product(range(6),range(2)) if i+6*j<11})
     a+=title(110,284,"11 GCAM subsectors","bio")+sub(110,307,"Three net-zero scenarios")
     a+=conn([(174,170),(235,170),(235,193),(298,193)],"bio")
-    for x,y,k,fn,lbl in [(360,100,"land",lambda:stacks("land"),"Cement"),(526,100,"bio",steel_shop,"Steel"),(692,100,"forest",refined_plant,"Chemicals")]:
-        a+=node(x,y,fn,lbl,k,.94)+conn([(x,165),(x,207)],k)
+    for x,y,k,fn,lbl in [(360,93,"land",lambda:stacks("land"),"Cement"),(526,93,"bio",steel_shop,"Steel"),(692,93,"forest",refined_plant,"Chemicals")]:
+        a+=node(x,y,fn,lbl,k,.94)+conn([(x,185),(x,207)],k)
     a+=rail(314,754,211,"bio",(360,526,692,747))
     a+=conn([(526,224),(526,270)],"bio")
     a+=node(526,301,lambda:chip("forest"),"Energy efficiency","forest",1.17)
@@ -244,11 +243,11 @@ def figure_engineering():
     a+=node(571,176,solar,"Renewable build-out","forest",1.05)
     a+=conn([(622,188),(695,188)],"forest")
     a+=node(750,176,lambda:home("land"),"End use","land",1.00)
-    a+=conn([(398,240),(398,295),(510,295)],"water",True)
+    a+=conn([(398,276),(398,295),(510,295)],"water",True)
     a+=sub(590,321,"Earlier peak brings air-quality gains sooner","water")
     a+=conn([(804,188),(847,188)],"forest")
     for y,label,v,k in [(115,"Electricity generation",90,"forest"),(254,"Total energy use",60,"bio")]:
-        a+=title(857,y,label,k,"start")+bar(858,y+27,196,v,k)+big(1135,y+37,f"≈{v}%",k,"end")
+        a+=title(857,y,label,k,"start")+bar(858,y+27,172,v,k)+big(1135,y+39,f"≈{v}%",k,"end")
     a+=sub(857,341,"Different denominators","muted","start")
     return 394,a
 
@@ -300,10 +299,10 @@ def figure_storage_timing():
     a+=conn([(139,134),(220,134),(242,196),(325,196)],"bio")
     a+=conn([(139,286),(220,286),(242,196)],"forest")
     a+=node(387,180,lattice_pylon,"Power balance","forest",1.14)
-    a+=rail(439,552,198,"forest",(462,501,542))
-    a+=conn([(552,198),(580,198)],"forest")
-    a+=node(635,180,battery,"Storage schedule","water",1.17)
-    a+=conn([(679,200),(760,200),(760,135),(795,135)],"water")
+    a+=rail(450,552,198,"forest",(469,504,539))
+    a+=conn([(552,198),(574,198)],"forest")
+    a+=node(635,180,battery,"Storage schedule","water",1.07)
+    a+=conn([(699,200),(760,200),(760,135),(795,135)],"water")
     # Night-to-day transition is categorical, not based on invented hourly bands.
     a+=dot(859,130,30,"bio",.25)+shape("M875 103a29 29 0 1 0 12 41 24 24 0 0 1-12-41Z","bio",.78)
     a+=title(859,195,"Night","bio")
@@ -349,8 +348,8 @@ def figure_electrification():
     a+=node(380,162,lattice_pylon,"Clean power","forest",1.19)
     for y,k,fn,lbl,value in [(99,"forest",lambda:home("forest"),"Buildings",80),(223,"bio",refined_plant,"Industry",65),(347,"water",lambda:platform("water")+group(0,-6,.84,vehicle("water")),"Passenger transport",60)]:
         a+=conn([(438,183),(489,183),(489,y),(556,y)],k)
-        a+=group(620,y-8,.83,fn())+title(685,y+3,lbl,k,"start")
-        a+=conn([(784,y),(815,y)],k)
+        a+=group(620,y-8,.83,fn())+title(685,y-11,lbl.replace("Passenger transport","Passenger|transport"),k,"start")
+        a+=conn([(794,y),(818,y)],k)
         a+=bar(829,y,201,value,k)+big(1047,y+8,f"≈{value}%",k,"start")
     a+=sub(830,402,"Share of sectoral energy supplied by electricity","muted","start")
     return 438,a
@@ -361,13 +360,13 @@ def figure_thesis():
     a+=conn([(137,114),(216,114),(216,202),(299,202)],"bio")
     a+=conn([(143,286),(216,286),(216,202)],"water")
     a+=node(359,181,lattice_pylon,"Energy model","bio",1.13)
-    for x,y,k,fn,lbl in [(541,93,"forest",refined_forest,"Land and food"),(691,190,"water",well_section,"Water"),(541,304,"land",sky,"Air quality")]:
-        a+=conn([(409,197),(459,197),(459,y),(x-54,y)],k,True)
+    for x,y,k,fn,lbl in [(541,110,"forest",refined_forest,"Land and food"),(691,190,"water",well_section,"Water"),(541,304,"land",sky,"Air quality")]:
+        a+=conn(([(409,197),(459,197),(459,y),(x-75,y)] if x == 541 else [(417,215),(469,215),(469,237),(617,237),(617,y),(x-55,y)]),k,True)
         a+=node(x,y,fn,lbl,k,1.04)
-    a+=L([(572,131),(626,131),(626,166),(662,166)],"water",1.1,True)
+    a+=L([(615,137),(630,137),(630,163),(651,163)],"water",1.1,True)
     a+=conn([(737,202),(814,202)],"water")
     for y,v,k,label in [(133,28,"bio","Total withdrawals"),(274,78,"water","Power-sector withdrawals")]:
-        a+=title(833,y-31,label,k,"start")+bar(833,y,204,v,k)+big(1050,y+10,f"−{v}%",k,"start")
+        a+=title(833,y-31,label,k,"start")+bar(833,y,204,v,k)+big(1058,y+10,f"−{v}%",k,"start")
     a+=sub(834,356,"2060 compared with 2019","muted","start")
     return 410,a
 

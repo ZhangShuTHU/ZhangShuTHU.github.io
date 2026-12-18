@@ -16,6 +16,10 @@ def t(x,y,s,k='',c='ink',anchor='middle'):
 def arrow(d,c,w=2.75,dash=False):
  return f'<path d="{d}" class="{c} stroke {"dash" if dash else ""}" stroke-width="{w}" marker-end="url(#ah-{c})"/>'
 def group(x,y,s,body):
+ if callable(body):
+  body = body()
+ if not isinstance(body,str):
+  raise TypeError("An SVG group must contain SVG markup")
  return f'<g transform="translate({x} {y}) scale({s})">{body}</g>'
 def field(c,ridges=7):
  a=shape('M-64 9L0-24 65 7 0 40Z',c,.18)+shape('M-64 9L0 40 65 7V17L0 50 -64 20Z',c,.32)+line('M-64 9L0-24 65 7 0 40ZM-64 9V20L0 50 65 17V7',c,1.5)
@@ -126,7 +130,7 @@ def conn(points,k="forest",dash=False,w=1.7):
  x,y=points[-2];u,v=points[-1]; ang=atan2(v-y,u-x)
  tip=(u,v);end=(u-10*cos(ang),v-10*sin(ang))
  l=(u-9*cos(ang-.44),v-9*sin(ang-.44));rr=(u-9*cos(ang+.44),v-9*sin(ang+.44))
- return L([*points[:-1],end],k,w,dash)+shape("M"+"L".join(f'{x:.2f} {y:.2f}' for x,y in (tip,l,end,rr))+"Z",k,1)
+ return L([*points[:-1],(u-7*cos(ang),v-7*sin(ang))],k,w,dash)+shape("M"+"L".join(f'{x:.2f} {y:.2f}' for x,y in (tip,l,end,rr))+"Z",k,1)
 def cap(x,y,s):
  return words(x,y,s,"muted","start","cap")
 def grid(x,y,cols,rows,a,b,k,marks=None):
@@ -137,17 +141,17 @@ def platform(k):
 def solar():
  k="forest";a=platform(k)
  for dx,dy in [(-24,11),(-2,1),(20,-9)]:
-  a+=group(dx,dy,1,shape("M-13 1l18-8 10 12-19 9Z",k,.28)+line("M-13 1l18-8 10 12-19 9ZM-5-3l10 12m-5-15 9 13M-8 8l18-9m-11 7-2 11m10-15v10",k,.77))
+  a+=group(dx,dy,1,shape("M-13 1l18-8 10 12-19 9Z",k,.28)+line("M-13 1l18-8 10 12-19 9ZM-5-3l10 12m-5-15 9 13M-8 8l18-9m-18 5 18-9m-14 13-2 11m9-15v10",k,.77))
  return a
 def turbine():
  k='forest';a=platform(k)
  for x,y,z in [(-20,10,.73),(1,19,1),(27,4,.76)]:
-  a+=group(x,y,z,shape("M-2 15L-1-28H2l2 43Z",k,.25)+line("M-2 15L-1-28H2l2 43M-6 15H8m-6-45 2-23 3-1-2 25M2-30l22 6 2 3-26-6m1-5-17 15-3-1 18-17",k,1.35)+dot(1,-30,2.6,k))
+  a+=group(x,y,z,shape("M-2 15L-1-28H2l2 43Z",k,.25)+line("M-2 15L-1-28H2l2 43M-6 15H8m-6-45 2-23 3-1-2 25M2-30l22 6 2 3-26-6m1-5-17 15-3-1 18-17",k,1.35)+dot(1,-30,2.6,k)+line("M-1 9h4m-3-19 2 0m-3-19 5-3m-11 46 15 2",k,.55,alpha=.82))
  return a
 def battery():
  k='water';a=platform(k)
  for x,y in [(-24,5),(-6,-4),(12,-13)]:
-  a+=group(x,y,1,shape("M-10 6v-20l20-10 13 7V3L3 13Z",k,.16)+shape("M-10-14l20-10 13 7-20 10Z",k,.23)+line("M-10 6v-20l20-10 13 7V3L3 13ZM-10-14 3-7l20-10M3-7v20m4-18 13-6m-13 11 13-6m-13 11 13-6m-25-5v10",k,.88))
+  a+=group(x,y,1,shape("M-10 6v-20l20-10 13 7V3L3 13Z",k,.16)+shape("M-10-14l20-10 13 7-20 10Z",k,.23)+line("M-10 6v-20l20-10 13 7V3L3 13ZM-10-14 3-7l20-10M3-7v20m4-18 13-6m-13 11 13-6m-13 11 13-6m-25-5v10",k,.88)+line("M6-2l13-6m-13 11 13-6m-13 11 13-6M-7-10l5 3v6l-5-2Z",k,.54,alpha=.77)+dot(-4,2,1,k,.85))
  return a
 def vehicle(k='bio'):
  a=shape("M-37 4l11-7 14-15 24-8 14 4 12 13 9 3v12L17 23-14 25-35 16Z",k,.26)+shape("M-26-3l14-15 24-8 14 4 12 13L11 4-14 7Z",k,.14)
@@ -181,7 +185,8 @@ def meter():
 def plot_trace(d,k):
  return line(d,k,1.75)
 def node(x,y,fn,label,k,sz=.85):
- return group(x,y,sz,fn())+words(x,y+max(62,round(49*sz)+15),label,k,kind="strong")
+ depth = {refined_plant: 62, soil_storage: 61, well_section: 52, refined_forest: 54}.get(fn, 48)
+ return group(x,y,sz,fn)+words(x,y+round(depth*sz)+24,label,k,kind="strong")
 
 
 def lattice_pylon():
@@ -205,6 +210,7 @@ def corridor(k="bio"):
     for i in range(3):
         d=5*i
         a+=line(f"M{-44+d} {11+d*.6}q21-11 43-21l21-8",k,1.5)
+    a+=line("M-39 20l58-27 13 7-57 28m-7-3 57-27m-38 17 7 3m0-6 7 3m0-6 7 3m0-6 7 3m0-6 7 3",k,.72,alpha=.66)
     a+=line("M-27 1v16m11-21v15m11-20v14m11-18v13m11-16V-7m-43 13 13 7m19-22 16 8",k,.69)
     return a
 
