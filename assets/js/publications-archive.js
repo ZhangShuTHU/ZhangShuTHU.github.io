@@ -94,6 +94,60 @@ if (archive) {
     });
   }
 
+  const figureDialog = archive.querySelector("#publication-figure-dialog");
+  if (figureDialog && typeof figureDialog.showModal === "function") {
+    const viewport = figureDialog.querySelector(".review-dialog__viewport");
+    const caption = figureDialog.querySelector(".review-dialog__caption");
+    const heading = figureDialog.querySelector("h2");
+    const zoom = figureDialog.querySelector("[data-review-zoom-level]");
+    const scales = [1, 1.5, 2, 2.5, 3];
+    let current = 0;
+    let trigger;
+    const zoomOut = figureDialog.querySelector('[data-review-scale="-1"]');
+    const zoomIn = figureDialog.querySelector('[data-review-scale="1"]');
+    const applyZoom = (idx) => {
+      current = Math.min(scales.length - 1, Math.max(0, idx));
+      const plate = viewport.firstElementChild;
+      if (!plate) return;
+      plate.style.width = `${scales[current] * 100}%`;
+      zoom.textContent = `${Math.round(100 * scales[current])}%`;
+      zoomOut.disabled = current === 0;
+      zoomIn.disabled = current === scales.length - 1;
+      if (current === 0) viewport.scrollLeft = 0;
+    };
+    for (const original of root.querySelectorAll(".review-figure__original")) {
+      const figure = original.closest("figure");
+      const plate = original.querySelector(".review-plate");
+      if (!plate) continue;
+      const title = figure.querySelector(".research-graphic__title").textContent.trim();
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "review-figure__trigger";
+      button.setAttribute("aria-haspopup", "dialog");
+      button.setAttribute("aria-label", `View graphical abstract: ${title}`);
+      plate.before(button);
+      button.append(plate);
+      button.addEventListener("click", () => {
+        trigger = button;
+        heading.textContent = title;
+        caption.textContent = Array.from(figure.querySelector("figcaption").children, (el) => el.textContent.trim()).join(" · ");
+        viewport.replaceChildren(plate.cloneNode(true));
+        figureDialog.showModal();
+        applyZoom(window.matchMedia("(max-width: 540px)").matches ? 2 : 0);
+        viewport.scrollLeft = 0;
+        viewport.scrollTop = 0;
+        figureDialog.querySelector("[data-review-close]").focus();
+      });
+    }
+    zoomIn.addEventListener("click", () => applyZoom(current + 1));
+    zoomOut.addEventListener("click", () => applyZoom(current - 1));
+    figureDialog.querySelector("[data-review-close]").addEventListener("click", () => figureDialog.close());
+    figureDialog.addEventListener("close", () => {
+      viewport.replaceChildren();
+      trigger?.focus();
+    });
+  }
+
   let pendingFilter;
   filter.addEventListener("input", () => {
     clearTimeout(pendingFilter);

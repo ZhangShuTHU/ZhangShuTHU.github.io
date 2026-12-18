@@ -13,6 +13,20 @@ layout: default
   <article class="archive-main">
     {{ content }}
   </article>
+  <dialog id="publication-figure-dialog" class="review-dialog" aria-labelledby="publication-figure-title">
+    <div class="review-dialog__bar">
+      <h2 id="publication-figure-title">Graphical abstract</h2>
+      <div class="review-dialog__controls" aria-label="Figure controls">
+        <button class="academic-interactive" type="button" data-review-scale="-1" aria-label="Zoom out">−</button>
+        <output data-review-zoom-level aria-live="polite">100%</output>
+        <button class="academic-interactive" type="button" data-review-scale="1" aria-label="Zoom in">+</button>
+        <button class="academic-interactive" type="button" data-review-close>Close</button>
+      </div>
+    </div>
+    <div class="review-dialog__viewport" tabindex="0" aria-label="Scrollable figure"></div>
+    <p class="review-dialog__caption"></p>
+    <p class="review-dialog__pan">Drag or scroll to see the rest of the figure.</p>
+  </dialog>
 </div>
 
 <link rel="stylesheet" href="{{ '/assets/css/publication-media.css' | relative_url | bust_file_cache }}">

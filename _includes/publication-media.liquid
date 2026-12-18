@@ -1,4 +1,33 @@
+{% assign plate = site.data.publication_detailed_figures[include.key] %}
+{% assign art = site.data.publication_featured_art[include.key] %}
 <details class="archive-media" open data-archive-graphic>
   <summary class="academic-interactive">Graphical abstract</summary>
-  {% include publication-graphic.liquid media=include.media %}
+  {% if plate %}
+    <figure class="research-graphic review-figure{% if art %} review-figure--feature{% endif %}">
+      <p class="research-graphic__title">{{ art.title | default: include.media.title | escape }}</p>
+      <div class="review-figure__original">
+        {% if art %}
+          <img
+            class="review-plate review-plate--editorial"
+            src="{{ art.image | prepend: '/assets/img/research-abstracts/' | relative_url }}"
+            alt="{{ art.alt | escape }}"
+            loading="lazy"
+            decoding="async"
+          >
+        {% else %}
+          {{ plate }}
+        {% endif %}
+      </div>
+      <figcaption class="research-graphic__result">
+        {% if art %}
+          <span>{{ art.note | escape }}</span>
+        {% else %}
+          <strong>{{ include.media.result | escape }}</strong>
+          <span>{{ include.media.note | escape }}</span>
+        {% endif %}
+      </figcaption>
+    </figure>
+  {% else %}
+    {% include publication-graphic.liquid media=include.media %}
+  {% endif %}
 </details>
