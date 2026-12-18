@@ -1,8 +1,8 @@
 # Graphical abstracts
 
-Every record has one transparent scientific figure. Nineteen diagrams are regenerated with
-`python3 scripts/draw-publication-diagrams.py`; the detailed EST2026 diagram is checked in
-as a pair of SVGs with identical geometry and separate ink palettes. The site selects the
+Every record has one transparent scientific figure. Seventeen individually composed diagrams are regenerated with
+`python3 scripts/draw-publication-diagrams.py`; the detailed EST2026, NC2026 and AE2026 diagrams are checked in
+as three SVG pairs, each with identical light/dark geometry and separate ink palettes. The site selects the
 ink palette using its active theme, never by placing a coloured panel behind the image.
 
 The figures show methods, physical mechanisms or model relationships. A schematic connection,

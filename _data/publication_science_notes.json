@@ -5,8 +5,8 @@
     "source": "Accepted manuscript abstract in the archive; schematic response (no fitted curve reproduced)."
   },
   "AE2026": {
-    "title": "Sharing reduces the fleet more than energy use",
-    "desc": "At high uptake of shared autonomous EVs in CN60, the 2060 passenger light-duty fleet is 80.5% smaller and final energy use is 26.5% lower than in CN60-No.",
+    "title": "How shared EVs change the fleet and its materials",
+    "desc": "China TIMES 2.0 links passenger mobility to fleet turnover, materials and recycling. Under CN60-High versus CN60-No, passenger light-duty fleet size is 80.5% lower in 2060 and gross demand for the four tracked battery metals is 77.6% lower in 2050.",
     "source": "Published abstract, CN60-High versus CN60-No. Bars show the percentage remaining relative to no uptake."
   },
   "CCR2026-2": {
@@ -25,8 +25,8 @@
     "source": "Published article, sections 2.1–2.3 and 3.1. The sampling grid is schematic."
   },
   "NC2026": {
-    "title": "Hourly flexibility changes the investment answer",
-    "desc": "Hourly modeling raises cost-optimal marginal abatement costs by more than 9% versus coarse time slices. Demand response lowers pumped-hydro investment by 23% in the study comparison.",
+    "title": "Planning for hourly flexibility",
+    "desc": "Technology investments and endogenous hourly demand inform power balance, dispatch and inter-hour storage states. Demand-side flexibility reduces modelled pumped-hydro investment by 23% in the study comparison; operating profiles are schematic.",
     "source": "Published abstract. The percentages compare different outcomes and baselines, so no common quantitative axis is drawn."
   },
   "CCR2026": {
@@ -36,17 +36,17 @@
   },
   "NC2025": {
     "title": "Sub-technology choices reshape material demand",
-    "desc": "Changing the PV and wind mix affects demand for 19 critical materials. Cumulative demand to 2060 is 52.2 Mt in China’s net-zero power scenario, around 2.7× business as usual.",
+    "desc": "Changing the PV and wind mix affects demand for 19 critical materials. Cumulative demand to 2060 is 52.2 Mt in China’s net-zero power scenario, around 2.7× business as usual. Dynamic material-flow accounting distinguishes sub-technologies and includes demand beyond electricity generation.",
     "source": "Published abstract. The 56× example refers only to gallium demand from solar PV as thin-film shares rise."
   },
   "JECC2025": {
     "title": "Provinces reach power-sector milestones at different times",
-    "desc": "China TIMES-30PE projects that seven named provinces need to reach power-sector carbon neutrality around 2050, while all regional power sectors contribute net-negative emissions by 2060.",
+    "desc": "China TIMES-30PE projects that the named provincial examples reach power-sector carbon neutrality around 2050, while all regional power sectors contribute net-negative emissions by 2060.",
     "source": "Published Chinese abstract, coordinated national transition. Highlighted places are named examples, not a regional map."
   },
   "AE2024": {
     "title": "Power transmission follows a west-to-east mismatch",
-    "desc": "The provincial model places renewable and storage growth in western China and rapid demand growth in the east. Example corridors include Northwest to Central China and the Yangtze River Delta, Sichuan to the Yangtze River Delta, and Yunnan to Guangdong.",
+    "desc": "The provincial model places renewable and storage growth in western China and rapid demand growth in the east. Example corridors include Northwest to Central China and the Yangtze River Delta, Sichuan to the Yangtze River Delta, and Yunnan to Guangdong. China TIMES-30PE uses 20 time slices.",
     "source": "Published abstract. Schematic corridors, not geographical routes or line capacities."
   },
   "NS2024": {

@@ -383,80 +383,75 @@ html[data-theme="dark"] .faculty-archive {
   gap: 0.1rem 0.75rem;
 }
 
-/* Ink-only research diagrams: the page supplies the canvas in both themes. */
-.method-atlas {
-  --am-ink: #16342d;
-  --am-muted: #465f58;
-  --am-slate: #51657d;
-  --am-jade: #257157;
-  --am-violet: #5b4e90;
-  --am-blue: #236887;
-  --am-amber: #86611f;
-  --am-rule: #8ba49b;
+/* Engraved diagrams inherit the website background without a painted canvas. */
+.engraved-plate {
+  --ep-ink: #16342d;
+  --ep-muted: #4f615c;
+  --ep-land: #80632e;
+  --ep-forest: #257157;
+  --ep-crop: #8a651f;
+  --ep-bio: #5b4e90;
+  --ep-water: #236887;
 }
-html[data-theme="dark"] .method-atlas {
-  --am-ink: #e3f2ec;
-  --am-muted: #b3c9c1;
-  --am-slate: #aabfda;
-  --am-jade: #82cbb0;
-  --am-violet: #c5adef;
-  --am-blue: #8ecbea;
-  --am-amber: #edbb63;
-  --am-rule: #657d78;
+html[data-theme="dark"] .engraved-plate {
+  --ep-ink: #e3f2ec;
+  --ep-muted: #b3c9c1;
+  --ep-land: #dfbd74;
+  --ep-forest: #82cbb0;
+  --ep-crop: #edbb63;
+  --ep-bio: #c5adef;
+  --ep-water: #8ecbea;
 }
-.method-atlas .am-ink {
-  --am-color: var(--am-ink);
+.engraved-plate .ink {
+  --pigment: var(--ep-ink);
 }
-.method-atlas .am-muted {
-  --am-color: var(--am-muted);
+.engraved-plate .muted {
+  --pigment: var(--ep-muted);
 }
-.method-atlas .am-slate {
-  --am-color: var(--am-slate);
+.engraved-plate .land {
+  --pigment: var(--ep-land);
 }
-.method-atlas .am-jade {
-  --am-color: var(--am-jade);
+.engraved-plate .forest {
+  --pigment: var(--ep-forest);
 }
-.method-atlas .am-violet {
-  --am-color: var(--am-violet);
+.engraved-plate .crop {
+  --pigment: var(--ep-crop);
 }
-.method-atlas .am-blue {
-  --am-color: var(--am-blue);
+.engraved-plate .bio {
+  --pigment: var(--ep-bio);
 }
-.method-atlas .am-amber {
-  --am-color: var(--am-amber);
+.engraved-plate .water {
+  --pigment: var(--ep-water);
 }
-.method-atlas .am-rule {
-  --am-color: var(--am-rule);
-}
-.method-atlas .am-stroke {
-  stroke: var(--am-color, var(--am-ink));
+.engraved-plate .stroke {
+  stroke: var(--pigment, var(--ep-ink));
+  fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
-  fill: none;
 }
-.method-atlas .am-dash {
-  stroke-dasharray: 4 5;
+.engraved-plate .dash {
+  stroke-dasharray: 5 5;
 }
-.method-atlas .am-fill,
-.method-atlas text {
-  fill: var(--am-color, var(--am-ink));
+.engraved-plate .fill,
+.engraved-plate text {
+  fill: var(--pigment, var(--ep-ink));
 }
-.method-atlas text {
-  font: 540 16px/1.2 var(--site-sans, system-ui, sans-serif);
+.engraved-plate text {
+  font: 530 17px/1.2 var(--site-sans, system-ui, sans-serif);
 }
-.method-atlas .am-small,
-.method-atlas .am-caption {
-  font-size: 14px;
-}
-.method-atlas .am-caption {
-  font-weight: 650;
+.engraved-plate .cap {
+  font-size: 15px;
+  font-weight: 665;
   letter-spacing: 0.045em;
 }
-.method-atlas .am-strong {
-  font-weight: 670;
+.engraved-plate .strong {
+  font-weight: 650;
 }
-.method-atlas .am-value {
-  font-size: 26px;
+.engraved-plate .small {
+  font-size: 14px;
+}
+.engraved-plate .result {
+  font-size: 33px;
   font-weight: 690;
   letter-spacing: -0.025em;
 }
