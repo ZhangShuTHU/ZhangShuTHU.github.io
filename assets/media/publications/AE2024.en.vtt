@@ -1,10 +1,84 @@
 WEBVTT
 
-00:00:00.240 --> 00:00:05.800
-What happens when renewable supply and growing electricity demand are in different places?
+00:00:00.240 --> 00:00:04.934
+Power is easier to generate in some places
+and needed more in others.
 
-00:00:06.240 --> 00:00:14.067
-We model provincial supply, demand, and electricity exchanges explicitly in the China TIMES provincial model.
+00:00:04.934 --> 00:00:10.444
+In China’s modeled transition, much new
+wind and solar capacity grows in the west
 
-00:00:14.507 --> 00:00:22.067
-Renewables and storage grow mainly in the west while demand grows in the east, raising the need for long-distance transmission.
+00:00:10.444 --> 00:00:13.914
+while electricity demand rises quickly in
+the east.
+
+00:00:14.194 --> 00:00:18.666
+The study asks where that mismatch could
+reshape power exchange and investment.
+
+00:00:19.576 --> 00:00:24.186
+The provincial China TIMES model
+represents regional energy demand and
+
+00:00:24.186 --> 00:00:28.796
+technologies, with interprovincial
+electricity exchange built into the
+
+00:00:28.796 --> 00:00:30.113
+transition analysis.
+
+00:00:30.393 --> 00:00:34.298
+Time slices represent variation in
+generation and load.
+
+00:00:34.298 --> 00:00:40.334
+Unlike prescribing fixed import and export
+roles, the model allows future exchange to
+
+00:00:40.334 --> 00:00:43.033
+reflect changing demand and resources.
+
+00:00:43.943 --> 00:00:49.561
+The scenarios indicate that some central
+provinces shift from electricity exports
+
+00:00:49.561 --> 00:00:50.324
+to imports.
+
+00:00:50.324 --> 00:00:55.387
+Potential major corridors include
+Northwest China to Central China or the
+
+00:00:55.387 --> 00:00:56.775
+Yangtze River Delta.
+
+00:00:57.055 --> 00:01:01.780
+Other examples include Sichuan to the
+Delta and Yunnan to Guangdong.
+
+00:01:01.780 --> 00:01:07.200
+These are modeled origin–destination
+relationships rather than mapped pipeline
+
+00:01:07.200 --> 00:01:08.659
+or power-line routes.
+
+00:01:09.569 --> 00:01:14.769
+Infrastructure decisions can compare
+long-distance exchange, local supply and
+
+00:01:14.769 --> 00:01:18.955
+storage, rather than planning renewable
+capacity in isolation.
+
+00:01:19.235 --> 00:01:22.883
+The corridors depend on demand and
+capacity assumptions.
+
+00:01:22.883 --> 00:01:27.442
+They are useful candidates for
+stress-testing, not proof that one line
+
+00:01:27.442 --> 00:01:30.308
+route or capacity has already been
+selected.

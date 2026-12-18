@@ -1,0 +1,21 @@
+# Paper|Specific scientific lens|stage icon:short title:qualifier (×3)
+NC2026-2|Where the emissions penalty enters|wind-turbine:Variable renewable output:Flexibility requirement|factory:Lower coal output:Nonlinear heat-rate response|chart-line:Extra CO₂ per kWh:Aggregate by unit output
+AE2026|What the fleet accounting keeps separate|car-share:Passenger service:Trips and utilization|electric-car:In-use vehicle stock:Production and retirement|ore:Materials balance:Gross demand and recovery
+CCR2026-2|How to read a cross-model range|files:22 model outputs:Published scenario estimates|flowchart:Consistent definitions:Year and denominator|chart-line:P10–P90 spread:Not forecast probabilities
+Energy2026|Match the gap to the flexibility resource|cloud-rain:Weather-sensitive demand:Hourly provincial load|pylon:Across provinces:Interregional transfers|battery-container:Across hours:Charge during surplus
+EST2026|Two feedbacks in the coupled calculation|forest:Land and biomass:84 pre-optimized pathways|droplet:Regional water use:Availability and supply cost|flowchart:Energy choices:Resource constraints feed back
+NC2026|Two flexibility decisions on different time scales|flowchart:Capacity expansion:Long-term investments|busbar:Hourly operating balance:Dispatch and load shifts|battery-container:Storage state:Energy carries between hours
+CCR2026|Where commercial projects depend on coordination|factory:Capture investment:Cost and risk at the source|co2-pipeline:Transport and aggregation:Connect multiple emitters|co2-storage:Long-term storage:Rules and responsibilities
+NC2025|Why the same capacity can change metal demand|solar-panel:Choose a PV variant:Shares within solar capacity|pallet:Apply material intensities:Metal needed per installation|ore:Compare with other uses:Power vs all-sector demand
+JECC2025|Separate resources, operation and joint investment|wind-turbine:Local resource potential:Supply differs by province|busbar:Regional demand balance:Dispatch and exchange|pylon:National coordination:Grid and storage investment
+AE2024|Why interprovincial exchange grows|wind-turbine:Supply in the west:Renewable build-out|pylon:Interconnection:Exchange is endogenous|house:Demand in the east:Load grows unevenly
+NS2024|Where climate action needs complementary policies|solar-panel:Low-carbon energy:Change fuel and power supply|tractor:Land and food:Manage biomass competition|droplet:Water and air:Efficiency and pollution control
+iScience2023|Design the network before choosing individual routes|factory:Capture sources:Plant-level spatial matching|co2-pipeline:Shared trunk lines:Check corridor overlap|co2-storage:Storage options:Onshore and offshore
+RSER2022|Compare process-specific mitigation|kiln:Cement:Process and energy emissions|steel-mill:Steel:Efficiency and fuel switching|reactor:Chemicals:Feedstock and heat demand
+Engineering2022|Separate timing, electricity and total energy|calendar:Peak-year scenarios:2025 or 2030|solar-panel:Renewables in power:About 90% in 2050|busbar:Renewables in energy:About 60% in 2050
+NC2022|Show the source of the spread|calendar:Peak timing:Vary the turning point|flowchart:Cumulative carbon budget:Limit emissions over time|chart-line:Outcome intervals:Condition on the peak year
+EST2021|The three capture–network pairs|co2-pipeline:Low deployment:0.4 Gt/yr · 5,100 km|co2-pipeline:Medium deployment:1.1 Gt/yr · 18,000 km|co2-pipeline:High deployment:1.7 Gt/yr · 37,000 km
+ICAE2020|Why storage charging moves into daylight|electric-car:More night load:Orderly charging assumption|solar-panel:Lower net load by day:Distributed PV generation|battery-container:Different charge window:Day charge · night discharge
+AE2020|Respect the probability information at each step|chart-line:Quantile forecasts:Ordered load estimates|flowchart:Kernel transformation:Continuous densities|files:Weighted ensemble:Evaluate with CRPS
+EFC2022|Compare direct electricity shares by end use|house:Buildings:Around 80% in 2060|factory:Industry:Around 65% in 2060|electric-car:Passenger transport:Around 60% in 2060
+THESIS2024|Where linked modelling changes a policy decision|busbar:Subannual energy operation:Demand and supply flexibility|tractor:Land and food:Watch competition for crops|droplet:Water withdrawals:Compare to 2019 by sector
