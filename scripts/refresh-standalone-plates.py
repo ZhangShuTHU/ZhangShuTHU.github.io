@@ -20,8 +20,7 @@ DICT = {
 def draw(src,dst,paper,theme):
     root = ET.parse(src).getroot()
     style = root.find('{'+NS+'}style')
-    style.text = style.text.split('/* technical surfaces */')[0] + '/* technical surfaces */' + SURFACES + (
-        ':root{--technical-paper:#172724}' if theme == 'dark' else ':root{--technical-paper:#f6faf9}')
+    style.text = style.text.split('/* technical surfaces */')[0].split('/* library icons */')[0] + '/* library icons */' + ICON_CSS
     seen=set()
     for node in root.findall('{'+NS+'}g'):
         m=re.match(r'translate\(([^)]+)\)', node.get('transform',''))
