@@ -1,15 +1,18 @@
+{% assign film_version = include.media.film_version | default: 'v1' %}
 {% assign brief_path = '/assets/media/publications/' | append: include.key %}
 <details class="archive-brief">
-  <summary class="academic-interactive">Video brief <span class="archive-brief__langs">EN audio · EN/中文 CC</span></summary>
+  <summary class="academic-interactive">Research film <span class="archive-brief__langs">{{ include.media.duration }} · EN audio · EN/中文 CC</span></summary>
   <div>
     <video controls playsinline preload="none" aria-label="Research summary: {{ include.media.title | escape }}">
-      <source src="{{ brief_path | append: '.mp4' | relative_url }}" type="video/mp4">
-      <track kind="captions" label="English" srclang="en" src="{{ brief_path | append: '.en.vtt' | relative_url }}">
-      <track kind="subtitles" label="简体中文" srclang="zh-CN" src="{{ brief_path | append: '.zh.vtt' | relative_url }}">
+      <source src="{{ brief_path | append: '.mp4' | relative_url }}?v={{ film_version }}" type="video/mp4">
+      <track kind="captions" label="English" srclang="en" src="{{ brief_path | append: '.en.vtt' | relative_url }}?v={{ film_version }}">
+      <track kind="subtitles" label="简体中文" srclang="zh-CN" src="{{ brief_path | append: '.zh.vtt' | relative_url }}?v={{ film_version }}">
+      <track kind="chapters" label="Chapters" srclang="en" src="{{ brief_path | append: '.chapters.vtt' | relative_url }}?v={{ film_version }}">
     </video>
     <details class="archive-brief__transcript">
       <summary>Transcript</summary>
       {% for scene in include.media.scenes %}
+        {% if scene.chapter %}<p><strong>{{ scene.chapter | escape }}</strong></p>{% endif %}
         <p lang="en">{{ scene.en | escape }}</p>
         <p lang="zh-CN">{{ scene.zh | escape }}</p>
       {% endfor %}

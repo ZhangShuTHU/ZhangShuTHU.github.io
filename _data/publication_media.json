@@ -1,6 +1,6 @@
 {
   "NC2026-2": {
-    "title": "Coal flexibility and hidden emissions",
+    "title": "The hidden emissions of flexible coal",
     "variant": "curve",
     "problem": "Monthly unit data",
     "method": "Nonlinear efficiency losses",
@@ -9,21 +9,31 @@
     "source": "https://zhang-shu.top/publications/#NC2026-2",
     "scenes": [
       {
-        "en": "Why can flexible coal operation raise emissions per unit of electricity?",
-        "zh": "为什么燃煤机组的灵活运行可能提高单位发电量的排放？"
+        "chapter": "Lower output, higher intensity",
+        "en": "On a windy afternoon, a coal unit may run well below its rated output. It burns less fuel in total, yet more fuel for each unit of electricity produced. Planning models can miss that extra fuel if they assign the same emissions rate at every operating point. This paper asks how large that omission is.",
+        "zh": "风电出力较高时，燃煤机组可能远低于额定出力运行。虽然燃料总消耗下降，但每发一度电的用煤量反而增加。如果规划模型对所有运行状态使用同一个排放因子，就会漏掉这部分用煤。论文估算了遗漏的规模。"
       },
       {
-        "en": "Monthly operating data show that coal plants become less efficient as output falls, especially at low loads.",
-        "zh": "月度运行数据表明，出力越低，燃煤机组效率越低，尤其是在低负荷下。"
+        "chapter": "From plant data to national emissions",
+        "en": "The study uses monthly records from individual plants and relates the output factor to fuel use and carbon dioxide per kilowatt-hour. The fitted response rises more sharply at low output. The researchers use that relationship to estimate how much falling output factors added to national coal-power emissions.",
+        "zh": "研究使用机组月度运行记录，考察出力系数与每千瓦时燃料消耗及二氧化碳排放的关系。拟合结果显示，低出力区间的排放强度上升更陡。作者据此估算出力系数下降对全国煤电排放的贡献。"
       },
       {
-        "en": "Falling output factors added an estimated zero point one zero three gigatonnes of carbon dioxide in China in twenty twenty-three.",
-        "zh": "研究估算，出力系数下降在2023年使中国煤电排放额外增加约0.1029吉吨二氧化碳。"
+        "chapter": "An emissions penalty in 2023",
+        "en": "The estimate for China in twenty twenty-three is about one hundred and three million tonnes of additional carbon dioxide, or one point four seven percent of coal-power emissions. A separate projection asks what would happen if average output fell steadily to fifty percent by twenty sixty. That is an illustrative scenario, not a forecast.",
+        "zh": "研究估算，2023 年中国因此额外排放约 1.03 亿吨二氧化碳，约占当年煤电排放的 1.47%。论文另设出力系数线性降至 2060 年 50% 的情景。它是用于比较的假设，不是预测。"
+      },
+      {
+        "chapter": "Comparing flexibility options",
+        "en": "Grid planners can use load-dependent emissions factors when comparing coal flexibility with storage, demand response or more transmission. The estimate does not show that every coal ramp is avoidable. It shows which emissions penalty to include when comparing ways to keep the grid balanced.",
+        "zh": "比较煤电灵活性、储能、需求响应与扩建输电时，规划可以使用随负荷变化的排放因子。研究并未假设所有煤电调峰都可以取消。它说明了比较不同电网平衡方案时，哪些排放代价需要计入。"
       }
-    ]
+    ],
+    "duration": "1:25",
+    "film_version": "cbbafaa07283"
   },
   "AE2026": {
-    "title": "Shared EVs and fleet size",
+    "title": "What if passenger travel needs fewer cars?",
     "variant": "compare",
     "problem": "CN60-No vs CN60-High",
     "method": "China TIMES 2.0 · fleet turnover and materials",
@@ -32,21 +42,31 @@
     "source": "https://doi.org/10.1016/j.apenergy.2026.128259",
     "scenes": [
       {
-        "en": "Could sharing autonomous electric vehicles let China meet travel demand with fewer cars?",
-        "zh": "共享自动驾驶电动汽车能否让中国用更少的车辆满足出行需求？"
+        "chapter": "Mobility and fleet size",
+        "en": "An electric car can cut tailpipe emissions, but it still takes batteries and materials to build. If vehicles sit idle most of the day, electrification alone leaves that large stock in place. The paper asks whether shared autonomous electric vehicles can meet passenger travel with fewer cars, and whether extra travel could erode those savings.",
+        "zh": "电动车能减少尾气排放，但制造仍需要电池和材料。车辆长期闲置时，电气化本身并不会缩小车队规模。论文考察共享自动驾驶电动车能否用更少车辆满足出行，以及新增出行是否会抵消部分收益。"
       },
       {
-        "en": "China TIMES models high and zero uptake under the same carbon-neutral pathway, accounting for fleet turnover and materials.",
-        "zh": "China TIMES在同一碳中和路径下模拟高渗透和不采用情景，同时核算车队更新与材料需求。"
+        "chapter": "Tracking vehicles through retirement",
+        "en": "China TIMES links passenger travel to the number of vehicles in use, new vehicle production and retirement. Retiring vehicles feed battery and materials recovery. The study compares different uptake levels under two climate-policy pathways. Sensitivity tests vary operating assumptions and the travel that lower costs might induce.",
+        "zh": "中国 TIMES 将客运需求与在用车辆、新车生产和报废相连接。退出车队的车辆进入电池及材料回收环节。研究在两条气候政策路径下比较不同推广程度；敏感性分析改变运营假设，并考虑出行成本降低所诱发的需求。"
       },
       {
-        "en": "In twenty sixty, high uptake reduces the passenger light-duty fleet by eighty point five percent and final energy use by twenty-six point five percent.",
-        "zh": "到2060年，与不采用相比，高渗透情景的轻型乘用车保有量减少80.5%，终端能耗降低26.5%。"
+        "chapter": "Fewer cars, lower metal demand",
+        "en": "Under the high-sharing net-zero scenario, the passenger light-duty fleet is eighty point five percent smaller by twenty sixty than in the no-sharing case. Final energy use falls by twenty-six point five percent. Gross demand for the four tracked battery metals is seventy-seven point six percent lower in twenty fifty. That figure refers to a different outcome and a different year.",
+        "zh": "净零路径中，高推广情景相对不推广情景，到 2060 年乘用轻型车队规模减少 80.5%，终端能耗减少 26.5%。到 2050 年，所跟踪的四种电池金属的总需求减少 77.6%。这一数字对应的是不同指标、不同年份。"
+      },
+      {
+        "chapter": "Test demand rebound before scaling",
+        "en": "The sensitivity analysis finds that final energy demand is more vulnerable to adverse operating assumptions than material savings. More trips or empty repositioning can use up part of the energy benefit. Cities considering shared fleets should track utilization and the travel they generate, rather than judging the program by electric vehicle sales alone.",
+        "zh": "敏感性分析发现，终端能耗比材料节约更容易受到不利运营假设的影响。新增出行或空驶可能抵消部分节能收益。考虑推广共享车队的城市，更应跟踪车辆利用率及其带来的新增出行，而不应只看电动车销量。"
       }
-    ]
+    ],
+    "duration": "1:35",
+    "film_version": "1612fd1c04c1"
   },
   "CCR2026-2": {
-    "title": "Comparing China’s transition scenarios",
+    "title": "Where China's transition models agree",
     "variant": "ensemble",
     "problem": "Results published since 2021",
     "method": "22 domestic and international models",
@@ -55,21 +75,31 @@
     "source": "https://www.climatechange.cn/CN/10.12006/j.issn.1673-1719.2026.133",
     "scenes": [
       {
-        "en": "Which features of China’s low-carbon transition hold across different models?",
-        "zh": "中国低碳转型的哪些特征能够得到不同模型的共同支持？"
+        "chapter": "Compare the structural uncertainty",
+        "en": "Models of China’s transition make different assumptions about technologies, economic activity and energy demand. A single pathway makes those choices easy to overlook. This study asks which conclusions recur across models and which decisions still depend on the shape of the scenario.",
+        "zh": "中国低碳转型模型对技术、经济活动和能源需求设置了不同假设。单一路径容易掩盖这些差异。研究要区分两类发现：哪些结论在多个模型中反复出现，哪些决策仍取决于情景设定。"
       },
       {
-        "en": "We compare twenty-two models to identify common patterns and uncertainties in the transition.",
-        "zh": "研究比较22个模型，识别中国转型路径中的共同特征和不确定性。"
+        "chapter": "Harmonize published results",
+        "en": "The study synthesizes published results from twenty-two domestic and international models, placing definitions and reporting years on a comparable basis. It compares emissions pathways, the energy mix and electrification. It also examines investment, security risks and the potential scale of carbon capture.",
+        "zh": "研究综合 22 个国内外模型的已发表结果，统一对照指标定义和报告年份。比较内容包括排放路径、能源结构及电气化，并考察投资、安全风险和碳捕集的潜在规模。"
       },
       {
-        "en": "By twenty sixty, end-use electrification reaches about sixty-two percent, while grid flexibility and critical metals pose new challenges.",
-        "zh": "到2060年，终端电气化率约为62%；电网灵活性和关键金属带来新的挑战。"
+        "chapter": "Agreement does not erase the range",
+        "en": "For twenty sixty, the synthesis reports about eighty percent non-fossil primary energy on a coal-equivalent basis. The tenth to ninetieth percentile spans seventy-seven to ninety-seven percent. End-use electrification is about sixty-two percent, with a range of fifty-six to seventy-seven. These ranges describe differences across the selected model outputs.",
+        "zh": "到 2060 年，按发电煤耗法折算，非化石能源占比约 80%，第 10 至第 90 百分位为 77% 至 97%。终端电气化率约 62%，区间为 56% 至 77%。这些区间描述的是纳入比较的模型结果之差异。"
+      },
+      {
+        "chapter": "Plan for shared needs and test the rest",
+        "en": "Efficiency, electrification and clean power recur across the model results. But reducing oil and gas exposure can shift security concerns toward grid flexibility and critical minerals. Use the common direction to inform planning, and stress-test investments against the range. It is not a probability forecast over all possible futures.",
+        "zh": "能效提升、电气化和清洁电力反复出现在模型结果中。但减少油气依赖也可能让安全风险转向电网灵活性与关键矿产。规划可参考共识方向，并用结果区间开展投资压力测试。它不是对所有未来的概率预测。"
       }
-    ]
+    ],
+    "duration": "1:30",
+    "film_version": "1338598ac8e4"
   },
   "Energy2026": {
-    "title": "Hourly adequacy under future climate",
+    "title": "Can a net-zero grid meet peak demand?",
     "variant": "matrix",
     "problem": "Future climate · hourly load forecasting",
     "method": "30 provinces × 8,760 hours; >300 configurations per scenario",
@@ -78,21 +108,31 @@
     "source": "https://doi.org/10.1016/j.energy.2026.141119",
     "scenes": [
       {
-        "en": "Can a net-zero power system meet changing demand hour by hour?",
-        "zh": "净零电力系统能否逐小时满足变化的用电需求？"
+        "chapter": "An annual total hides critical hours",
+        "en": "A power system can have enough energy over the year and still run short on a hot afternoon. Future weather can change both the demand peak and renewable production. The question is not just how much capacity to build. It is whether supply can meet demand in the same place and hour.",
+        "zh": "电力系统即便全年电量充足，也可能在炎热午后缺电。未来气候会同时改变尖峰需求和可再生能源出力。关键不只是装多少机组，还要看供需是否能在同一地点、同一小时匹配。"
       },
       {
-        "en": "We link load forecasts in thirty provinces to an hourly grid simulation and test over three hundred transmission and storage configurations per scenario.",
-        "zh": "研究将30个省区的负荷预测接入逐小时电网仿真，每个情景测试300多种输电与储能配置。"
+        "chapter": "From climate to provincial hourly load",
+        "en": "The study builds a neural network to project hourly provincial electricity load under different climate and socioeconomic futures. Those forecasts enter a full-year dispatch simulation across thirty provinces. For each net-zero pathway, the researchers test more than three hundred transmission and storage configurations.",
+        "zh": "研究构建神经网络，在不同气候和社会经济情景下预测各省逐小时用电负荷。预测输入覆盖 30 个省份的全年逐时调度模型；每条净零路径测试超过 300 种输电和储能配置。"
       },
       {
-        "en": "Targeted transmission and storage expansion helps close gaps between renewable output and demand.",
-        "zh": "有针对性地扩建输电和储能设施，有助于弥补可再生能源出力与负荷之间的缺口。"
+        "chapter": "Targeted expansion improves adequacy",
+        "en": "In the study’s twenty sixty projections, summer peak load reaches about three thousand two hundred and thirty-four gigawatts. Wind and solar supply do not always line up with that load. Targeted expansion of transmission and storage improves the national adequacy measure by sixteen point two five percent in the comparison. That is a relative improvement, not percentage points.",
+        "zh": "研究预测，2060 年夏季尖峰负荷约 3,234 吉瓦。风光出力并不总能与这种负荷同时出现。在论文的配置对比中，有针对性地扩建输电与储能使全国充足性指标提高 16.25%。这是相对改善，不是百分点。"
+      },
+      {
+        "chapter": "Size infrastructure for when it helps",
+        "en": "Transmission can move surplus power across regions, while storage can move power across hours. Their value depends on which shortage is binding. The framework gives planners a way to compare portfolios under climate-sensitive load, instead of relying on an annual demand balance or a single assumed weather pattern.",
+        "zh": "输电在地区之间调剂富余电量，储能在不同小时之间转移电量。哪种资源更有价值，取决于缺口的来源。该框架可在气候敏感负荷下比较不同配置，而不必依赖年度供需平衡或单一气候假设。"
       }
-    ]
+    ],
+    "duration": "1:27",
+    "film_version": "e6eefc08ef48"
   },
   "EST2026": {
-    "title": "Uncertainty across energy, water and food",
+    "title": "Net zero across the water–energy–food nexus",
     "variant": "nexus",
     "problem": "Technology, policy, behavior",
     "method": ">4,000 cases · coupled bottom-up models",
@@ -101,21 +141,31 @@
     "source": "https://doi.org/10.1021/acs.est.6c03030",
     "scenes": [
       {
-        "en": "How do water and land limits change China’s path to net zero?",
-        "zh": "水和土地约束如何改变中国的净零路径？"
+        "chapter": "A clean energy pathway competes for resources",
+        "en": "China’s net-zero transition changes where water is used and what land is needed for food and fuel. A promising energy pathway can become harder to deliver if water or land is scarce. The authors ask which risks persist when technology, policy and behavior vary together, and where additional sustainability measures can help.",
+        "zh": "中国净零转型会改变用水地点以及粮食和燃料所需土地。如果水土资源紧张，看似可行的能源路径也可能难以落实。作者考察技术、政策与行为同时变化时哪些风险仍然存在，以及哪些可持续措施能够缓解约束。"
       },
       {
-        "en": "We link energy, water, and land models and sample over four thousand cases across technology, policy, and behavior.",
-        "zh": "研究耦合能源、水和土地模型，围绕技术、政策和行为抽样构造4000多个不确定性情景。"
+        "chapter": "Link the models across thousands of cases",
+        "en": "Latin hypercube sampling generates more than four thousand cases. China TIMES embeds land and biomass responses from an emulator with eighty-four pre-optimized land pathways. The water model evaluates availability and cost. Water constraints feed back to energy and land rather than being assessed only after the energy pathway is fixed.",
+        "zh": "拉丁超立方抽样生成超过 4,000 个案例。中国 TIMES 通过模拟器嵌入 84 条预优化土地路径，以反映土地和生物质供给响应。水模型评估水资源可得性与成本，并将约束反馈给能源和土地模型，而不是等能源路径定下来后才评估用水。"
       },
       {
-        "en": "Renewables exceed sixty percent of primary energy in the median twenty-sixty pathway. Water efficiency and dietary changes ease resource pressure.",
-        "zh": "2060年中位路径上，可再生能源占一次能源超过60%。提高用水效率和改变膳食结构可以减轻资源压力。"
+        "chapter": "Early action reduces dependence on removal",
+        "en": "Renewables exceed sixty percent of primary energy in the median twenty sixty pathway. But the outcomes differ with renewable build-out, carbon capture and competition across resource systems. Earlier coal phase-out and a faster shift to low-carbon fuels reduce reliance on negative emissions and narrow the spread of outcomes.",
+        "zh": "在 2060 年中位路径中，可再生能源占一次能源超过 60%。但新能源建设、碳捕集和资源竞争都会改变结果。更早退出煤电、更快推广低碳燃料，可降低对负排放的依赖，并缩小情景结果的分散程度。"
+      },
+      {
+        "chapter": "Test climate and sustainability policies together",
+        "en": "Water efficiency and dietary change can ease constraints that an energy-only scenario would miss. The analysis identifies which combinations of assumptions warrant particular attention. The lesson for policy is to test climate measures and resource policies together. A median trajectory alone cannot tell you how a pathway behaves in the tails.",
+        "zh": "节水和膳食调整可以缓解纯能源情景看不到的资源约束。分析还能识别哪些假设组合值得优先关注。政策上应把减排措施与资源政策放在一起测试。只看中位路径，无法判断尾部风险。"
       }
-    ]
+    ],
+    "duration": "1:33",
+    "film_version": "5d8216ec7e17"
   },
   "NC2026": {
-    "title": "The cost of hourly flexibility",
+    "title": "Planning a flexible grid at hourly resolution",
     "variant": "layers",
     "problem": "Coarse timeslices vs hourly balance",
     "method": "Co-optimized dispatch, storage and demand response",
@@ -124,21 +174,31 @@
     "source": "https://doi.org/10.1038/s41467-026-71410-2",
     "scenes": [
       {
-        "en": "What does a coarse time resolution miss in a net-zero power system?",
-        "zh": "粗时间分辨率会遗漏净零电力系统中的哪些约束？"
+        "chapter": "The risk of smoothing away peaks",
+        "en": "When electricity supply and demand shift within a day, a representative average can hide the hardest hours for the grid. That matters more as transport and other end uses electrify. The paper asks how finer time resolution changes the transition pathway, and which flexibility resources can reduce the added cost.",
+        "zh": "电力供需在一天内不断变化，代表性平均值可能掩盖电网最紧张的时段。随着交通等终端电气化，这一点更加重要。论文研究提高时间分辨率后转型路径如何变化，以及哪些灵活性资源能降低新增成本。"
       },
       {
-        "en": "Our model co-optimizes hourly demand, dispatch, storage, and flexible demand rather than balancing only coarse time blocks.",
-        "zh": "研究逐小时联合优化负荷、调度、储能和需求响应，而非仅在粗时间片维持电力平衡。"
+        "chapter": "Optimize planning and operation together",
+        "en": "The model co-optimizes long-term investment and hourly operations. Demand profiles respond within the model, and storage follows an inter-hour energy balance. Comparing this representation with coarser time slices isolates what hourly variation contributes. The study then tests flexibility from demand shifting and vehicle-to-grid operation.",
+        "zh": "模型联合优化长期投资与逐小时运行。需求曲线在模型内生变化，储能遵循跨小时的能量平衡。与粗时间片的比较揭示了逐时波动的影响，之后再检验负荷移峰和车网互动带来的灵活性。"
       },
       {
-        "en": "Hourly resolution raises marginal abatement costs by more than nine percent. Demand response can reduce the need for pumped storage.",
-        "zh": "逐小时建模使边际减排成本提高9%以上；需求响应可以减轻对抽水蓄能的投资需求。"
+        "chapter": "Hourly detail changes investment",
+        "en": "The cost-optimal marginal abatement cost is more than nine percent higher when hourly variability is represented. The model reveals steeper ramps and more frequent evening price spikes. In the demand-response comparison, pumped-hydro investment falls by twenty-three percent. That number and the abatement cost change use different comparison cases.",
+        "zh": "纳入逐时波动后，成本最优解的边际减排成本上升超过 9%。模型也显示更陡的爬坡和更频繁的晚间价格尖峰。在需求响应情景对比中，抽水蓄能投资减少 23%。这个数值与边际成本变化采用不同的比较情景。"
+      },
+      {
+        "chapter": "Reward flexibility where it is needed",
+        "en": "More detailed modeling can reveal when a system needs dispatchable generation, hydrogen flexibility, storage or changes in consumption. It does not prescribe the same mix everywhere. For market design, the result supports testing incentives for shifting demand to lower-cost hours while checking whether the system still meets reliability needs.",
+        "zh": "高时间分辨率可揭示系统何时需要可调度发电、制氢灵活性、储能或用电调整，而不是为所有地区给出同一个配置。市场设计可检验引导负荷移至低成本时段的激励，同时核查电网是否仍满足可靠性要求。"
       }
-    ]
+    ],
+    "duration": "1:33",
+    "film_version": "a97e16d53f83"
   },
   "CCR2026": {
-    "title": "Scaling CCUS in China",
+    "title": "What would it take to scale up CCUS?",
     "variant": "ladder",
     "problem": "Chinese demonstration projects",
     "method": "International policy and deployment review",
@@ -147,21 +207,31 @@
     "source": "https://www.climatechange.cn/CN/10.12006/j.issn.1673-1719.2025.115",
     "scenes": [
       {
-        "en": "What is keeping carbon capture, utilization, and storage from scaling faster in China?",
-        "zh": "哪些因素制约碳捕集、利用与封存在中国的规模化推广？"
+        "chapter": "Why pilots are not scaled deployment",
+        "en": "China has made progress in projects that capture, use and store carbon dioxide. But a successful demonstration does not guarantee that a full network will be commercially viable. The study asks what is stopping the transition from individual projects to reliable capture, transport and storage at scale.",
+        "zh": "中国碳捕集、利用与封存示范项目有所进展。但单个示范成功，不代表整条网络已具备商业可行性。研究考察，从单个项目走向规模化的捕集、运输和封存，主要障碍是什么。"
       },
       {
-        "en": "We review Chinese projects and international experience, examining technology costs, business models, infrastructure, and policy design.",
-        "zh": "研究梳理中国项目和国际经验，分析技术成本、商业模式、基础设施与政策设计。"
+        "chapter": "Compare domestic and international cases",
+        "en": "The authors review the state of deployment in China and compare it with international experience. They look at costs, business models, infrastructure and policy rather than one technology in isolation. International cases illustrate how regulations, standards, financial incentives and market design can support projects, but institutional settings differ.",
+        "zh": "作者梳理中国部署现状并对照国际经验，从成本、商业模式、基础设施和政策等方面分析，而非只看单项技术。国际案例说明法规、标准、财税激励与市场设计可以支持项目，但各地制度背景并不相同。"
       },
       {
-        "en": "Moving from pilots to deployment requires lower costs, coordinated infrastructure, clear rules, and viable markets.",
-        "zh": "从示范走向规模化部署，需要降本、协同布局基础设施、健全制度并形成可持续的市场机制。"
+        "chapter": "Match each barrier to a response",
+        "en": "The analysis highlights high costs, incomplete value chains and immature business models. A capture plant alone does not resolve the risks of transporting carbon dioxide or securing long-term storage. The proposed responses pair technology development with better integration of infrastructure and clearer rules and incentives. The review does not estimate a causal effect size.",
+        "zh": "研究指出成本高、价值链不完整、商业模式不成熟。单独建捕集设施，无法解决二氧化碳运输及长期封存的风险。建议是把技术研发、基础设施协同与明确的规则和激励配套推进。该综述没有估计这些政策的因果效应大小。"
+      },
+      {
+        "chapter": "Reduce uncertainty across the chain",
+        "en": "Project managers can use the findings to check where risk sits along the value chain and where shared infrastructure or common standards would make a difference. For policy, the practical next step is to align demonstration, environmental oversight and durable commercial arrangements before assuming a national rollout.",
+        "zh": "项目管理者可据此检查风险集中在价值链何处，以及共享设施或统一标准能否缓解这些风险。政策上，在假设全国规模化部署之前，应先协调示范项目、环境监管与长期商业安排。"
       }
-    ]
+    ],
+    "duration": "1:32",
+    "film_version": "07cca42a6562"
   },
   "NC2025": {
-    "title": "Technology choices shift material demand",
+    "title": "Clean power uses different metals depending on design",
     "variant": "fork",
     "problem": "PV and wind sub-technology shares",
     "method": "Demand accounting for 19 critical materials",
@@ -170,21 +240,31 @@
     "source": "https://doi.org/10.1038/s41467-025-56592-5",
     "scenes": [
       {
-        "en": "Do choices within wind and solar technologies change which materials become scarce?",
-        "zh": "风电和光伏内部的技术选择，会改变哪些材料可能短缺吗？"
+        "chapter": "Capacity alone does not tell you material demand",
+        "en": "Two energy pathways can install the same amount of solar power and need very different metals. That is because crystalline silicon and thin-film panels use different material recipes. The paper asks how the mix within each technology family changes constraints on China’s power-sector transition.",
+        "zh": "两条能源路径即使建设同样规模的光伏，也可能需要不同的金属，因为晶硅和薄膜电池的材料配方不同。论文考察，同一技术家族内部的市场份额怎样改变中国电力转型的材料约束。"
       },
       {
-        "en": "We vary the market shares of power sub-technologies and track demand for nineteen critical materials.",
-        "zh": "研究调整电力细分技术的市场份额，追踪19种关键材料需求。"
+        "chapter": "Track material flows by sub-technology",
+        "en": "The analysis follows nineteen materials and multiplies installations by the relevant material intensities, distinguishing variants of solar and wind rather than averaging them away. It compares power-sector requirements with material demand from outside electricity generation. This helps separate a power-specific demand increase from pressure across the wider economy.",
+        "zh": "分析跟踪 19 种材料，以新增装机乘以材料强度，分辨不同风光子技术，而非使用单一平均值。研究还把电力部门需求与其他部门需求相比较，区分发电需求变化和全经济范围的供应压力。"
       },
       {
-        "en": "Cumulative demand reaches fifty-two point two million tonnes by twenty sixty in the carbon-neutral scenario, and technology choices strongly shape the mix.",
-        "zh": "碳中和情景到2060年的累计需求为5220万吨；细分技术选择显著影响材料需求构成。"
+        "chapter": "An aggregate burden and a metal-specific risk",
+        "en": "Cumulative power-sector material demand reaches fifty-two point two million tonnes by twenty sixty in the net-zero scenario, about two point seven times business as usual. In a separate thin-film deployment comparison, gallium demand from solar alone can rise fifty-sixfold. That figure is specific to one metal and one technology case.",
+        "zh": "净零情景下，到 2060 年电力部门累计材料需求达 5,220 万吨，约为照常发展情景的 2.7 倍。在另一组薄膜光伏部署对比中，仅光伏用镓需求可能增至 56 倍。这个数值仅适用于特定金属与技术情景。"
+      },
+      {
+        "chapter": "Stress-test procurement and substitutions",
+        "en": "Electricity planners can compare variants that deliver similar services but draw on different supply chains. Material demand from industry and other sectors still matters. These are scenario demand estimates, not inevitable shortages. Use them to identify metals and designs that merit closer examination of substitution, recycling and supply.",
+        "zh": "电力规划可以对比功能相近但供应链不同的设备设计，同时不能忽略工业等其他部门的材料需求。这些是情景需求估计，并不意味着必然短缺。可据此筛选需要深入考察替代、回收与供应的材料和设计。"
       }
-    ]
+    ],
+    "duration": "1:34",
+    "film_version": "b0cde4f2d397"
   },
   "JECC2025": {
-    "title": "Coordinating provincial power transitions",
+    "title": "Coordinating provincial power-sector transitions",
     "variant": "network",
     "problem": "Provincial resource endowments",
     "method": "China TIMES-30PE · generation, dispatch and grids",
@@ -193,21 +273,31 @@
     "source": "https://doi.org/10.3724/j.issn.2097-4981.JECC-2024-0022",
     "scenes": [
       {
-        "en": "How should provinces share the work of decarbonizing China’s power system?",
-        "zh": "中国各省区应如何协同推进电力系统脱碳？"
+        "chapter": "The national target plays out differently in each province",
+        "en": "A province with abundant wind or hydro has different options from a coastal province with fast-growing electricity demand. Giving every province the same pathway may ignore those differences. The study asks how coordinated regional planning can help China decarbonize the power sector while balancing supply and demand.",
+        "zh": "风能或水能丰富的省份，与用电快速增长的沿海省份具有不同条件。同一条转型路径可能无法反映这些差异。研究考察区域协同规划怎样帮助电力系统深度减排，同时维持供需平衡。"
       },
       {
-        "en": "The provincial China TIMES model links generation, dispatch, transmission, and the investment required in each province.",
-        "zh": "分省版China TIMES模型联结各省区的发电、调度、输配电与投资需求。"
+        "chapter": "Model production, operation and exchange",
+        "en": "The provincial China TIMES model tracks electricity production, dispatch, transport and investment under the national net-zero target. It allows provinces to use their own resource conditions while sharing transmission and flexible resources. This exposes both where clean capacity grows and where the power is ultimately needed.",
+        "zh": "分省中国 TIMES 模型在全国净零目标下，跟踪发电、调度、输电与投资。模型兼顾当地资源条件以及跨区输电和灵活性资源共享，揭示清洁电力在哪里建设、又由哪些地区消纳。"
       },
       {
-        "en": "In the modeled pathways, storage and cross-province transmission balance growing renewables, making coordinated regional targets important.",
-        "zh": "模拟显示，储能和跨省输电有助于平衡可再生能源供需，区域减排目标需要统筹。"
+        "chapter": "Milestones differ across provincial power systems",
+        "en": "Several modeled provincial power sectors, including Jilin, Qinghai and Sichuan, reach net-zero around twenty fifty. By twenty sixty, all modeled provincial power sectors contribute negative emissions in the pathway. Wind, solar and storage grow rapidly. New renewable bases and power exchanges help regions with different resource and demand patterns balance each other.",
+        "zh": "吉林、青海、四川等部分省区的电力部门在模型中于 2050 年前后达到净零。到 2060 年，所有纳入模型的省区电力部门在该路径下贡献负排放。风光与储能呈快速增长。可再生能源基地及电力交易帮助资源和需求分布不同的地区互补。"
+      },
+      {
+        "chapter": "Share investment costs and transition benefits",
+        "en": "The modeled milestones are scenario results for power sectors. They are not dates for each province’s economy to become carbon neutral. The policy discussion highlights incentives for resource-rich provinces and the potential role of markets or transfers in sharing the cost of delivering national reductions.",
+        "zh": "这些里程碑是省区电力部门的情景结果，而非各省整体经济碳中和的时间表。政策讨论强调对资源丰富省份的激励，以及通过市场或转移支付分担全国减排成本的潜在作用。"
       }
-    ]
+    ],
+    "duration": "1:30",
+    "film_version": "4a1dadc7dd65"
   },
   "AE2024": {
-    "title": "Where clean electricity moves",
+    "title": "Where China’s electricity may travel in 2060",
     "variant": "corridor",
     "problem": "Western supply · eastern load",
     "method": "China TIMES-30PE with interprovincial transmission",
@@ -216,21 +306,31 @@
     "source": "https://doi.org/10.1016/j.apenergy.2024.123953",
     "scenes": [
       {
-        "en": "What happens when renewable supply and growing electricity demand are in different places?",
-        "zh": "当可再生电源与增长的用电负荷分布在不同地区，会发生什么？"
+        "chapter": "Clean supply and electricity demand diverge",
+        "en": "Power is easier to generate in some places and needed more in others. In China’s modeled transition, much new wind and solar capacity grows in the west while electricity demand rises quickly in the east. The study asks where that mismatch could reshape power exchange and investment.",
+        "zh": "一些地方更容易生产清洁电力，另一些地方电力需求更大。在中国的模型情景中，新增风光装机多位于西部，东部需求则快速增长。论文考察这种错配会在哪里改变电力交换和投资。"
       },
       {
-        "en": "We model provincial supply, demand, and electricity exchanges explicitly in the China TIMES provincial model.",
-        "zh": "研究在分省China TIMES中显式表示各省区的供给、需求与省际电力交换。"
+        "chapter": "Represent regional exchange in the model",
+        "en": "The provincial China TIMES model represents regional energy demand and technologies, with interprovincial electricity exchange built into the transition analysis. Time slices represent variation in generation and load. Unlike prescribing fixed import and export roles, the model allows future exchange to reflect changing demand and resources.",
+        "zh": "分省中国 TIMES 模型刻画地方能源需求和技术选择，并将省际电力交换纳入转型分析。模型以时间片反映供需变化，允许进出口角色随资源和需求改变，而非预先固定。"
       },
       {
-        "en": "Renewables and storage grow mainly in the west while demand grows in the east, raising the need for long-distance transmission.",
-        "zh": "可再生能源和储能主要在西部增长，东部用电需求却快速上升，推动远距离输电需求。"
+        "chapter": "Some routes and roles change",
+        "en": "The scenarios indicate that some central provinces shift from electricity exports to imports. Potential major corridors include Northwest China to Central China or the Yangtze River Delta. Other examples include Sichuan to the Delta and Yunnan to Guangdong. These are modeled origin–destination relationships rather than mapped pipeline or power-line routes.",
+        "zh": "情景显示，部分中部省份由电力输出转为输入。潜在主要通道包括西北至华中或长三角。其他例子包括四川至长三角、云南至广东。它们是模型中的起点与终点关系，而非具体线路选址。"
+      },
+      {
+        "chapter": "Plan the grid alongside generation",
+        "en": "Infrastructure decisions can compare long-distance exchange, local supply and storage, rather than planning renewable capacity in isolation. The corridors depend on demand and capacity assumptions. They are useful candidates for stress-testing, not proof that one line route or capacity has already been selected.",
+        "zh": "基础设施规划可以同时比较远距离电力交换、本地供应与储能，而不是孤立决定可再生能源装机。这些通道取决于需求和装机假设，适合作为压力测试对象，而不是线路或容量已经确定的依据。"
       }
-    ]
+    ],
+    "duration": "1:31",
+    "film_version": "43cd9d171057"
   },
   "NS2024": {
-    "title": "Net zero and other sustainability goals",
+    "title": "When climate action helps or strains other goals",
     "variant": "nexus",
     "problem": "Climate action in China",
     "method": "Linked energy, food, water and air-quality models",
@@ -239,21 +339,31 @@
     "source": "https://doi.org/10.1038/s41893-024-01400-z",
     "scenes": [
       {
-        "en": "Can China reach net zero and advance other sustainability goals at the same time?",
-        "zh": "中国能否在实现净零的同时推进其他可持续发展目标？"
+        "chapter": "Decarbonization changes four systems",
+        "en": "Replacing fossil fuels can cut local air pollution and relieve some pressures on water. But scaling renewables or bioenergy can create other pressures if policy is not coordinated. The paper asks where climate action helps environmental goals in China, and where it can make them harder to meet.",
+        "zh": "替代化石燃料可降低本地污染、缓解部分用水压力。但政策缺乏协调时，扩大风光或生物能源也可能带来新压力。研究考察中国气候行动在哪些方面帮助实现环境目标，在哪些方面可能增加难度。"
       },
       {
-        "en": "We link models for energy, food, water, and air quality to compare the effects of climate action.",
-        "zh": "研究联结能源、粮食、水和空气质量模型，比较气候行动的系统影响。"
+        "chapter": "Compare connected policy scenarios",
+        "en": "The authors connect models of energy, food, water and air quality. The framework compares net-zero pathways and measures for sustainable development rather than treating the four systems separately. This makes it possible to trace changes in technology and resource demand through linked outcomes, including gains and trade-offs.",
+        "zh": "作者联结能源、粮食、水和空气质量模型。框架将净零路径及可持续发展措施放在一起比较，而不是单独评估四个系统。这样能够追踪技术和资源需求变化如何传导至不同结果，并识别协同收益与权衡。"
       },
       {
-        "en": "Net zero can improve energy and water outcomes. Targeted policies are still needed to avoid food and energy security trade-offs.",
-        "zh": "净零转型有助于改善能源和水系统，但仍需配套政策，防止粮食与能源安全受到不利影响。"
+        "chapter": "Benefits are uneven across goals",
+        "en": "The net-zero transition brings substantial improvements, especially in energy and water systems. Those gains alone do not ensure sustainability across all four systems. Uncoordinated growth in variable renewable power or bioenergy can pose risks to energy or food security. The diagram shows relationships, not effect sizes.",
+        "zh": "净零转型带来显著改善，尤其体现在能源和水系统。但这些改善不能保证四个系统都实现可持续发展。缺乏协调的风光或生物能源扩张，可能给能源和粮食安全带来风险。图示表达的是关系，不是影响大小。"
+      },
+      {
+        "chapter": "Pair mitigation with complementary policies",
+        "en": "The policy discussion points to electricity demand management, better food-system efficiency, advanced irrigation and stronger air pollutant controls. The framework can help compare policy packages against multiple outcomes. It is most useful when planners ask who gains, where risks move and which complementary measures can prevent them.",
+        "zh": "论文建议推进用电需求管理、提高粮食系统效率、推广先进灌溉并加强空气污染控制。这一框架有助于比较不同政策组合的多维影响，特别是识别谁受益、风险转移到哪里，以及怎样的配套措施能够缓解风险。"
       }
-    ]
+    ],
+    "duration": "1:30",
+    "film_version": "8da3a338c542"
   },
   "iScience2023": {
-    "title": "A shared carbon transport network",
+    "title": "Planning a shared CO₂ transport network",
     "variant": "hub",
     "problem": "Industrial and power CO₂ sources",
     "method": "Spatial source–sink matching + energy planning",
@@ -262,21 +372,31 @@
     "source": "https://doi.org/10.1016/j.isci.2023.106347",
     "scenes": [
       {
-        "en": "Could multiple industries share pipelines and storage sites for captured carbon?",
-        "zh": "不同行业能否共用捕集二氧化碳的管道与封存场地？"
+        "chapter": "Why shared pipelines matter",
+        "en": "Capturing carbon dioxide at a plant is only one part of the task. Multiple industries need ways to transport it to suitable geologic storage that can handle sustained volumes. The study asks whether sharing trunk lines across sectors could change network size, routing and the distribution of costs.",
+        "zh": "在工厂捕集二氧化碳只是其中一步。多个行业还需要将其运输至适合长期承载大规模注入的地质封存点。研究考察跨行业共享干线会怎样改变网络规模、线路布局和成本分布。"
       },
       {
-        "en": "We link spatial source-to-sink matching with energy planning and allow reuse of infrastructure corridors.",
-        "zh": "研究把空间源汇匹配与能源规划结合，并考虑既有基础设施走廊复用。"
+        "chapter": "Combine plant-level matching and energy planning",
+        "en": "The authors connect spatial source-to-sink matching with a national bottom-up energy model. Capture locations, industrial changes and storage choices are considered together. They examine shared routes and potential overlap with oil and gas rights-of-way. Offshore storage is an option in the modeled network, not a requirement at every source.",
+        "zh": "研究将空间上的碳源与封存点匹配接入全国自下而上的能源模型，同时考虑捕集地点、产业变化与封存选择。模型考察共享线路以及与油气管道走廊的潜在重合。海上封存是网络中的一个选项，而非每个碳源的必选方案。"
       },
       {
-        "en": "At one point seven four gigatonnes captured annually in twenty fifty, the modeled network needs nearly nineteen thousand kilometers of trunk lines.",
-        "zh": "当2050年年捕集量为1.74吉吨时，模拟网络需要近1.9万公里干线管道。"
+        "chapter": "Infrastructure could share existing corridors",
+        "en": "The modeled network has nearly nineteen thousand kilometers of trunk lines for one point seven four billion tonnes of annual capture in twenty fifty across the network. Routes accounting for around half the total length align with existing oil and gas rights-of-way. That is spatial overlap, not evidence that existing pipes can transport carbon dioxide without modification.",
+        "zh": "模型中，2050 年全网年捕集量为 17.4 亿吨，对应近 1.9 万公里干线。约占总长度一半的线路与现有油气走廊吻合。空间重合不意味着旧管道无需改造即可运输二氧化碳。"
+      },
+      {
+        "chapter": "Coordinate permitting and cost sharing",
+        "en": "The model suggests that access to offshore storage can change the relative costs of serving some regions. Planners can compare routing, storage access and shared infrastructure before committing to a layout. Permitting, pipeline engineering and agreements on who pays remain separate decisions. The map is a planning result, not a construction blueprint.",
+        "zh": "模型表明，海上封存的可获得性会改变部分地区的相对成本。规划者可在确定布局前比较线路、封存条件和共享网络。许可、管道工程及成本分担仍需分别决策。研究给出的是规划结果，并非施工图。"
       }
-    ]
+    ],
+    "duration": "1:33",
+    "film_version": "d48b912f9fce"
   },
   "RSER2022": {
-    "title": "Industrial decarbonization by subsector",
+    "title": "Different routes for industrial decarbonization",
     "variant": "fork",
     "problem": "11 industrial subsectors",
     "method": "GCAM · three neutrality scenarios with CCS and hydrogen",
@@ -285,21 +405,31 @@
     "source": "https://doi.org/10.1016/j.rser.2022.112992",
     "scenes": [
       {
-        "en": "Where can China cut the largest share of industrial emissions?",
-        "zh": "中国工业减排的主要潜力在哪里？"
+        "chapter": "Industry is not one decision",
+        "en": "It is tempting to treat industry as a single block. Yet a cement kiln, a steel mill and a chemical plant face different feedstock, heat and process-emissions constraints. The study asks which industries contribute most to China’s reductions, and why the remaining sectors may need a different approach.",
+        "zh": "把工业看成一个整体容易简化分析，但水泥窑、钢厂和化工厂面临不同的原料、热量与工艺排放约束。研究考察哪些行业贡献了主要减排量，以及其他行业为何需要不同办法。"
       },
       {
-        "en": "We split industry into eleven subsectors and test electrification, carbon capture, and hydrogen within three scenarios.",
-        "zh": "研究将工业细分为11个子行业，在三个情景中考察电气化、碳捕集和氢的作用。"
+        "chapter": "Refine the model to eleven subsectors",
+        "en": "The researchers split Chinese industry into eleven subsectors in the Global Change Analysis Model. They explicitly represent industrial carbon capture and hydrogen. Three carbon-neutral scenarios let them compare sector results and examine how mitigation options change with policy and technology conditions.",
+        "zh": "研究在全球变化分析模型中将中国工业细分为 11 个子行业，并显式刻画工业碳捕集与氢能。三个碳中和情景用于比较各行业结果，考察政策和技术条件变化时，减排选择如何变化。"
       },
       {
-        "en": "Industrial carbon dioxide falls by about ninety percent from twenty twenty to twenty fifty. Cement, steel, and chemicals contribute most of the reductions.",
-        "zh": "2050年工业二氧化碳排放比2020年减少约90%；减排主要来自水泥、钢铁和化工。"
+        "chapter": "Three major sectors account for most reductions",
+        "en": "Cement, steel and chemicals together account for eighty-three to eighty-five percent of modeled industrial carbon dioxide reductions between twenty fifteen and twenty fifty. The model finds energy-saving measures important in those three. In other subsectors, direct electrification is often a more prominent route.",
+        "zh": "在 2015 至 2050 年期间，水泥、钢铁和化工合计贡献了模型中 83% 至 85% 的工业二氧化碳减排量。模型显示，节能对这三类行业十分重要，而直接电气化在其他子行业中往往更突出。"
+      },
+      {
+        "chapter": "Target process-specific policies",
+        "en": "Industrial policy can prioritize high-impact processes without assuming one technology fits every plant. Some uses may need hydrogen or carbon capture, alongside efficiency and electrification. The reported share is a combined scenario result. It is not an allocation rule for individual firms or a technology forecast independent of costs.",
+        "zh": "工业政策可以优先覆盖减排贡献较大的工艺，同时避免用一种技术套用所有工厂。一些场合可能需要氢能或碳捕集，并与能效、电气化配合。论文的贡献比例是行业合计的情景结果，不是企业配额规则，也不是独立于成本的技术预测。"
       }
-    ]
+    ],
+    "duration": "1:28",
+    "film_version": "fd267e2fce15"
   },
   "Engineering2022": {
-    "title": "Carbon peaking and clean power",
+    "title": "The consequences of peaking earlier",
     "variant": "timeline",
     "problem": "Alternate peak years and 2050 emissions levels",
     "method": "China TIMES · four neutrality scenarios",
@@ -308,21 +438,31 @@
     "source": "https://doi.org/10.1016/j.eng.2021.09.004",
     "scenes": [
       {
-        "en": "How does the timing of China’s emissions peak change the transition?",
-        "zh": "排放达峰的时间如何影响中国能源转型？"
+        "chapter": "A long-term goal leaves near-term choices",
+        "en": "China’s carbon-neutrality goal requires deep transformation, but the path depends on when emissions peak and how quickly they have to fall afterward. The paper compares these choices and asks whether earlier action can bring benefits before the net-zero date.",
+        "zh": "中国碳中和目标要求能源系统深度转型，但具体路径取决于碳排放何时达峰、达峰后下降多快。论文比较不同选择，并考察较早行动能否在净零目标实现前就带来收益。"
       },
       {
-        "en": "We compare four China TIMES scenarios that vary peak timing and carbon dioxide emissions in twenty fifty.",
-        "zh": "研究比较四个China TIMES情景，改变达峰时间和2050年二氧化碳排放水平。"
+        "chapter": "Cross two timing choices",
+        "en": "Four China TIMES scenarios combine two emissions peak years with two mid-century mitigation ambitions. They allow the effects of an earlier peak and deeper later cuts to be compared. The bottom-up model tracks technology deployment and how changes in fuel and electricity use affect emissions and air quality.",
+        "zh": "四个中国 TIMES 情景组合了两个达峰年份和两种中世纪减排力度，以比较提早达峰与深化后期减排的影响。自下而上的模型跟踪技术部署，并评估燃料和电力消费变化对排放及空气质量的影响。"
       },
       {
-        "en": "Renewables reach about ninety percent of modeled electricity generation in twenty fifty, while earlier peaking brings cleaner air sooner.",
-        "zh": "2050年可再生能源约占模拟发电量的90%；更早达峰可更早带来空气质量改善。"
+        "chapter": "Power changes faster than total energy",
+        "en": "In twenty fifty, renewables make up about ninety percent of electricity generation and about sixty percent of total energy consumption on a calorific basis. These are different denominators. Earlier peaking calls for faster renewable deployment and accelerated coal phase-out, but also reduces cumulative emissions and brings air-quality gains sooner.",
+        "zh": "到 2050 年，可再生能源约占发电量 90%，按热值计算约占总能耗 60%。两者分母不同。较早达峰要求更快部署可再生能源、加快退出煤炭，也可减少累计排放，并使空气质量收益提前出现。"
+      },
+      {
+        "chapter": "Use timing to manage transition pressure",
+        "en": "These pathways suggest comparing more than the final emissions level. Moving action earlier can change investment needs, air quality and the time available for other sectors to decarbonize. The scenario results can guide planning, but exact outcomes depend on assumptions about technology choices, policy ambition and energy service demand.",
+        "zh": "比较路径时，不能只看最终排放水平。提前行动会改变投资需求、空气质量，以及其他部门仍有多少转型时间。情景结果可为规划提供参考，但具体结局取决于技术、政策力度与能源服务需求假设。"
       }
-    ]
+    ],
+    "duration": "1:25",
+    "film_version": "0d07f9cd7393"
   },
   "NC2022": {
-    "title": "Thousands of routes to carbon neutrality",
+    "title": "How much can Chinese net-zero pathways vary?",
     "variant": "ensemble",
     "problem": "Peak timing · technology · carbon budget",
     "method": "3,000 Monte Carlo cases linked to a bottom-up model",
@@ -331,21 +471,31 @@
     "source": "https://doi.org/10.1038/s41467-021-27671-0",
     "scenes": [
       {
-        "en": "How much do different assumptions change China’s carbon-neutral pathways?",
-        "zh": "不同假设会在多大程度上改变中国的碳中和路径？"
+        "chapter": "Credible scenarios should span uncertainty",
+        "en": "The same long-term goal can support quite different technology choices. Carbon budgets, the timing of peak emissions and the pace of technology change all shape those choices. This paper asks how far the paths might spread and which decisions shift the results most.",
+        "zh": "同一长期目标可以对应相当不同的技术选择。碳预算、排放达峰时间与技术变化速度都会影响这些选择。论文考察路径的可能分散程度，以及哪些决策对结果影响最大。"
       },
       {
-        "en": "Three thousand scenarios vary peak timing, technology evolution, and the cumulative carbon budget.",
-        "zh": "3000个情景改变排放达峰时间、技术演进路径和累积碳预算。"
+        "chapter": "Combine systematic sampling and energy optimization",
+        "en": "The researchers couple three thousand Monte Carlo cases with a bottom-up energy model. Cases vary peak timing, technology trajectories and cumulative carbon budgets. The model finds energy and technology pathways consistent with each set of inputs. Results are then compared across cases, rather than using a single optimized future.",
+        "zh": "研究将 3,000 个蒙特卡洛案例与自下而上的能源模型结合，改变达峰时间、技术演化路径和累计碳预算。模型在各组输入下求解相应的能源和技术路径，再在案例间比较，而非只看一种最优未来。"
       },
       {
-        "en": "If emissions peak in twenty twenty-five, end-use electrification spans forty-five to sixty-two percent in twenty fifty.",
-        "zh": "如果排放在2025年达峰，2050年终端电气化率为45%至62%。"
+        "chapter": "Broad ranges remain after an early peak",
+        "en": "Among cases with emissions peaking in twenty twenty-five, end-use electrification ranges from forty-five to sixty-two percent in twenty fifty. The renewable share of primary energy ranges from forty-seven to seventy-eight percent. These are outcome ranges within the stated cases, not statistical confidence intervals.",
+        "zh": "在 2025 年达峰的案例中，到 2050 年终端电气化率为 45% 至 62%。可再生能源占一次能源 47% 至 78%。这些是指定案例的结果范围，而非统计置信区间。"
+      },
+      {
+        "chapter": "Use uncertain pathways to choose robust action",
+        "en": "Peak timing and cumulative budgets affect the choice of technologies and the cost of transition. Earlier peaking can reduce welfare losses and reliance on carbon removal in the modeled comparisons. For policy, the point is to pursue measures that hold up across scenarios and build options for the outcomes that do not.",
+        "zh": "达峰时间和累计碳预算影响技术选择与转型成本。在模型比较中，提早达峰可减少福利损失和对碳移除的依赖。政策上，应优先选择在多个情景下仍然稳健的措施，并为其他可能结果保留应对方案。"
       }
-    ]
+    ],
+    "duration": "1:25",
+    "film_version": "dd1b2d9c2861"
   },
   "EST2021": {
-    "title": "CO₂ networks at three deployment levels",
+    "title": "How CO₂ capture volume changes pipeline needs",
     "variant": "hub",
     "problem": "Low, medium and high deployment",
     "method": "China TIMES + ChinaCCUS Decision Support System 2.0",
@@ -354,21 +504,31 @@
     "source": "https://doi.org/10.1021/acs.est.1c03401",
     "scenes": [
       {
-        "en": "How does the layout of carbon transport networks change as power-sector capture expands?",
-        "zh": "随着电力行业碳捕集规模扩大，二氧化碳运输管网布局会如何变化？"
+        "chapter": "Capture needs access to storage",
+        "en": "Carbon capture is often described by the amount a plant can capture. Yet storage may be far away, and shipping more carbon dioxide changes the network that must connect sources and sinks. The study asks how pipelines might expand across plausible levels of deployment in China’s power sector.",
+        "zh": "碳捕集往往按单个电厂的捕集量描述。但封存点可能远离电厂，运输规模不同也会改变连接碳源与封存点的网络。研究考察中国电力部门在不同部署规模下，管道网络如何扩展。"
       },
       {
-        "en": "We link China TIMES with a source-to-sink decision support system and compare three deployment levels.",
-        "zh": "研究将China TIMES与碳源汇匹配决策支持系统联结，对比三种部署规模。"
+        "chapter": "Link national scenarios and spatial placement",
+        "en": "The study links an energy-system model with a spatial decision support system that matches power-sector carbon sources and storage locations. It tests low, medium and high deployment, while considering maximum transport distance and terrain. The resulting plans are alternatives, not stages in a single predetermined project.",
+        "zh": "研究将能源系统模型与空间决策支持系统联结，匹配电力部门碳源和封存地点。模型测试低、中、高三种部署水平，并考虑运输距离上限及地形。由此形成的是不同方案，而非同一个预定项目的若干阶段。"
       },
       {
-        "en": "The modeled pipeline length rises from about five thousand one hundred kilometers at low deployment to thirty-seven thousand at high deployment.",
-        "zh": "低部署情景的管道总长约5100公里，高部署情景增至约3.7万公里。"
+        "chapter": "Three deployment levels, three networks",
+        "en": "Annual capture of zero point four, one point one and one point seven gigatonnes corresponds to about five thousand one hundred, eighteen thousand and thirty-seven thousand kilometers of pipelines, respectively. The network expands into additional regions as deployment rises, with local exceptions where terrain affects the choice of route.",
+        "zh": "低、中、高情景年捕集量分别为 0.4、1.1 和 1.7 吉吨，对应约 5,100、18,000 和 37,000 公里管道。部署扩大后，网络延伸到更多地区，部分地区因地形限制而呈现不同的线路选择。"
+      },
+      {
+        "chapter": "Plan by scenario rather than extrapolation",
+        "en": "The points show modeled alternatives. They do not establish a continuous engineering cost curve or a single national route. Planners can use them to compare the scale of options and identify where transport limits, storage and carbon pricing make a difference before commissioning local feasibility studies.",
+        "zh": "图中各点为模型情景，不构成连续工程成本曲线，也不是唯一全国线路。规划者可据此先比较方案规模，识别运输限制、封存条件和碳定价的影响，再开展当地可行性研究。"
       }
-    ]
+    ],
+    "duration": "1:26",
+    "film_version": "6ae8e241f63c"
   },
   "ICAE2020": {
-    "title": "EVs, renewables and storage timing",
+    "title": "Why grid storage switches from night to day",
     "variant": "timeline",
     "problem": "Carbon-neutral pathway to 2060",
     "method": "China TIMES · transport and energy technologies",
@@ -377,21 +537,31 @@
     "source": "https://doi.org/10.46855/energy-proceedings-7202",
     "scenes": [
       {
-        "en": "How might faster electric vehicle and renewable expansion change storage operations?",
-        "zh": "电动车和可再生能源快速发展，可能如何改变储能的运行方式？"
+        "chapter": "The question is when storage charges",
+        "en": "Electric vehicles add electricity demand. Solar changes when supply is available. If both expand quickly, the difference between load and available renewable output can change shape within the day. This paper asks how those changes affect the typical operating pattern of grid storage on a Chinese net-zero pathway.",
+        "zh": "电动车增加用电需求，光伏则改变供电时段。两者快速增长时，扣除可再生出力后的净负荷在一天内也会变形。论文研究这如何改变中国净零路径下电网储能的典型运行方式。"
       },
       {
-        "en": "The China TIMES energy model compares technologies that support China’s pathway to carbon neutrality.",
-        "zh": "研究用China TIMES能源系统模型比较支持碳中和路径的不同技术。"
+        "chapter": "Link end-use demand and power operation",
+        "en": "The bottom-up model tracks energy use, emissions and technology options. It examines rapid electric vehicle development alongside renewable generation and storage. In the scenarios, electric vehicle load contributes to higher night demand and distributed solar lowers daytime net load. Those shifts change which period has more available energy.",
+        "zh": "自下而上的模型追踪能耗、排放和技术选择，并将电动车快速增长与可再生能源和储能放在一起分析。在情景中，电动车负荷抬高夜间需求，分布式光伏降低白天净负荷，进而改变电能更充足的时段。"
       },
       {
-        "en": "In the modeled transition, charging shifts from nighttime to daytime, as electric vehicles and renewables expand together.",
-        "zh": "在电动车与可再生能源协同扩张的模拟路径中，储能充电由夜间转向日间。"
+        "chapter": "Storage charging reverses direction",
+        "en": "Earlier in the modeled transition, storage charges at night and discharges during the day. Later, the model shows daytime charging and nighttime discharging. The periods are qualitative. The result does not mean storage always follows that schedule in every place or that the diagram specifies the hours at which it switches.",
+        "zh": "在转型早期，模型中的储能夜间充电、白天放电。后期则转为白天充电、夜间放电。这是定性的代表时段，不意味着每个地区的储能始终如此运行，也没有给出具体切换时刻。"
+      },
+      {
+        "chapter": "Consider EV load, solar and storage together",
+        "en": "The result shows why adding batteries to a model without also updating demand and supply profiles can miss an important operational change. Grid planners can compare storage requirements under different solar and electric vehicle charging assumptions. The paper models orderly charging, not power fed back from vehicle batteries.",
+        "zh": "结果解释了为什么仅增加储能、却不更新供需曲线，可能漏掉重要的运行变化。规划者可以在不同光伏发展与电动车充电假设下比较储能需求。论文模拟的是有序充电，并未假设电动车向电网反送电。"
       }
-    ]
+    ],
+    "duration": "1:30",
+    "film_version": "233170cf41da"
   },
   "AE2020": {
-    "title": "From quantiles to predictive densities",
+    "title": "Turning load quantiles into full forecasts",
     "variant": "density",
     "problem": "Discrete day-ahead quantile forecasts",
     "method": "Kernel density estimation → optimized combination",
@@ -400,21 +570,31 @@
     "source": "https://doi.org/10.1016/j.apenergy.2020.115600",
     "scenes": [
       {
-        "en": "Can combined quantile forecasts describe uncertainty in tomorrow’s electricity demand more accurately?",
-        "zh": "合并分位数预测能否更准确地刻画次日用电负荷的不确定性？"
+        "chapter": "Operators need the distribution",
+        "en": "A day-ahead point forecast tells an operator what load is expected, but not how likely an unusually high load might be. Quantiles help, yet a handful of quantiles do not describe the entire distribution. This paper asks how to turn several quantile forecasts into a single useful probability density.",
+        "zh": "日前点预测给出预期负荷，却不说明出现异常高负荷的可能性。分位数有所帮助，但少数几个分位数并不构成完整分布。研究考察如何将多组分位预测转化成一条实用的概率密度。"
       },
       {
-        "en": "We turn discrete quantile predictions into smooth densities and optimize the weights used to combine them.",
-        "zh": "研究将离散分位数预测转成平滑的概率密度，再优化组合权重。"
+        "chapter": "Transform, then combine",
+        "en": "The method smooths each model’s forecast quantiles into a density using kernel estimation. It then combines those densities with weights selected by a search procedure. The combined forecast represents a full probability distribution. The method is evaluated using real load data from Guangdong, New England and Irish smart meters.",
+        "zh": "方法先用核密度估计将每个模型的分位预测平滑成密度曲线，再通过搜索程序选择权重，组合这些密度。组合结果给出完整概率分布，并用广东、新英格兰及爱尔兰智能电表的真实负荷数据进行检验。"
       },
       {
-        "en": "Compared with the best individual model, the continuous ranked probability score improves by two point nine percent in the New England case.",
-        "zh": "新英格兰案例中，与最佳单模型相比，连续等级概率评分改善2.9%。"
+        "chapter": "Evaluate the forecast, not just the point error",
+        "en": "Compared with the best individual forecast, the combined approach improves the continuous ranked probability score by one point five four percent in Guangdong and two point nine percent in New England. The score evaluates the whole forecast distribution. The curves in the diagram describe the method and are not plotted observations from either test case.",
+        "zh": "与最佳单模型相比，组合方法在广东和新英格兰的数据中分别将连续排序概率评分改善 1.54% 和 2.9%。这一评分评估整个预测分布。示意图中的曲线用于解释方法，不是两地的实测数据。"
+      },
+      {
+        "chapter": "Use calibrated risk in operations",
+        "en": "A density forecast can inform reserve and scheduling decisions that depend on the risk of high or low load, rather than assuming the point forecast will occur. The reported gains are specific to the tested data. A deployment should check calibration and performance on new conditions before changing operating policy.",
+        "zh": "概率密度预测可为备用与调度提供高、低负荷风险信息，而不假定点预测必然实现。论文的改善幅度对应测试数据。实际应用前，应在新条件下检验校准与预测表现，再调整运行策略。"
       }
-    ]
+    ],
+    "duration": "1:29",
+    "film_version": "e9d3be3d1df1"
   },
   "EFC2022": {
-    "title": "Electrification and clean electricity",
+    "title": "Electrification means different things across sectors",
     "variant": "fork",
     "problem": "Buildings, industry and transport",
     "method": "Seven-model synthesis of China’s pathways",
@@ -423,21 +603,31 @@
     "source": "https://pure.iiasa.ac.at/id/eprint/18482/1/Synthesis-Report-2022_Electrification-in-Chinas-Carbon-Neutrality-Pathway_v1205.pdf#page=101",
     "scenes": [
       {
-        "en": "How can electrification help China reach carbon neutrality?",
-        "zh": "电气化如何帮助中国实现碳中和？"
+        "chapter": "Switching end uses changes the job for the grid",
+        "en": "Heating a building, powering an industrial process and moving freight do not require the same energy services. Their prospects for electrification therefore differ. The report asks how much direct electrification China's transitions rely on, and how changes in end uses must align with cleaner electricity production.",
+        "zh": "建筑供热、工业生产和货运所需能源服务不同，因此电气化条件也不同。报告考察中国转型对直接电气化的依赖程度，以及终端用能如何与更清洁的供电结构匹配。"
       },
       {
-        "en": "Seven energy models compare electrification in buildings, industry, and transportation alongside clean power growth.",
-        "zh": "七个能源模型比较建筑、工业和交通电气化，并考虑清洁电力增长。"
+        "chapter": "Compare results across models",
+        "en": "Seven models contribute results to the synthesis. The report compares the electricity share of sectoral energy rather than taking national electricity consumption as the only indicator. This keeps end-use opportunities visible and allows the sector comparisons to be placed alongside the clean power transition.",
+        "zh": "报告综合七个能源模型的结果，比较各行业能耗中的电力占比，而非只看全国用电量。这样的比较保留了各终端行业的潜力差异，也便于将用能结构与清洁电力转型结合起来看。"
       },
       {
-        "en": "Average buildings electrification reaches about eighty percent in twenty sixty, while heavy industry and freight need additional solutions.",
-        "zh": "到2060年，建筑电气化率平均约80%；重工业和货运仍需其他解决方案。"
+        "chapter": "Buildings electrify further than the other sectors",
+        "en": "By twenty sixty, modeled direct electrification is around eighty percent in buildings, sixty-five percent in industry and sixty percent in passenger transport. Those figures are approximate sectoral shares from a multi-model synthesis, not uniform targets. The ease of switching also depends on specific processes and uses.",
+        "zh": "到 2060 年，模型中的直接电气化率在建筑约为 80%，工业约为 65%，客运约为 60%。这些是多模型综合得出的行业近似值，不是统一目标。电气化难度还取决于具体工艺和用途。"
+      },
+      {
+        "chapter": "Coordinate end-use investment and power supply",
+        "en": "Planning can pair equipment turnover and infrastructure for electrified end uses with clean generation and measures to manage new peaks. Some heavy industry and freight uses can be harder to electrify directly. Sector-specific pathways are more useful than imposing the same technology or target on every activity.",
+        "zh": "规划可将终端设备更新及其基础设施，与清洁发电和新增尖峰管理相协调。部分重工业和货运用途较难直接电气化。分行业设计路径比给所有活动套用同一技术或目标更有用。"
       }
-    ]
+    ],
+    "duration": "1:27",
+    "film_version": "c7ab5b7c1d64"
   },
   "THESIS2024": {
-    "title": "Net-zero pathways, synergies and uncertainty",
+    "title": "Putting flexibility, resource trade-offs and uncertainty together",
     "variant": "nexus",
     "problem": "Subannual power-system dynamics",
     "method": "Linked energy, land, water and air models · Monte Carlo",
@@ -446,17 +636,27 @@
     "source": "https://zhang-shu.top/assets/pdf/ZhangShu-PhDthesis.pdf",
     "scenes": [
       {
-        "en": "How do grid flexibility, environmental synergies, and uncertainty shape China’s transition together?",
-        "zh": "电网灵活性、环境协同和不确定性如何共同影响中国的转型？"
+        "chapter": "One transition, four connected systems",
+        "en": "China’s net-zero transition affects much more than carbon dioxide. Power operations change hour by hour, while new fuels and technologies change land, water and air quality pressures over decades. The thesis asks how these links change pathway choices and the risks of implementing them.",
+        "zh": "中国净零转型影响远不止二氧化碳。电力运行逐时变化，而新燃料和新技术将长期改变土地、水与空气质量压力。论文考察这些联系怎样改变路径选择及实施风险。"
       },
       {
-        "en": "The thesis links subannual energy modeling to land, water, and air quality, then compares scenarios and samples uncertainties.",
-        "zh": "论文把年内能源系统建模与土地、水和空气质量联结，并进行情景比较和不确定性抽样。"
+        "chapter": "A linked, subannual assessment framework",
+        "en": "The framework combines subannual energy modeling with links to land use, water and air quality models. It compares policy scenarios and uses Monte Carlo analysis for uncertainty. This design lets the thesis examine electricity flexibility and resource consequences together, while identifying which input assumptions drive the spread of outcomes.",
+        "zh": "框架将亚年度能源建模与土地利用、水资源和空气质量模型联结，通过情景对比及蒙特卡洛方法分析不确定性。它使论文能同时讨论电力灵活性与资源影响，并识别哪些输入假设会扩大结果差异。"
       },
       {
-        "en": "The modeled twenty-sixty pathway reaches sixty-three percent renewables in primary energy and highlights the need for stronger power-system flexibility.",
-        "zh": "所模拟的2060年路径中，可再生能源占一次能源供应63%；同时需要提升电力系统灵活性。"
+        "chapter": "Water use falls, but other trade-offs remain",
+        "en": "In the reported net-zero pathway, total water withdrawals in twenty sixty are twenty-eight percent below twenty nineteen. Power-sector withdrawals are seventy-eight percent lower relative to their own base year. Expanding energy crops can nevertheless compete with food production. Cumulative emissions strongly influence the technology pathway and costs across uncertain cases.",
+        "zh": "所报告的净零路径中，2060 年总取水量比 2019 年减少 28%；电力部门取水量相对本部门基准减少 78%。但能源作物扩张仍可能与粮食生产竞争，不确定案例中的技术路径和成本也受到累计排放的显著影响。"
+      },
+      {
+        "chapter": "Choose measures across policy areas",
+        "en": "The thesis suggests testing early mitigation and sustainability policies together. Demand flexibility can help the grid, while reducing food waste and improving diets can lower pressure on land. The numerical results belong to modeled pathways. They are useful for diagnosing synergies and trade-offs, not predictions that apply regardless of resource and policy choices.",
+        "zh": "论文建议同时检验早期减排和可持续发展政策：需求灵活性有助于电网，减少食物浪费及改善膳食可降低土地压力。这些数字来自模型路径，适合诊断协同与权衡，并不是与资源和政策选择无关的预测。"
       }
-    ]
+    ],
+    "duration": "1:35",
+    "film_version": "0eba9117b050"
   }
 }

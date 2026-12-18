@@ -5,6 +5,7 @@ from html import escape
 import json
 from xml.etree import ElementTree as ET
 from publication_engraved import plates, W
+from append_publication_detail import augment, rows
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "_data"
@@ -15,9 +16,11 @@ def main():
     designs = plates()
     assert set(designs) | {"EST2026", "NC2026", "AE2026"} == set(notes) == set(media)
     out = {}
+    details = rows(ROOT / "scripts" / "publication_detail_layers.tsv")
     for key, (height, image) in designs.items():
         context = escape(notes[key]["desc"], quote=True)
         out[key] = f'<svg xmlns="http://www.w3.org/2000/svg" class="review-plate engraved-plate" viewBox="0 0 {W} {height}" role="img" aria-label="{context}">{image}</svg>'
+    out = {key: augment(svg, *details[key], key) for key, svg in out.items()}
     # Validate the SVG as XML before publishing. This rejects leaked function
     # representations or malformed elements that HTML may otherwise hide.
     for key, content in out.items():
