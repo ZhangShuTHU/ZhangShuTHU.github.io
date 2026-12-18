@@ -479,22 +479,13 @@ html[data-theme="dark"] .theme-plate .theme-plate__dark {
   white-space: nowrap;
 }
 
-/* Full, opaque surfaces inside the glyphs; no backdrop on the figure. */
-.engraved-plate {
-  --technical-paper: #f6faf9;
-}
-html[data-theme="dark"] .engraved-plate {
-  --technical-paper: #172724;
+
+/* Energy Icons masters retain their original path data. */
+.engraved-plate .library-glyph {
+  color: var(--pigment);
 }
 @media (min-width: 1000px) {
   .faculty-archive .archive-results:not(.archive-results--compact) .archive-media-row:has(.review-figure) {
     grid-template-columns: minmax(0, 0.73fr) minmax(0, 1.27fr);
   }
 }
-
-.tech-face{fill:color-mix(in srgb,var(--pigment) 20%,var(--technical-paper,#f6faf9));stroke:var(--pigment);stroke-width:1.55;stroke-linejoin:round}
-.tech-shadow{fill:color-mix(in srgb,var(--pigment) 41%,var(--technical-paper,#f6faf9))}
-.tech-detail{fill:none;stroke:var(--pigment);stroke-width:.92;stroke-linecap:round;stroke-linejoin:round}
-.tech-glass{fill:color-mix(in srgb,var(--pigment) 64%,var(--technical-paper,#f6faf9))}
-.tech-stop{fill:color-mix(in srgb,var(--pigment) 68%,#18262b);stroke:var(--pigment);stroke-width:1}
-.tech-ground{fill:none;stroke:var(--pigment);stroke-width:.72;stroke-dasharray:2.2 2.2;opacity:.55}

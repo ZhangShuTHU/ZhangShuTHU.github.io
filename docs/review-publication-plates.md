@@ -1,20 +1,29 @@
-# Graphical abstract drawing and review
+# Graphical abstracts: source icons and review
 
-The archive uses transparent SVGs with selectable text. The equipment elevation library in
-`scripts/technical_devices.py` uses opaque object faces; the canvas remains transparent.
-Wheels, housings and panels are front/side elevations rather than transparent wireframes.
-Flow, comparison and uncertainty links are distinguished by form or direct labelling, not by colour alone.
+All device and domain glyphs in the 20 publication figures come from
+[Energy Icons](https://github.com/Sam-r-passmore/energy-icons) by Sam Passmore
+(ItsSam), at commit `3278ae9cc224d3880c056d0cf614b02eb19cb0ec`.
+The upstream MIT notice is in [the vendor directory](../assets/vendor/energy-icons/LICENSE.txt).
+Pylon, wind turbine, carbon dioxide pipeline, electric car and battery container
+are specialist glyphs from that collection, not custom geometry. The original
+48-unit paths and viewBoxes are retained. Only positioning, sizing and theme
+ink are applied. The vendored index records each upstream path and its source
+file SHA-256. The site does not fetch icon assets from a third-party CDN.
 
-## Sources and regeneration
+Flow connectors, curves, axes and quantitative marks remain paper-specific.
+`_data/publication_science_notes.json` records the scope of claims. Icons are
+decorative within the labelled abstract and do not replace quantitative marks.
 
-- `_data/publication_science_notes.json` records the source and scope of the claims.
-- `python scripts/draw-publication-diagrams.py` redraws and validates the 17 inline figures.
-- For the three stand-alone pairs, run `python scripts/refresh-standalone-plates.py assets/img/research-abstracts /tmp/review-plates`. Compare or copy the six outputs. This tool updates equipment groups without rebuilding the paper-specific layout.
+## Regeneration and review
 
-## Release checks
-
-1. Inspect each plate in both themes at full size; then test the publication card and expandable figure on a phone, tablet and desktop. In particular, inspect line endings at silhouettes, complete axis and range labels, and any visual overlap obscured by a low-resolution thumbnail.
-2. Trace each pathway or comparison from its input to its result. Check units, years, baselines and denominators against the source. Label schematic curves and categorical periods; do not use data-like encodings without support.
-3. Keep labels selectable and the SVG background transparent. Verify the compact list, zoom/close behaviour and the existing subtitle tracks after changes.
-
-Editorial reference: [Nature Reviews artwork guide](https://www.nature.com/documents/natrev-artworkguide_PS.pdf). These figures are bespoke web abstracts, not statements of journal approval.
+- `python scripts/draw-publication-diagrams.py` regenerates the 17 inline figures.
+- For the three stand-alone light/dark pairs, run
+  `python scripts/refresh-standalone-plates.py assets/img/research-abstracts /tmp/review-plates`.
+  Compare or copy the six outputs before publishing.
+- `python scripts/check-library-glyphs.py` verifies path identity and coverage.
+- To update the catalogue, review new upstream glyphs and the licence, then use
+  `python scripts/import-energy-icons.py /path/to/downloaded/masters`.
+- Inspect visible glyphs and labels in both themes at full size. Check the
+  archive card and accessible figure viewer on phone, tablet and desktop.
+  Verify that each connection is traceable and that axes, baselines and units
+  match the source. Keep schematic marks distinct from reported values.
