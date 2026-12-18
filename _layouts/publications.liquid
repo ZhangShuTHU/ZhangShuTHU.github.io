@@ -13,7 +13,12 @@ layout: default
   <article class="archive-main">
     {{ content }}
   </article>
-  <dialog id="publication-figure-dialog" class="review-dialog" aria-labelledby="publication-figure-title">
+  <dialog
+    id="publication-figure-dialog"
+    class="review-dialog"
+    aria-labelledby="publication-figure-title"
+    aria-describedby="publication-figure-caption"
+  >
     <div class="review-dialog__bar">
       <h2 id="publication-figure-title">Graphical abstract</h2>
       <div class="review-dialog__controls" aria-label="Figure controls">
@@ -24,7 +29,7 @@ layout: default
       </div>
     </div>
     <div class="review-dialog__viewport" tabindex="0" aria-label="Scrollable figure"></div>
-    <p class="review-dialog__caption"></p>
+    <p id="publication-figure-caption" class="review-dialog__caption"></p>
     <p class="review-dialog__pan">Drag or scroll to see the rest of the figure.</p>
   </dialog>
 </div>

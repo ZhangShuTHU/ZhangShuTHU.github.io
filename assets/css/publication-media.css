@@ -382,3 +382,104 @@ html[data-theme="dark"] .faculty-archive {
   align-items: baseline;
   gap: 0.1rem 0.75rem;
 }
+
+/* Ink-only research diagrams: the page supplies the canvas in both themes. */
+.method-atlas {
+  --am-ink: #16342d;
+  --am-muted: #465f58;
+  --am-slate: #51657d;
+  --am-jade: #257157;
+  --am-violet: #5b4e90;
+  --am-blue: #236887;
+  --am-amber: #86611f;
+  --am-rule: #8ba49b;
+}
+html[data-theme="dark"] .method-atlas {
+  --am-ink: #e3f2ec;
+  --am-muted: #b3c9c1;
+  --am-slate: #aabfda;
+  --am-jade: #82cbb0;
+  --am-violet: #c5adef;
+  --am-blue: #8ecbea;
+  --am-amber: #edbb63;
+  --am-rule: #657d78;
+}
+.method-atlas .am-ink {
+  --am-color: var(--am-ink);
+}
+.method-atlas .am-muted {
+  --am-color: var(--am-muted);
+}
+.method-atlas .am-slate {
+  --am-color: var(--am-slate);
+}
+.method-atlas .am-jade {
+  --am-color: var(--am-jade);
+}
+.method-atlas .am-violet {
+  --am-color: var(--am-violet);
+}
+.method-atlas .am-blue {
+  --am-color: var(--am-blue);
+}
+.method-atlas .am-amber {
+  --am-color: var(--am-amber);
+}
+.method-atlas .am-rule {
+  --am-color: var(--am-rule);
+}
+.method-atlas .am-stroke {
+  stroke: var(--am-color, var(--am-ink));
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.method-atlas .am-dash {
+  stroke-dasharray: 4 5;
+}
+.method-atlas .am-fill,
+.method-atlas text {
+  fill: var(--am-color, var(--am-ink));
+}
+.method-atlas text {
+  font: 540 16px/1.2 var(--site-sans, system-ui, sans-serif);
+}
+.method-atlas .am-small,
+.method-atlas .am-caption {
+  font-size: 14px;
+}
+.method-atlas .am-caption {
+  font-weight: 650;
+  letter-spacing: 0.045em;
+}
+.method-atlas .am-strong {
+  font-weight: 670;
+}
+.method-atlas .am-value {
+  font-size: 26px;
+  font-weight: 690;
+  letter-spacing: -0.025em;
+}
+.theme-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.theme-plate .theme-plate__dark,
+html[data-theme="dark"] .theme-plate .theme-plate__light {
+  display: none;
+}
+html[data-theme="dark"] .theme-plate .theme-plate__dark {
+  display: block;
+}
+.faculty-archive .review-figure .research-graphic__result,
+.faculty-archive .review-dialog__caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
