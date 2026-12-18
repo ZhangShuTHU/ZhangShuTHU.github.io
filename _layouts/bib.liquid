@@ -4,8 +4,12 @@
 {% if page.permalink == '/publications/' %}
   {% assign in_publications_archive = true %}
 {% endif %}
-<div class="row">
-  {% if site.enable_publication_thumbnails %}
+{% assign publication_media = null %}
+{% if in_publications_archive %}
+  {% assign publication_media = site.data.publication_media[entry.key] %}
+{% endif %}
+<div class="row{% if publication_media %} archive-media-row{% endif %}">
+  {% if site.enable_publication_thumbnails and publication_media == null %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
         {%- if site.data.venues[entry.abbr] -%}
@@ -88,7 +92,7 @@
       {% assign author_array_size = entry.author_array | size %}
 
       {% assign author_array_limit = author_array_size %}
-      {% if site.max_author_limit and author_array_size > site.max_author_limit %}
+      {% if in_publications_archive == false and site.max_author_limit and author_array_size > site.max_author_limit %}
         {% assign author_array_limit = site.max_author_limit %}
       {% endif %}
 
@@ -231,6 +235,17 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
+      {% if in_publications_archive and entry.accepted_pending != 'true' %}
+        {% if entry.volume -%}
+          <span class="archive-pub-detail">
+            · {{ entry.volume | escape -}}
+            {%- if entry.number %} ({{ entry.number | escape }}){% endif -%}
+          </span>
+        {%- endif %}
+        {% if entry.pages -%}
+          <span class="archive-pub-detail"> · {{ entry.pages | escape }}</span>
+        {%- endif %}
+      {% endif %}
     </div>
     {% assign display_note = entry.note | strip %}
     {% if entry.accepted_pending == 'true' %}
@@ -473,6 +488,9 @@
 
     {% if in_publications_archive %}
       {% include publication-archive-panels.liquid %}
+      {% if publication_media %}
+        {% include publication-brief.liquid key=entry.key media=publication_media %}
+      {% endif %}
     {% else %}
       {% if entry.award %}
         <!-- Hidden Award block -->
@@ -505,4 +523,7 @@
       {% endif %}
     {% endif %}
   </div>
+  {% if publication_media %}
+    {% include publication-media.liquid media=publication_media %}
+  {% endif %}
 </div>

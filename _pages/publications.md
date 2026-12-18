@@ -18,6 +18,7 @@ nav_order: 1
     </div>
   </div>
   <div class="archive-meta">
+    <button type="button" class="academic-interactive archive-compact" data-archive-compact hidden aria-pressed="false">Compact list</button>
     <p class="archive-status" role="status" aria-live="polite" aria-atomic="true" data-publications-status hidden></p>
     <details class="archive-source">
       <summary>Citation sources</summary>
@@ -30,6 +31,7 @@ nav_order: 1
 {% assign preferred_sections = 'Journal Articles|Technical Reports|Theses' | split: '|' %}
 
 {% comment %} Jekyll Scholar 7.x emits group headings without IDs. Add IDs only to these existing, recognized groups. {% endcomment %}
+
 <nav class="archive-sections" aria-label="Publication sections" data-publications-sections>
   {% for section in preferred_sections %}
     {% assign section_id = section | slugify %}

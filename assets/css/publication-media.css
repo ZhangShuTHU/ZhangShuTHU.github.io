@@ -1,0 +1,198 @@
+/* Scoped to the publication archive: homepage selections keep their original thumbnails. */
+.faculty-archive {
+  --pub-text: var(--global-text-color, #22342d);
+  --pub-muted: var(--global-text-color-light, #465951);
+  --pub-figure-ink: #205441;
+  --pub-figure-accent: #24667b;
+  --pub-figure-line: #648477;
+  --pub-rule: color-mix(in srgb, var(--pub-muted) 28%, transparent);
+}
+html[data-theme="dark"] .faculty-archive,
+html[data-mode="dark"] .faculty-archive {
+  --pub-figure-ink: #a3d5cc;
+  --pub-figure-accent: #c6bbfb;
+  --pub-figure-line: #78969f;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]):not([data-mode]) .faculty-archive {
+    --pub-figure-ink: #a3d5cc;
+    --pub-figure-accent: #c6bbfb;
+    --pub-figure-line: #78969f;
+  }
+}
+.faculty-archive .archive-masthead {
+  min-height: 0;
+  padding-block: clamp(1rem, 4vw, 2.5rem);
+}
+.faculty-archive .archive-masthead h1 {
+  margin-block: 0;
+}
+.faculty-archive .archive-compact {
+  min-height: 2.5rem;
+  padding: 0.28rem 0.64rem;
+  color: var(--pub-figure-ink);
+  background: none;
+  border: 1px solid var(--pub-rule);
+}
+.faculty-archive .archive-results .archive-media-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  gap: clamp(1rem, 3.1vw, 2.5rem);
+  align-items: start;
+}
+.faculty-archive .archive-results .archive-media-row > [id] {
+  max-width: none;
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+}
+.faculty-archive .archive-media-row .title {
+  font-size: clamp(1.13rem, 2vw, 1.64rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.faculty-archive .archive-media-row .author {
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+.faculty-archive .archive-media-row .periodical {
+  font-size: 0.82rem;
+}
+.faculty-archive .archive-media {
+  border-block: 1px solid var(--pub-rule);
+  min-width: 0;
+  background: none;
+}
+.faculty-archive .archive-media summary,
+.faculty-archive .archive-brief summary {
+  padding: 0.42rem 0;
+  color: var(--pub-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 2rem;
+}
+.faculty-archive .archive-brief {
+  margin-top: 0.4rem;
+}
+.faculty-archive .archive-brief__langs {
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+.faculty-archive .archive-brief video {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+}
+.faculty-archive .archive-brief__transcript p {
+  font-size: 0.84rem;
+  margin: 0.36rem 0;
+}
+.faculty-archive .research-graphic {
+  margin: 0;
+  padding-block: 0.26rem 0.72rem;
+  color: var(--pub-text);
+  background: none;
+}
+.faculty-archive .research-graphic__title {
+  margin: 0;
+  font-size: clamp(1rem, 1.62vw, 1.24rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+.faculty-archive .research-graphic__process {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(70px, 1.06fr) minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: center;
+  margin: 0.7rem 0 0.4rem;
+}
+.faculty-archive .research-graphic__process p {
+  margin: 0;
+  font-size: 0.79rem;
+  line-height: 1.28;
+  color: var(--pub-muted);
+  overflow-wrap: anywhere;
+}
+.faculty-archive .research-graphic__diagram {
+  width: 100%;
+  height: auto;
+  stroke: var(--pub-figure-ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.faculty-archive .research-graphic__guide {
+  stroke: var(--pub-figure-line);
+  opacity: 0.42;
+  stroke-dasharray: 3 4;
+}
+.faculty-archive .research-graphic__accent {
+  stroke: var(--pub-figure-accent);
+  stroke-width: 2.4;
+}
+.faculty-archive .research-graphic__result {
+  display: grid;
+  gap: 0.2rem;
+  border-top: 1px solid var(--pub-rule);
+  text-align: start;
+  padding-top: 0.52rem;
+}
+.faculty-archive .research-graphic__result strong {
+  color: var(--pub-figure-accent);
+  font-size: clamp(1rem, 1.65vw, 1.32rem);
+  line-height: 1.2;
+}
+.faculty-archive .research-graphic__result span {
+  color: var(--pub-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+.faculty-archive .archive-results--compact .archive-media-row {
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.24fr);
+}
+.faculty-archive .archive-results--compact .archive-media-row .title {
+  font-size: clamp(1rem, 1.6vw, 1.24rem);
+}
+@media (max-width: 720px) {
+  .faculty-archive .archive-results .archive-media-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.7rem;
+  }
+  .faculty-archive .archive-compact {
+    min-height: 2.75rem;
+  }
+  .faculty-archive .archive-media summary,
+  .faculty-archive .archive-brief summary {
+    min-height: 2.5rem;
+  }
+}
+@media print {
+  .faculty-archive .archive-brief,
+  .faculty-archive .archive-compact {
+    display: none;
+  }
+}
+
+/* Align both grid columns with the archive rail, rather than Bootstrap's negative row gutter. */
+.faculty-archive .archive-results .archive-media-row {
+  margin-inline: 0;
+}
+.faculty-archive .archive-media {
+  margin-block: 0;
+  padding: 0;
+}
+.faculty-archive .archive-brief {
+  padding: 0;
+}
+.faculty-archive .archive-media > summary,
+.faculty-archive .archive-brief > summary {
+  margin: 0;
+  padding: 0.46rem 0;
+}
+.faculty-archive .research-graphic {
+  padding-inline: 0;
+}
+.faculty-archive .research-graphic__process {
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.45fr) minmax(0, 0.84fr);
+}

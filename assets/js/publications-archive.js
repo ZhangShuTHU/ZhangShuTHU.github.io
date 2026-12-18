@@ -56,6 +56,44 @@ if (archive) {
     updateResults();
   };
 
+  const compact = toolbar.querySelector("[data-archive-compact]");
+  const graphics = [...root.querySelectorAll("[data-archive-graphic]")];
+  if (compact && graphics.length) {
+    const syncCompact = () => {
+      const closed = graphics.every((detail) => !detail.open);
+      compact.setAttribute("aria-pressed", String(closed));
+      compact.textContent = closed ? "Expand figures" : "Compact list";
+      root.classList.toggle("archive-results--compact", closed);
+    };
+    compact.hidden = false;
+    compact.addEventListener("click", () => {
+      const open = graphics.every((detail) => !detail.open);
+      graphics.forEach((detail) => {
+        detail.open = open;
+      });
+      syncCompact();
+    });
+    graphics.forEach((detail) => detail.addEventListener("toggle", syncCompact));
+  }
+
+  for (const detail of root.querySelectorAll(".archive-brief")) {
+    const video = detail.querySelector("video");
+    let opened = false;
+    detail.addEventListener("toggle", () => {
+      if (!detail.open) {
+        video?.pause();
+        return;
+      }
+      if (!opened && video?.textTracks[0]) {
+        video.textTracks[0].mode = "showing";
+        opened = true;
+      }
+      for (const other of root.querySelectorAll(".archive-brief[open]")) {
+        if (other !== detail) other.open = false;
+      }
+    });
+  }
+
   let pendingFilter;
   filter.addEventListener("input", () => {
     clearTimeout(pendingFilter);
