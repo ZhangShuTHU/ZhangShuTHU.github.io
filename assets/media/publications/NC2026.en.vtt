@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:05.000
+What does a coarse time resolution miss in a net-zero power system?
+
+00:00:05.440 --> 00:00:13.867
+Our model co-optimizes hourly demand, dispatch, storage, and flexible demand rather than balancing only coarse time blocks.
+
+00:00:14.307 --> 00:00:22.933
+Hourly resolution raises marginal abatement costs by more than nine percent. Demand response can reduce the need for pumped storage.

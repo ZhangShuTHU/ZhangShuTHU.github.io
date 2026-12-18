@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:06.733
+Can combined quantile forecasts describe uncertainty in tomorrow’s electricity demand more accurately?
+
+00:00:07.173 --> 00:00:14.067
+We turn discrete quantile predictions into smooth densities and optimize the weights used to combine them.
+
+00:00:14.507 --> 00:00:22.867
+Compared with the best individual model, the continuous ranked probability score improves by two point nine percent in the New England case.
