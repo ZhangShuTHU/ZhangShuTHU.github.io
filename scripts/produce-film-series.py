@@ -15,9 +15,10 @@ PAPER='#f6f8f8'; NAVY='#10292c'; DIM='#577071'; EDGE='#d7e1e0'
 CHAPTERS=('Research question','Research method','Key findings','Discussion and application')
 PALETTES=(('#077366','#e1efea'),('#435b97','#e6ebf7'),('#925610','#f5eadd'),('#4a4e74','#eeebf5'))
 FONTS=Path('/usr/share/fonts/truetype/dejavu')
-FIG_DIR=ROOT/'work/figures'
-ICON_DIR=ROOT/'work/icons'
-WORK=ROOT/'work/production'
+WORK_ROOT=Path(os.environ.get('PUBLICATION_FILM_WORK', ROOT/'work'))
+FIG_DIR=WORK_ROOT/'figures'
+ICON_DIR=WORK_ROOT/'icons'
+WORK=WORK_ROOT/'production'
 OUT=ROOT/'assets/media/publications'
 NOTES=ROOT/'scripts/publication_film_scripts.tsv'
 
@@ -105,55 +106,59 @@ def fig_panel(im,fig,x,y,w,h,focus=None):
     im.paste(sc,xy,sc if sc.mode=='RGBA' else None)
 
 def card(key,obj,ch,beat,fig):
-    ink,tint=PALETTES[ch]; c=obj['chapters'][ch]; im=Image.new('RGB',(W,H),PAPER); d=ImageDraw.Draw(im)
-    d.rectangle((0,0,W,8),fill=ink)
-    d.text((52,28),obj['cite'],font=font(17),fill=DIM)
-    d.text((52,56),obj['title'],font=font(30,True),fill=NAVY)
-    for n,t in enumerate(('Research question','Research method','Key findings','Discussion & use')):
-        x=52+n*295; bg=ink if n==ch else '#e7eeed'
-        d.rounded_rectangle((x,113,x+281,150),radius=8,fill=bg)
-        d.text((x+12,122),f'{n+1:02d}  {t}',font=font(16,n==ch),fill='white' if n==ch else DIM)
-    end=label(d,c['name'],52,178,1160,43,NAVY,True,2)
-    top=max(245,end+14)
-    if ch==1:
+    """One editorial composition per scene rather than a grid of UI cards."""
+    ink,tint=PALETTES[ch]
+    c=obj['chapters'][ch]
+    im=Image.new('RGB',(W,H),'#f4f7f4')
+    d=ImageDraw.Draw(im)
+    text='#1c3334'; secondary='#516363'; rule='#c4d0cb'
+    d.text((51,35),obj['cite'],font=font(18),fill=secondary)
+    d.text((1226,35),f'{ch+1:02d} / 04',font=font(18,True),fill=ink,anchor='ra')
+    d.line((52,67,1228,67),fill=rule,width=1)
+    d.text((52,89),('The research question','How the study works','What the study found','Implications and limits')[ch],font=font(19,True),fill=ink)
+
+    def artwork(x,y,w,h):
+        plate=ImageOps.contain(fig,(w,h),Image.Resampling.LANCZOS)
+        im.paste(plate,(x+(w-plate.width)//2,y+(h-plate.height)//2),plate)
+
+    if ch in (0,3):
+        end=label(d,c['name'],52,128,450,43,text,True,3)
+        for n,msg in enumerate(c['labels'][:beat+1]):
+            y=max(348,end+28)+n*96
+            d.line((54,y+7,77,y+7),fill=ink,width=3)
+            label(d,msg,94,y-2,400,25,text,n==beat,2)
+        artwork(499,123,729,447)
+    elif ch==1:
+        label(d,c['name'],52,124,1160,36,text,True,2)
         from append_publication_detail import rows as mechanism_rows
-        method, parts=mechanism_rows(ROOT/'scripts/publication_detail_layers.tsv')[key]
-        label(d,method,54,top,1150,23,ink,False,1)
+        method,parts=mechanism_rows(ROOT/'scripts/publication_detail_layers.tsv')[key]
+        label(d,method,54,222,1150,21,secondary,False,1)
+        d.line((54,269,1226,269),fill=rule,width=1)
         for idx,(icon,heading,qualifier) in enumerate(parts):
-            x=53+idx*395;y=top+52
-            on=idx<2 or beat==1
-            d.rounded_rectangle((x,y,x+349,y+214),radius=13,fill='white' if on else '#edf0f1',outline=EDGE,width=1)
+            x=54+idx*400
+            if idx:d.line((x-22,287,x-22,518),fill=rule,width=1)
             glyph_img=Image.open(ICON_DIR/f'{icon}.png').convert('RGBA')
-            glyph_img=ImageOps.contain(glyph_img,(64,64),Image.Resampling.LANCZOS)
-            im.paste(glyph_img,(x+21,y+21),glyph_img)
-            after=label(d,heading,x+21,y+96,306,27,ink if on else DIM,True,2)
-            label(d,qualifier,x+21,after+3,306,19,DIM,False,2)
-            if idx<2 and key not in {"EST2021","EFC2022","RSER2022","Engineering2022","NS2024","THESIS2024","NC2022","Energy2026","CCR2026"}:
-                if key=="ICAE2020" and idx==0:
-                    d.line((x+358,y+103,x+385,y+103),fill=ink,width=2);d.line((x+372,y+90,x+372,y+116),fill=ink,width=2)
-                else:
-                    d.line((x+358,y+103,x+381,y+103),fill=ink,width=2)
-                    d.polygon([(x+387,y+103),(x+379,y+98),(x+379,y+108)],fill=ink)
-        pill(d,c['labels'][0],53,top+293,568,ink,tint,True)
-        pill(d,c['labels'][1],639,top+293,588,ink,tint,beat==1)
-    elif ch==2:
-        fig_panel(im,fig,52,top,770,369,focus=None)
-        for idx,p in enumerate(c['labels']):
-            y=top+36+idx*143
-            d.rounded_rectangle((849,y,1228,y+123),radius=13,fill=tint if idx<=beat else '#ebefef')
-            d.rectangle((865,y+21,871,y+102),fill=ink if idx<=beat else EDGE)
-            label(d,p,887,y+31,322,30,ink if idx<=beat else DIM,True,2)
+            glyph_img=ImageOps.contain(glyph_img,(86,86),Image.Resampling.LANCZOS)
+            im.paste(glyph_img,(x,293),glyph_img)
+            y=label(d,heading,x,404,340,30,ink,True,2)
+            label(d,qualifier,x,y+3,340,20,secondary,False,2)
+        d.rectangle((54,567,78,570),fill=ink)
+        label(d,c['labels'][beat],94,551,1120,27,text,True,2)
     else:
-        fig_panel(im,fig,462,top,766,369,focus=None)
-        for idx,p in enumerate(c['labels']):
-            y=top+34+idx*132
-            d.text((54,y),f'0{idx+1}',font=font(17,True),fill=ink)
-            d.line((54,y+27,425,y+27),fill=EDGE,width=2)
-            label(d,p,53,y+43,365,28,ink if idx<=beat else DIM,idx<=beat,2)
-    d.line((52,683,1228,683),fill=EDGE,width=1)
-    d.text((53,690),'Research film   ·   English narration   ·   EN / 简中 captions'.replace('简中','Chinese'),font=font(13),fill=DIM)
-    d.text((1132,690),key,font=font(13,True),fill=DIM)
+        label(d,c['name'],52,124,1160,38,text,True,2)
+        artwork(45,219,758,386)
+        d.line((828,233,828,572),fill=rule,width=1)
+        for n,msg in enumerate(c['labels'][:beat+1]):
+            y=278+n*127
+            d.text((854,y),f'0{n+1}',font=font(17,True),fill=ink)
+            label(d,msg,906,y-5,315,29,text,True,3)
+    # A quiet chapter index. No animation or decorative panel competes with the evidence.
+    for i,l in enumerate(('Question','Method','Findings','Application')):
+        x=53+i*295
+        d.line((x,641,x+274,641),fill=ink if i==ch else rule,width=3 if i==ch else 1)
+        d.text((x,654),l,font=font(16,i==ch),fill=ink if i==ch else secondary)
     return im
+
 
 SPOKEN={
  'CO₂':'carbon dioxide','CCUS':'C C U S','TIMES–30PE':'TIMES thirty P E','CN60':'C N sixty',
@@ -246,6 +251,7 @@ def output_video(key,item,timings):
         previous=c
     concat=d/'concat.txt';concat.write_text('\n'.join(timeline)+'\n')
     ff('-f','concat','-safe','0','-i',concat,'-i',d/'voice.wav','-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','48k','-af','highpass=f=70,loudnorm=I=-17:TP=-3:LRA=8,aresample=48000,volume=-2dB','-shortest','-movflags','+faststart',OUT/f'{key}.mp4')
+    Image.open(d/'card-0.png').save(OUT/f'{key}.poster.webp',quality=81,method=6)
     return key,round(sum(timings),1),(OUT/f'{key}.mp4').stat().st_size
 
 def main():

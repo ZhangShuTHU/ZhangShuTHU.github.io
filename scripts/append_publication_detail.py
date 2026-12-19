@@ -16,25 +16,31 @@ def rows(path):
     return out
 
 def layer(title,parts,w,h,ordered,key):
-    # Use the site's existing ink palette and typography, without background blocks.
-    h0=h-8
-    dx=(w-76)/3
+    """Set the research-specific inset on a transparent rail; retain upstream icon geometry."""
+    from textwrap import wrap
+    dx=(w-64)/3
+    top=h+4
     def at(x,y,v,cls='muted small'):
-        return f'<text x="{x}" y="{y}" class="{cls}" text-anchor="start">{escape(v)}</text>'
-    def route(x1,x2,y):
-        return (f'<path d="M{x1} {y}H{x2-8}" class="muted stroke" stroke-width="1.15" opacity=".8"/>'
-                f'<path d="M{x2-8} {y-3}L{x2} {y}L{x2-8} {y+3}Z" class="muted fill" opacity=".8"/>')
-    s=f'<g class="paper-detail" data-paper-detail="v1"><path d="M30 {h0+12}H{w-30}" class="muted stroke" stroke-width=".8" opacity=".7"/>'
-    s+=at(30,h0+38,title,'ink strong primary')
+        return f'<text x="{x:g}" y="{y:g}" class="{cls}" text-anchor="start">{escape(v)}</text>'
+    def route(x1,x2,y,kind='muted'):
+        return (f'<path d="M{x1:g} {y:g}H{x2-7:g}" class="{kind} stroke" stroke-width="1.1" opacity=".86"/>'
+                f'<path d="M{x2-7:g} {y-3:g}L{x2:g} {y:g}L{x2-7:g} {y+3:g}Z" class="{kind} fill" opacity=".86"/>')
+    s=f'<g class="paper-detail" data-paper-detail="v2"><path d="M30 {top}H{w-30}" class="muted stroke" stroke-width=".8" opacity=".65"/>'
+    s+=at(30,top+29,title,'ink strong primary')
     for i,((icon,a,b),colour) in enumerate(zip(parts,['forest','bio','water'])):
         x=32+dx*i
-        s+=glyph(icon,colour,32,x=x+20,y=h0+75)
-        s+=at(x+45,h0+73,a,f'{colour} strong primary')
-        s+=at(x+45,h0+97,b,'muted small minor')
-        if ordered and i<2:
+        s+=glyph(icon,colour,42,x=x+22,y=top+80)
+        y=top+68
+        for row in wrap(a,width=28,break_long_words=False,break_on_hyphens=False):
+            s+=at(x+54,y,row,f'{colour} strong primary');y+=19
+        for row in wrap(b,width=33,break_long_words=False,break_on_hyphens=False):
+            s+=at(x+54,y+3,row,'muted small minor');y+=17
+        if i<2:
+            boundary=x+dx
             if key=="ICAE2020" and i==0:
-                s+=f'<path d="M{x+dx-42} {h0+72}h14m-7-7v14" class="muted stroke" stroke-width="1.25"/>'
-            else:s+=route(x+dx-52,x+dx-14,h0+72)
+                s+=f'<path d="M{boundary-20:g} {top+111:g}h12m-6-6v12" class="muted stroke" stroke-width="1.25"/>'
+            elif ordered:s+=route(boundary-34,boundary-5,top+117)
+            else:s+=f'<path d="M{boundary-12:g} {top+58:g}v49" class="muted stroke" stroke-width=".8" opacity=".5"/>'
     return s+'</g>'
 
 def augment(svg,t,seq,k):
@@ -43,12 +49,12 @@ def augment(svg,t,seq,k):
     w,current_height=map(int,match.groups())
     h=current_height
     if 'data-paper-detail=' in svg:
-        h-=123
-        svg,n=re.subn(r'<g class="paper-detail" data-paper-detail="v1">.*?</g>', '', svg, count=1, flags=re.S)
+        h-=154 if 'data-paper-detail="v2"' in svg else 123
+        svg,n=re.subn(r'<g class="paper-detail" data-paper-detail="v[12]">.*?</g>', '', svg, count=1, flags=re.S)
         if n!=1:raise ValueError('Unrecognized detail layer')
-    svg=svg[:match.start(2)]+str(h+123)+svg[match.end(2):]
+    svg=svg[:match.start(2)]+str(h+154)+svg[match.end(2):]
     # Native SVG dimensions agree with the viewBox; theme images remain responsive.
-    svg=re.sub(r'^(<svg[^>]*?)height="'+str(current_height)+r'"',lambda m:m[1]+f'height="{h+123}"',svg,count=1)
+    svg=re.sub(r'^(<svg[^>]*?)height="'+str(current_height)+r'"',lambda m:m[1]+f'height="{h+154}"',svg,count=1)
     stop=svg.rindex('</svg>')
     return svg[:stop]+layer(t,seq,w,h,k not in {"EST2021","EFC2022","RSER2022","Engineering2022","NS2024","THESIS2024","NC2022","Energy2026","CCR2026"},k)+svg[stop:]
 
