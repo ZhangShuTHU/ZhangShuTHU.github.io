@@ -1,37 +1,31 @@
-{% assign plate = site.data.publication_detailed_figures[include.key] %}
 {% assign science = site.data.publication_science_notes[include.key] %}
-{% assign custom_plates = 'EST2026,NC2026,AE2026' | split: ',' %}
-{% assign figure_prefix = include.key | append: '-method-' | prepend: '/assets/img/research-abstracts/' %}
+{% assign figure_prefix = include.key | append: '-mechanism-' | prepend: '/assets/img/research-abstracts/' %}
 <details class="archive-media" open data-archive-graphic>
   <summary class="academic-interactive">Graphical abstract</summary>
   {% if science %}
     <figure class="research-graphic review-figure">
       <p class="research-graphic__title">{{ science.title | escape }}</p>
       <div class="review-figure__original">
-        {% if custom_plates contains include.key %}
-          <span class="review-plate theme-plate" role="img" aria-label="{{ science.desc | escape }}">
-            <img
-              class="theme-plate__light"
-              src="{{ figure_prefix | append: 'light.svg' | relative_url }}"
-              alt=""
-              width="{% if include.key == 'EST2026' %}1280{% else %}1160{% endif %}"
-              height="{% if include.key == 'EST2026' %}859{% else %}844{% endif %}"
-              loading="lazy"
-              decoding="async"
-            >
-            <img
-              class="theme-plate__dark"
-              src="{{ figure_prefix | append: 'dark.svg' | relative_url }}"
-              alt=""
-              width="{% if include.key == 'EST2026' %}1280{% else %}1160{% endif %}"
-              height="{% if include.key == 'EST2026' %}859{% else %}844{% endif %}"
-              loading="lazy"
-              decoding="async"
-            >
-          </span>
-        {% else %}
-          {{ plate }}
-        {% endif %}
+        <span class="review-plate theme-plate" role="img" aria-label="{{ science.desc | escape }}">
+          <img
+            class="theme-plate__light"
+            src="{{ figure_prefix | append: 'light.svg' | relative_url }}"
+            alt=""
+            width="1560"
+            height="{% if include.key == 'EST2026' %}1040{% else %}920{% endif %}"
+            loading="lazy"
+            decoding="async"
+          >
+          <img
+            class="theme-plate__dark"
+            src="{{ figure_prefix | append: 'dark.svg' | relative_url }}"
+            alt=""
+            width="1560"
+            height="{% if include.key == 'EST2026' %}1040{% else %}920{% endif %}"
+            loading="lazy"
+            decoding="async"
+          >
+        </span>
       </div>
       <figcaption class="research-graphic__result">
         <span>{{ science.desc | escape }}</span>
