@@ -105,7 +105,21 @@ html[data-mode="dark"] .research-home > .post-header::before {
   .faculty-archive .archive-brief__langs {margin-left:0;font-size:.77rem}
   .faculty-archive .archive-brief > summary {flex-wrap:wrap;gap:.35rem;padding-block:.55rem}
 }
-/* The open title areas use body ink, not the former dark banner's text. */
+/* Open mastheads use reading-surface tokens, including legacy banner rules.
+   Scope these aliases to the open mastheads; the green/purple home, project
+   banners and global navigation still need their light foregrounds. */
+.post :is(.archive-masthead,.utility-masthead) {
+  --site-banner-text: var(--site-ink);
+  --site-banner-muted: var(--site-muted);
+  --site-banner-link: var(--site-link);
+  --faculty-hero-ink: var(--site-ink);
+  --faculty-hero-muted: var(--site-muted);
+  --faculty-hero-accent: var(--site-link);
+  color: var(--site-ink);
+}
+.post.utility-page > .utility-masthead .post-title {color:var(--site-ink)}
+.post.utility-page > .utility-masthead .post-description,
+.post.utility-page > .utility-masthead .utility-heading-separator {color:var(--site-muted)}
 html .post .archive-masthead :is(h1,h1 span) {color:var(--site-ink)}
 html .post .archive-masthead h1 [lang] {color:var(--site-muted);opacity:1}
 html .research-home .research-frontlinks a {color:#f1f7f3!important;text-decoration-color:#91baa9}
