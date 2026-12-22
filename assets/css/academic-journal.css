@@ -1573,10 +1573,6 @@ html[data-theme="dark"] .faculty-journal {
   align-items: center;
 }
 
-body:has(.research-home) #navbar .nav-item > .nav-link {
-  font: 500 0.8125rem/1.42 var(--acad-sans);
-}
-
 @media (max-width: 64rem) {
   .research-home .chapter-title {
     grid-template-columns: 1.4rem minmax(0, 1fr);

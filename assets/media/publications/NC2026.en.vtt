@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:05.666
+When electricity supply and demand shift
+within a day, a representative average can
+
+00:00:05.666 --> 00:00:08.019
+hide the hardest hours for the grid.
+
+00:00:08.019 --> 00:00:11.941
+That matters more as transport and other
+end uses electrify.
+
+00:00:12.221 --> 00:00:17.778
+The paper asks how finer time resolution
+changes the transition pathway, and which
+
+00:00:17.778 --> 00:00:21.030
+flexibility resources can reduce the added
+cost.
+
+00:00:21.940 --> 00:00:26.524
+The model co-optimizes long-term
+investment and hourly operations.
+
+00:00:26.524 --> 00:00:32.220
+Demand profiles respond within the model,
+and storage follows an inter-hour energy
+
+00:00:32.220 --> 00:00:32.775
+balance.
+
+00:00:33.055 --> 00:00:38.777
+Comparing this representation with coarser
+time slices isolates what hourly variation
+
+00:00:38.777 --> 00:00:39.585
+contributes.
+
+00:00:39.585 --> 00:00:44.499
+The study then tests flexibility from
+demand shifting and vehicle-to-grid
+
+00:00:44.499 --> 00:00:45.172
+operation.
+
+00:00:46.082 --> 00:00:51.187
+The cost-optimal marginal abatement cost
+is more than nine percent higher when
+
+00:00:51.187 --> 00:00:53.412
+hourly variability is represented.
+
+00:00:53.412 --> 00:00:58.059
+The model reveals steeper ramps and more
+frequent evening price spikes.
+
+00:00:58.339 --> 00:01:02.636
+In the demand-response comparison,
+pumped-hydro investment falls by
+
+00:01:02.636 --> 00:01:03.983
+twenty-three percent.
+
+00:01:03.983 --> 00:01:08.664
+That number and the abatement cost change
+use different comparison cases.
+
+00:01:09.574 --> 00:01:14.950
+More detailed modeling can reveal when a
+system needs dispatchable generation,
+
+00:01:14.950 --> 00:01:18.809
+hydrogen flexibility, storage or changes
+in consumption.
+
+00:01:18.809 --> 00:01:21.979
+It does not prescribe the same mix
+everywhere.
+
+00:01:22.259 --> 00:01:27.193
+For market design, the result supports
+testing incentives for shifting demand to
+
+00:01:27.193 --> 00:01:32.189
+lower-cost hours while checking whether
+the system still meets reliability needs.

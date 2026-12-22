@@ -4,8 +4,12 @@
 {% if page.permalink == '/publications/' %}
   {% assign in_publications_archive = true %}
 {% endif %}
-<div class="row">
-  {% if site.enable_publication_thumbnails %}
+{% assign publication_media = null %}
+{% if in_publications_archive %}
+  {% assign publication_media = site.data.publication_media[entry.key] %}
+{% endif %}
+<div class="row{% if publication_media %} archive-media-row{% endif %}">
+  {% if site.enable_publication_thumbnails and publication_media == null %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
         {%- if site.data.venues[entry.abbr] -%}
@@ -88,7 +92,7 @@
       {% assign author_array_size = entry.author_array | size %}
 
       {% assign author_array_limit = author_array_size %}
-      {% if site.max_author_limit and author_array_size > site.max_author_limit %}
+      {% if in_publications_archive == false and site.max_author_limit and author_array_size > site.max_author_limit %}
         {% assign author_array_limit = site.max_author_limit %}
       {% endif %}
 
@@ -231,6 +235,17 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
+      {% if in_publications_archive and entry.accepted_pending != 'true' %}
+        {% if entry.volume -%}
+          <span class="archive-pub-detail">
+            · {{ entry.volume | escape -}}
+            {%- if entry.number %} ({{ entry.number | escape }}){% endif -%}
+          </span>
+        {%- endif %}
+        {% if entry.pages -%}
+          <span class="archive-pub-detail"> · {{ entry.pages | escape }}</span>
+        {%- endif %}
+      {% endif %}
     </div>
     {% assign display_note = entry.note | strip %}
     {% if entry.accepted_pending == 'true' %}
@@ -388,14 +403,20 @@
                 </g>
               </svg>
             {% endcapture %}
-            <img
-              class="crossref-citation-badge"
-              src="data:image/svg+xml,{{ crossref_badge | strip_newlines | strip | url_encode | replace: '+', '%20' }}"
-              width="{{ crossref_width }}"
-              height="20"
-              alt="Crossref citations: {{ crossref_count }}"
-              title="Crossref snapshot updated {{ site.data.crossref_citations.metadata.last_updated | escape }}"
-            >
+            {% if in_publications_archive %}
+              <span class="archive-citation-stat" title="Crossref snapshot updated {{ site.data.crossref_citations.metadata.last_updated | escape }}"
+                >Crossref <strong>{{ crossref_count }}</strong></span
+              >
+            {% else %}
+              <img
+                class="crossref-citation-badge"
+                src="data:image/svg+xml,{{ crossref_badge | strip_newlines | strip | url_encode | replace: '+', '%20' }}"
+                width="{{ crossref_width }}"
+                height="20"
+                alt="Crossref citations: {{ crossref_count }}"
+                title="Crossref snapshot updated {{ site.data.crossref_citations.metadata.last_updated | escape }}"
+              >
+            {% endif %}
           {% endif %}
           {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
             {% assign scholar_userid = site.data.socials.scholar_userid %}
@@ -407,14 +428,23 @@
 
             <a
               href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ scholar_userid }}&citation_for_view={{ scholar_userid }}:{{ scholar_paper_id | url_encode }}"
-              aria-label="Google Scholar link"
+              aria-label="Google Scholar{% if citation_count != nil %} ({{ citation_count }} citations in last snapshot){% endif %}"
               title="Google Scholar snapshot from {{ site.data.citations.metadata.last_updated | escape }}"
               role="button"
             >
-              <img
-                src="https://img.shields.io/badge/scholar-{% if citation_count != nil %}{{ citation_count }}{% else %}profile{% endif %}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{% if citation_count != nil %}{{ citation_count }}{% else %}profile{% endif %} Google Scholar citations"
-              >
+              {% if in_publications_archive %}
+                <span class="archive-citation-stat">
+                  Google Scholar
+                  {%- if citation_count != null %}
+                    <strong>{{ citation_count }}</strong>
+                  {%- endif %}
+                </span>
+              {% else %}
+                <img
+                  src="https://img.shields.io/badge/scholar-{% if citation_count != nil %}{{ citation_count }}{% else %}profile{% endif %}-4285F4?logo=googlescholar&labelColor=beige"
+                  alt="{% if citation_count != nil %}{{ citation_count }}{% else %}profile{% endif %} Google Scholar citations"
+                >
+              {% endif %}
             </a>
           {% endif %}
           {% if site.enable_publication_badges.inspirehep and entry_has_inspirehep_badge %}
@@ -473,6 +503,9 @@
 
     {% if in_publications_archive %}
       {% include publication-archive-panels.liquid %}
+      {% if publication_media %}
+        {% include publication-brief.liquid key=entry.key media=publication_media %}
+      {% endif %}
     {% else %}
       {% if entry.award %}
         <!-- Hidden Award block -->
@@ -505,4 +538,7 @@
       {% endif %}
     {% endif %}
   </div>
+  {% if publication_media %}
+    {% include publication-media.liquid media=publication_media key=entry.key %}
+  {% endif %}
 </div>

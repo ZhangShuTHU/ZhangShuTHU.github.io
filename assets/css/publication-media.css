@@ -1,0 +1,491 @@
+/* Scoped to the publication archive: homepage selections keep their original thumbnails. */
+.faculty-archive {
+  --pub-text: var(--global-text-color, #22342d);
+  --pub-muted: var(--global-text-color-light, #465951);
+  --pub-figure-ink: #205441;
+  --pub-figure-accent: #24667b;
+  --pub-figure-line: #648477;
+  --pub-rule: color-mix(in srgb, var(--pub-muted) 28%, transparent);
+}
+html[data-theme="dark"] .faculty-archive,
+html[data-mode="dark"] .faculty-archive {
+  --pub-figure-ink: #a3d5cc;
+  --pub-figure-accent: #c6bbfb;
+  --pub-figure-line: #78969f;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]):not([data-mode]) .faculty-archive {
+    --pub-figure-ink: #a3d5cc;
+    --pub-figure-accent: #c6bbfb;
+    --pub-figure-line: #78969f;
+  }
+}
+.faculty-archive .archive-masthead {
+  min-height: 0;
+  padding-block: clamp(1rem, 4vw, 2.5rem);
+}
+.faculty-archive .archive-masthead h1 {
+  margin-block: 0;
+}
+.faculty-archive .archive-compact {
+  min-height: 2.5rem;
+  padding: 0.28rem 0.64rem;
+  color: var(--pub-figure-ink);
+  background: none;
+  border: 1px solid var(--pub-rule);
+}
+.faculty-archive .archive-results .archive-media-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  gap: clamp(1rem, 3.1vw, 2.5rem);
+  align-items: start;
+}
+.faculty-archive .archive-results .archive-media-row > [id] {
+  max-width: none;
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+}
+.faculty-archive .archive-media-row .title {
+  font-size: clamp(1.13rem, 2vw, 1.64rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.faculty-archive .archive-media-row .author {
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+.faculty-archive .archive-media-row .periodical {
+  font-size: 0.82rem;
+}
+.faculty-archive .archive-media {
+  border-block: 1px solid var(--pub-rule);
+  min-width: 0;
+  background: none;
+}
+.faculty-archive .archive-media summary,
+.faculty-archive .archive-brief summary {
+  padding: 0.42rem 0;
+  color: var(--pub-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 2rem;
+}
+.faculty-archive .archive-brief {
+  margin-top: 0.4rem;
+}
+.faculty-archive .archive-brief__langs {
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+.faculty-archive .archive-brief video {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+}
+.faculty-archive .archive-brief__transcript p {
+  font-size: 0.84rem;
+  margin: 0.36rem 0;
+}
+.faculty-archive .research-graphic {
+  margin: 0;
+  padding-block: 0.26rem 0.72rem;
+  color: var(--pub-text);
+  background: none;
+}
+.faculty-archive .research-graphic__title {
+  margin: 0;
+  font-size: clamp(1rem, 1.62vw, 1.24rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+.faculty-archive .research-graphic__process {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(70px, 1.06fr) minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: center;
+  margin: 0.7rem 0 0.4rem;
+}
+.faculty-archive .research-graphic__process p {
+  margin: 0;
+  font-size: 0.79rem;
+  line-height: 1.28;
+  color: var(--pub-muted);
+  overflow-wrap: anywhere;
+}
+.faculty-archive .research-graphic__diagram {
+  width: 100%;
+  height: auto;
+  stroke: var(--pub-figure-ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.faculty-archive .research-graphic__guide {
+  stroke: var(--pub-figure-line);
+  opacity: 0.42;
+  stroke-dasharray: 3 4;
+}
+.faculty-archive .research-graphic__accent {
+  stroke: var(--pub-figure-accent);
+  stroke-width: 2.4;
+}
+.faculty-archive .research-graphic__result {
+  display: grid;
+  gap: 0.2rem;
+  border-top: 1px solid var(--pub-rule);
+  text-align: start;
+  padding-top: 0.52rem;
+}
+.faculty-archive .research-graphic__result strong {
+  color: var(--pub-figure-accent);
+  font-size: clamp(1rem, 1.65vw, 1.32rem);
+  line-height: 1.2;
+}
+.faculty-archive .research-graphic__result span {
+  color: var(--pub-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+.faculty-archive .archive-results--compact .archive-media-row {
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.24fr);
+}
+.faculty-archive .archive-results--compact .archive-media-row .title {
+  font-size: clamp(1rem, 1.6vw, 1.24rem);
+}
+@media (max-width: 720px) {
+  .faculty-archive .archive-results .archive-media-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.7rem;
+  }
+  .faculty-archive .archive-compact {
+    min-height: 2.75rem;
+  }
+  .faculty-archive .archive-media summary,
+  .faculty-archive .archive-brief summary {
+    min-height: 2.5rem;
+  }
+}
+@media print {
+  .faculty-archive .archive-brief,
+  .faculty-archive .archive-compact {
+    display: none;
+  }
+}
+
+/* Align both grid columns with the archive rail, rather than Bootstrap's negative row gutter. */
+.faculty-archive .archive-results .archive-media-row {
+  margin-inline: 0;
+}
+.faculty-archive .archive-media {
+  margin-block: 0;
+  padding: 0;
+}
+.faculty-archive .archive-brief {
+  padding: 0;
+}
+.faculty-archive .archive-media > summary,
+.faculty-archive .archive-brief > summary {
+  margin: 0;
+  padding: 0.46rem 0;
+}
+.faculty-archive .research-graphic {
+  padding-inline: 0;
+}
+.faculty-archive .research-graphic__process {
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.45fr) minmax(0, 0.84fr);
+}
+
+/* Transparent, theme-aware review-style plates; labels live in the vector DOM. */
+.faculty-archive .review-figure__original {
+  margin-block: 0.65rem 0.6rem;
+}
+.review-plate {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  fill: none;
+  color: var(--pub-text);
+}
+.review-plate text {
+  fill: var(--pub-text);
+  font: 500 13px/1.2 var(--font-sans, system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+}
+.review-plate .rr-small {
+  font-size: 12px;
+}
+.review-plate .rr-node {
+  font-size: 12px;
+}
+.review-plate .rr-panel {
+  font-size: 17px;
+  font-weight: 700;
+}
+.review-plate .rr-value {
+  font-size: 18px;
+  font-weight: 750;
+  fill: var(--pub-figure-accent);
+}
+.review-plate .rr-stroke {
+  stroke: var(--pub-figure-ink);
+  stroke-width: 1.55;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.review-plate .rr-accent,
+.review-plate .rr-bar {
+  stroke: var(--pub-figure-accent);
+}
+.review-plate .rr-bar {
+  stroke-width: 6;
+  stroke-linecap: butt;
+}
+.review-plate .rr-rule {
+  stroke: var(--pub-figure-line);
+  stroke-width: 1;
+  opacity: 0.6;
+}
+.review-plate .rr-dash {
+  stroke: var(--pub-figure-line);
+  stroke-dasharray: 4 4;
+}
+.review-plate .rr-warm {
+  stroke: var(--review-third, #94643d);
+}
+html[data-theme="dark"] .faculty-archive {
+  --review-third: #dcac83;
+}
+/* The figure itself opens the viewer; keep the plate free of permanent controls. */
+.faculty-archive .review-figure__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: zoom-in;
+  appearance: none;
+}
+.faculty-archive .review-figure__trigger:focus-visible {
+  outline: 2px solid var(--pub-figure-accent);
+  outline-offset: 4px;
+}
+.faculty-archive .review-figure .research-graphic__result {
+  margin-block: 0 0.65rem;
+  padding: 0;
+  line-height: 1.55;
+}
+.faculty-archive .review-dialog {
+  width: min(72rem, calc(100vw - 1.2rem));
+  max-width: none;
+  max-height: 90dvh;
+  padding: 0;
+  color: var(--pub-text);
+  background: var(--global-bg-color, #fff);
+  border: 1px solid var(--pub-rule);
+  border-radius: 0.5rem;
+}
+.faculty-archive .review-dialog::backdrop {
+  background: rgb(8 20 24 / 68%);
+}
+.faculty-archive .review-dialog__bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1rem;
+  flex-wrap: wrap;
+}
+.faculty-archive .review-dialog__bar h2 {
+  font-size: 1.1rem;
+  line-height: 1.25;
+  margin: 0;
+}
+.faculty-archive .review-dialog__controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.faculty-archive .review-dialog__controls button {
+  min-height: 2.5rem;
+  min-width: 2.5rem;
+  padding: 0.22rem 0.58rem;
+  color: var(--pub-text);
+  border: 1px solid var(--pub-rule);
+  background: transparent;
+}
+.faculty-archive .review-dialog__controls button:disabled {
+  opacity: 0.55;
+}
+.faculty-archive .review-dialog__controls output {
+  min-width: 3em;
+  text-align: center;
+  font-size: 0.83rem;
+}
+.faculty-archive .review-dialog__viewport {
+  overflow: auto;
+  max-height: 61dvh;
+  padding: 0.65rem;
+}
+.faculty-archive .review-dialog__viewport .review-plate {
+  max-width: none;
+  min-width: 0;
+}
+.faculty-archive .review-dialog__caption {
+  color: var(--pub-muted);
+  font-size: 0.83rem;
+  padding: 0.75rem 1rem;
+  margin: 0;
+}
+@media print {
+  .faculty-archive .review-dialog {
+    display: none;
+  }
+}
+.faculty-archive .review-dialog__pan {
+  display: none;
+}
+@media (max-width: 540px) {
+  .faculty-archive .review-dialog__pan {
+    display: block;
+    margin: 0;
+    padding: 0 1rem 0.6rem;
+    color: var(--pub-muted);
+    font-size: 0.73rem;
+  }
+}
+
+/* The archive uses a single entry separator; research content is not boxed. */
+.faculty-archive .archive-media,
+.faculty-archive .research-graphic__result,
+.faculty-archive .archive-brief {
+  border: 0;
+  box-shadow: none;
+}
+.faculty-archive .archive-citation-stat {
+  color: var(--pub-muted);
+  font-size: 0.76rem;
+  font-family: var(--site-sans);
+}
+.faculty-archive .archive-citation-stat strong {
+  color: var(--pub-text);
+  font-weight: 680;
+  margin-inline-start: 0.16em;
+}
+.faculty-archive .badges:has(.archive-citation-stat) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.75rem;
+}
+
+/* Engraved diagrams inherit the website background without a painted canvas. */
+.engraved-plate {
+  --ep-ink: #16342d;
+  --ep-muted: #4f615c;
+  --ep-land: #80632e;
+  --ep-forest: #257157;
+  --ep-crop: #8a651f;
+  --ep-bio: #5b4e90;
+  --ep-water: #236887;
+}
+html[data-theme="dark"] .engraved-plate {
+  --ep-ink: #e3f2ec;
+  --ep-muted: #b3c9c1;
+  --ep-land: #dfbd74;
+  --ep-forest: #82cbb0;
+  --ep-crop: #edbb63;
+  --ep-bio: #c5adef;
+  --ep-water: #8ecbea;
+}
+.engraved-plate .ink {
+  --pigment: var(--ep-ink);
+}
+.engraved-plate .muted {
+  --pigment: var(--ep-muted);
+}
+.engraved-plate .land {
+  --pigment: var(--ep-land);
+}
+.engraved-plate .forest {
+  --pigment: var(--ep-forest);
+}
+.engraved-plate .crop {
+  --pigment: var(--ep-crop);
+}
+.engraved-plate .bio {
+  --pigment: var(--ep-bio);
+}
+.engraved-plate .water {
+  --pigment: var(--ep-water);
+}
+.engraved-plate .stroke {
+  stroke: var(--pigment, var(--ep-ink));
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.engraved-plate .dash {
+  stroke-dasharray: 5 5;
+}
+.engraved-plate .fill,
+.engraved-plate text {
+  fill: var(--pigment, var(--ep-ink));
+}
+.engraved-plate text {
+  font: 530 17px/1.2 var(--site-sans, system-ui, sans-serif);
+}
+.engraved-plate .cap {
+  font-size: 15px;
+  font-weight: 665;
+  letter-spacing: 0.045em;
+}
+.engraved-plate .strong {
+  font-weight: 650;
+}
+.engraved-plate .small {
+  font-size: 14px;
+}
+.engraved-plate .result {
+  font-size: 33px;
+  font-weight: 690;
+  letter-spacing: -0.025em;
+}
+.theme-plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.theme-plate .theme-plate__dark,
+html[data-theme="dark"] .theme-plate .theme-plate__light {
+  display: none;
+}
+html[data-theme="dark"] .theme-plate .theme-plate__dark {
+  display: block;
+}
+.faculty-archive .review-figure .research-graphic__result,
+.faculty-archive .review-dialog__caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+
+/* Energy Icons masters retain their original path data. */
+.engraved-plate .library-glyph {
+  color: var(--pigment);
+}
+@media (min-width: 1000px) {
+  .faculty-archive .archive-results:not(.archive-results--compact) .archive-media-row:has(.review-figure) {
+    grid-template-columns: minmax(0, 0.73fr) minmax(0, 1.27fr);
+  }
+}

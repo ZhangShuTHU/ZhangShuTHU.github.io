@@ -21,6 +21,10 @@ layout: default
     </div>
     <div class="research-claim">
       <h2>{{ page.research | escape }}</h2>
+      <nav class="research-frontlinks" aria-label="Explore this website">
+        <a href="#selected-research">Research framework ↓</a>
+        <a href="{{ '/publications/' | relative_url }}">Publications →</a>
+      </nav>
     </div>
     <div class="faculty-portrait">
       {% assign portrait = page.profile.image | prepend: 'assets/img/' %}

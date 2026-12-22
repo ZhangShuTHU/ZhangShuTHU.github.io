@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:05.417
+A power system can have enough energy over
+the year and still run short on a hot
+
+00:00:05.417 --> 00:00:06.064
+afternoon.
+
+00:00:06.064 --> 00:00:10.724
+Future weather can change both the demand
+peak and renewable production.
+
+00:00:11.004 --> 00:00:14.313
+The question is not just how much capacity
+to build.
+
+00:00:14.313 --> 00:00:18.386
+It is whether supply can meet demand in
+the same place and hour.
+
+00:00:19.296 --> 00:00:24.319
+The study builds a neural network to
+project hourly provincial electricity load
+
+00:00:24.319 --> 00:00:27.497
+under different climate and socioeconomic
+futures.
+
+00:00:27.777 --> 00:00:32.862
+Those forecasts enter a full-year dispatch
+simulation across thirty provinces.
+
+00:00:32.862 --> 00:00:38.337
+For each net-zero pathway, the researchers
+test more than three hundred transmission
+
+00:00:38.337 --> 00:00:40.097
+and storage configurations.
+
+00:00:41.007 --> 00:00:45.949
+In the study’s twenty sixty projections,
+summer peak load reaches about three
+
+00:00:45.949 --> 00:00:48.965
+thousand two hundred and thirty-four
+gigawatts.
+
+00:00:48.965 --> 00:00:52.751
+Wind and solar supply do not always line
+up with that load.
+
+00:00:53.031 --> 00:00:58.260
+Targeted expansion of transmission and
+storage improves the national adequacy
+
+00:00:58.260 --> 00:01:02.334
+measure by sixteen point two five percent
+in the comparison.
+
+00:01:02.334 --> 00:01:06.001
+That is a relative improvement, not
+percentage points.
+
+00:01:06.911 --> 00:01:12.025
+Transmission can move surplus power across
+regions, while storage can move power
+
+00:01:12.025 --> 00:01:12.856
+across hours.
+
+00:01:12.856 --> 00:01:15.989
+Their value depends on which shortage is
+binding.
+
+00:01:16.269 --> 00:01:21.266
+The framework gives planners a way to
+compare portfolios under climate-sensitive
+
+00:01:21.266 --> 00:01:26.264
+load, instead of relying on an annual
+demand balance or a single assumed weather
+
+00:01:26.264 --> 00:01:26.764
+pattern.
