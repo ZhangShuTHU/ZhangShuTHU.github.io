@@ -98,5 +98,10 @@
     "title": "A subannual transition model connects multiple systems",
     "desc": "The thesis links subannual energy modeling to land, water and air quality. In 2060, the modeled total water withdrawal is 28% below 2019 and power-sector withdrawal is 78% below 2019.",
     "source": "Tsinghua thesis abstract. Bars compare reductions to each category’s 2019 level."
+  },
+  "NCC2027": {
+    "title": "Mitigation pacing redistributes sustainability pressures",
+    "desc": "Under a common 400 Gt CO₂ budget, an LLM-coordinated GCAM exploration evaluates 432 converged pathways against 24 indicators spanning 12 SDGs. Multi-Balanced ranks strictly worst in 18 of 640 regional indicator comparisons (2.81%), versus 235 (36.72%) for the carbon-tax benchmark.",
+    "source": "Main manuscript, Figs. 1–5 and Methods; Supplementary Notes S2–S4. Emissions-profile curves are schematic; bars show reported representative values; all 640 regional comparisons are retained in the denominator."
   }
 }

@@ -658,5 +658,38 @@
     ],
     "duration": "1:35",
     "film_version": "733c0884ee05"
+  },
+  "NCC2027": {
+    "title": "Why mitigation timing matters for sustainable development",
+    "variant": "ensemble",
+    "problem": "400 Gt CO₂ · 2020–2100",
+    "method": "LLM-coordinated GCAM · 432 pathways · 24 SDG indicators",
+    "result": "2.81% vs 36.72%",
+    "note": "Strictly worst among 640 region–indicator comparisons, Multi-Balanced vs carbon-tax benchmark",
+    "source": "https://zhang-shu.top/publications/#NCC2027",
+    "scenes": [
+      {
+        "chapter": "Research question",
+        "en": "The one point five degree goal constrains cumulative carbon dioxide, not the timing of mitigation. Under a four hundred gigatonne budget, different reduction schedules reshape climate and development outcomes. Pathways vary by peak year, peak emissions, and end of century emissions. The climate prioritized representative approaches net zero around twenty forty-nine. The affordability prioritized pathway approaches net zero around twenty fifty-five, with deeper net negative emissions later.",
+        "zh": "1.5°C 目标约束累积二氧化碳排放，而非减排节奏。在 400 Gt CO₂ 的共同碳预算内，不同减排节奏重塑气候与发展结果。路径在达峰年份、峰值排放和世纪末排放量上存在差异。气候优先代表路径约于 2049 年接近净零。可负担性优先路径约于 2055 年接近净零，随后净负排放更深。"
+      },
+      {
+        "chapter": "Research method",
+        "en": "Uniform sampling yields three hundred and fifty converged pathways. Bayesian optimization, guided by sustainability outcomes, adds eighty-two. The large language model agent coordinates execution and diagnoses failures; deterministic modules perform the calculations. GCAM links energy, land, water, climate and economic activity across thirty-two regions. Twenty-four indicators spanning twelve goals guide the search. K-means clustering and TOPSIS ranking identify three representative pathway profiles.",
+        "zh": "均匀采样获得 350 条收敛路径。由可持续发展结果引导的贝叶斯优化新增 82 条。大语言模型智能体协调运行和诊断失败；确定性模块负责数值计算。GCAM 在 32 个区域耦合能源、土地、水、气候与经济活动。涵盖 12 个目标的 24 项指标引导搜索。K-means 聚类和 TOPSIS 排序识别三类代表路径。"
+      },
+      {
+        "chapter": "Key findings",
+        "en": "The climate prioritized pathway reduces overshoot intensity to ten point one degree-years, versus twelve point five five for the benchmark. The affordability prioritized pathway lowers mitigation costs to two point six nine percent of global GDP, but overshoot increases. Identical carbon budgets do not imply identical development outcomes. Earlier mitigation brings biomass demand forward and reduces fossil fuel air pollutants sooner. Delayed mitigation raises late century carbon capture and demand for biomass, land and water. By twenty one hundred, all three pathways converge on deeply electrified energy systems.",
+        "zh": "气候优先路径将超调强度降至 10.1°C·yr，碳税基准为 12.55°C·yr。可负担性优先路径的减排成本降至全球 GDP 的 2.69%，但超调增加。相同碳预算不意味着相同的发展结果。提前减排使生物质需求前移，化石燃料空气污染物更早减少。延迟减排增加世纪末碳捕集及生物质、土地和水资源需求。到 2100 年，三条路径均走向高度电气化的能源系统。"
+      },
+      {
+        "chapter": "Discussion and application",
+        "en": "Across six hundred and forty regional indicator comparisons, multi-balanced ranks strictly worst in only eighteen. The carbon-tax benchmark ranks strictly worst in two hundred and thirty-five. This is a relative ranking, not proof that all regional outcomes are satisfactory. Development outcomes can complement climate milestones in national plans. In China, earlier mitigation raises groundwater extraction by eighteen point seven percent relative to the benchmark. Track local affordability, food, water and storage constraints as technologies evolve.",
+        "zh": "在 640 个区域—指标比较中，多目标平衡代表路径仅 18 项严格最差。碳税基准路径有 235 项严格最差。这是相对排名，并不意味着所有区域结果均达到满意水平。国家气候行动计划可在排放节点之外评估发展结果。在中国，提前减排路径的地下水开采量比碳税基准高 18.7%。随技术进步持续评估当地能源可负担性、粮食、水和碳封存约束。"
+      }
+    ],
+    "duration": "2:26",
+    "film_version": "c98e46f85157"
   }
 }
