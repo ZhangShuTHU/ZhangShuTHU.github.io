@@ -15,7 +15,6 @@ import time
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from hashlib import sha256
-from html import escape
 from math import atan2, cos, exp, hypot, pi, sin
 from pathlib import Path
 
@@ -23,6 +22,7 @@ import av
 import numpy as np
 import skia as sk
 from PIL import Image
+from research_atlas import DRAW, Plate
 from research_stories import stories
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -636,88 +636,24 @@ def results(story, t=1, progress=1):
                 txt(at(vals[2]), y - 21, f"≈{vals[2]:g}%", 24, ink, 1, 0.5)
 
 
-def diagram(key):
-    s = stories[key]
-    c.clear(paper)
-    txt(60, 83, s.method, 51, ink, 2, 0, 1440)
-    line(60, 117, 1500, 117, rule)
-    for i, (kind, label, context) in enumerate(s.stages):
-        x = 280 + 500 * i
-        shift(x, 397, 1.08)
-        island(kind, 1.36)
-        c.restore()
-        txt(x, 516, label, 38, ink, 1, 0.5, 459)
-        txt(x, 561, context, 29, quiet, 0, 0.5, 456)
-    parallel = key in ("RSER2022", "EFC2022", "ICAE2020")
-    for i in range(2):
-        x = 530 + 500 * i
-        feedback = key in ("EST2026", "NC2026", "NS2024", "CCR2026")
-        if parallel:
-            txt(
-                x,
-                344,
-                "+" if key == "ICAE2020" and i == 0 else ("→" if key == "ICAE2020" else "·"),
-                51,
-                accent,
-                1,
-                0.5,
-            )
-        else:
-            flow([(x - 58, 328), (x + 57, 328)], 0, accent, 5, moving=False)
-            if feedback:
-                flow([(x + 57, 354), (x - 58, 354)], 0, third, 4, moving=False)
-    if key == "NC2027":
-        txt(1400, 436, "Output factor →", 21, quiet, 0, 1)
-    line(60, 600, 1500, 600, rule)
-    txt(
-        60,
-        657,
-        "REVIEW" if key == "CCR2026" else ("ESTIMATE" if key == "NC2027" else "FINDING"),
-        23,
-        accent,
-        1,
-    )
-    headline(58, 717, s.finding, 510, 42, ink, 48)
-    shift(620, 617, 1.03)
-    results(s)
-    c.restore()
-    txt(60, 886, s.basis, 27, quiet, 0, 0, 1440)
-    if any(n[0] in ABSTRACT for n in s.stages):
-        txt(1495, 154, "Schematic", 21, quiet, 0, 1)
-
-
-def plate(key, dark):
+@lru_cache(None)
+def vector_object(kind, dark):
+    """Draw one physical component with a local origin at its ground line."""
     global c
     theme(dark)
     buf = sk.DynamicMemoryWStream()
-    c = sk.SVGCanvas.Make(sk.Rect.MakeWH(1560, 920), buf)
-    diagram(key)
+    c = sk.SVGCanvas.Make(sk.Rect.MakeWH(350, 310), buf)
+    c.translate(175, 260)
+    object_model(kind, 1.36)
     del c
     svg = bytes(buf.detachAsData()).decode()
-    svg = svg[svg.index("<svg") :]
-    note = NOTES[key]
-    svg = svg.replace(
-        'height="920">',
-        'height="920" viewBox="0 0 1560 920" role="img" aria-labelledby="title desc">\n'
-        f'<title id="title">{escape(note["title"])}</title><desc id="desc">{escape(note["desc"])}</desc>',
-        1,
-    )
-    # Skia exports fixed glyph positions for the installed font. Keep only the
-    # baseline and origin for browser fallback fonts on macOS and Linux.
-    svg = re.sub(r'([xy])="(-?[.\d]+), [^"]*"', r'\1="\2"', svg)
-    svg = re.sub(r"(<text [^>]*>)\s+([^<]+?)\s+</text>", r"\1\2</text>", svg)
-    return svg.replace('font-family="Segoe UI"', 'font-family="Segoe UI,Arial,sans-serif"').replace(
-        'font-family="Georgia"', 'font-family="Georgia,Times New Roman,serif"'
-    )
+    return svg.split("<svg", 1)[1].split(">", 1)[1].split("</svg>", 1)[0].strip()
 
 
-def preview(key, dark=False):
-    global c
-    theme(dark)
-    surface = sk.Surface(1560, 920)
-    c = surface.getCanvas()
-    diagram(key)
-    return Image.fromarray(surface.toarray(colorType=sk.ColorType.kRGBA_8888_ColorType))
+def plate(key, dark):
+    figure = Plate(key, dark, vector_object)
+    DRAW[key](figure)
+    return figure.svg(NOTES[key])
 
 
 # Chapters are timed against the pause between the two narration takes.
@@ -1757,6 +1693,7 @@ def main():
     assert set(stories) == set(NOTES) == set(INFO) == set(BEATS)
     keys = args.keys or list(stories)
     if args.plates:
+        assert set(DRAW) == set(NOTES)
         for k in keys:
             for dark in (False, True):
                 file = FIG / f"{k}-mechanism-{'dark' if dark else 'light'}.svg"
