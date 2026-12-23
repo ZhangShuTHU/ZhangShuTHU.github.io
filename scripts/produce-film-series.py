@@ -31,7 +31,7 @@ def parse(path):
         name,p,q,en,zh=l.split('|')
         assert len(en.split('~'))==len(zh.split('~'))==2,k
         papers[k]['chapters'].append({'name':name,'labels':[p,q],'en':en.split('~'),'zh':zh.split('~')})
-    assert all(len(v['chapters'])==4 for v in papers.values()) and len(papers)==20
+    assert papers and all(len(v['chapters'])==4 for v in papers.values())
     return papers
 
 def ff(*args):
@@ -265,7 +265,8 @@ def main():
     p.add_argument('--figures-only',action='store_true');p.add_argument('--cached-captions',action='store_true');p.add_argument('--only',nargs='*');p.add_argument('--audio-only',action='store_true');p.add_argument('--video-only',action='store_true')
     a=p.parse_args()
     OUT.mkdir(parents=True,exist_ok=True);WORK.mkdir(parents=True,exist_ok=True)
-    data=parse(a.script);keys=a.only or list(data)
+    data=parse(a.script);keys=a.only or [k for k in data if k != 'NCC2027']
+    if 'NCC2027' in keys: p.error('NCC2027 uses scripts/produce-ncc2027-film.py')
     if a.chromium:prepare_figures(a.inline,a.standalone,a.css,a.chromium)
     if a.figures_only:return
     if a.cached_captions:

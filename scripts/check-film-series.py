@@ -39,4 +39,4 @@ def check(key):
 with ThreadPoolExecutor(4) as pool: rows=list(pool.map(check,source))
 input_path.write_text(json.dumps(media,indent=2,ensure_ascii=False)+'\n')
 (root/'work/qa-report.json').write_text(json.dumps(rows,indent=2)+'\n')
-print('All 20 decoded. Duration:',min(r[1] for r in rows),'to',max(r[1] for r in rows),'seconds. Media bytes:',sum(r[2] for r in rows))
+print(f'All {len(rows)} decoded. Duration:',min(r[1] for r in rows),'to',max(r[1] for r in rows),'seconds. Media bytes:',sum(r[2] for r in rows))
