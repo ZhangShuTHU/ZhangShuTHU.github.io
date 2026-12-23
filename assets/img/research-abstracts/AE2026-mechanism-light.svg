@@ -1,75 +1,191 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="920" viewBox="0 0 1560 920" role="img" aria-labelledby="figtitle figdesc" font-family="Noto Sans, Inter, Arial, sans-serif"><title id="figtitle">More use per vehicle, fewer materials</title><desc id="figdesc">China TIMES 2.0 links passenger mobility to fleet turnover, materials and recycling. Under CN60-High versus CN60-No, passenger light-duty fleet size is 80.5% lower in 2060 and gross demand for the four tracked battery metals is 77.6% lower in 2050.</desc><defs><marker id="ink" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#172d30"/></marker><marker id="mut" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#52666b"/></marker><marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#16634c"/></marker><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#245a82"/></marker><marker id="vi" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#574178"/></marker><marker id="gold" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#845318"/></marker><marker id="sub" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#a3b3b6"/></marker></defs><text x="51.0" y="64.0" fill="#172d30" font-size="42" font-weight="750">More use per vehicle, fewer materials</text>
-<path d="M51 104 H1509" stroke="#a3b3b6" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.68"/>
-<text x="51.0" y="158.0" fill="#52666b" font-size="19" font-weight="695">Inputs &amp; comparison</text>
-<text x="51.0" y="199.0" fill="#845318" font-size="26" font-weight="730">Mobility assumptions</text>
-<circle cx="57" cy="240" r="4.5" fill="none" stroke="#845318" stroke-width="1.5"/>
-<text x="77.0" y="246.0" fill="#172d30" font-size="19" font-weight="590">Passenger travel</text>
-<path d="M57 248V277" stroke="#845318" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="57" cy="294" r="4.5" fill="#845318" stroke="#845318" stroke-width="1.5"/>
-<text x="77.0" y="300.0" fill="#172d30" font-size="19" font-weight="590">Vehicle utilisation</text>
-<path d="M57 302V331" stroke="#845318" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="57" cy="348" r="4.5" fill="none" stroke="#845318" stroke-width="1.5"/>
-<text x="77.0" y="354.0" fill="#172d30" font-size="19" font-weight="590">Shared autonomous EV</text>
-<text x="77.0" y="379.0" fill="#172d30" font-size="19" font-weight="590">uptake</text>
-<image x="51" y="450" width="253" height="170" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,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"/>
-<text x="51.0" y="644.0" fill="#52666b" font-size="14" font-weight="470">Technology or resource illustration</text>
-<path d="M338 167 V648" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
-<path d="M309 371 H365" stroke="#845318" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#gold)"/>
-<text x="384.0" y="193.0" fill="#574178" font-size="26" font-weight="730">Fleet turnover</text>
-<path d="M495.7 350.75 Q654.95 350.75 654.95 317.0" stroke="#574178" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#vi)"/>
-<path d="M654.95 317.0 Q809.65 317.0 809.65 350.75" stroke="#16634c" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#green)"/>
-<path d="M809.65 350.75 Q654.95 350.75 654.95 402.0" stroke="#574178" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#vi)"/>
-<path d="M654.95 402.0 Q495.7 402.0 495.7 350.75" stroke="#16634c" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 6" marker-end="url(#green)"/>
-<rect x="478.7" y="338.75" width="34" height="24" rx="4" fill="#574178" fill-opacity="0.22" stroke="#574178" stroke-opacity="0.8"/>
-<path d="M488.7 344.75v12" stroke="#574178" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M495.7 344.75v12" stroke="#574178" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M502.7 344.75v12" stroke="#574178" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<rect x="637.95" y="305.0" width="34" height="24" rx="4" fill="#16634c" fill-opacity="0.22" stroke="#16634c" stroke-opacity="0.8"/>
-<path d="M647.95 311.0v12" stroke="#16634c" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M654.95 311.0v12" stroke="#16634c" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M661.95 311.0v12" stroke="#16634c" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<rect x="792.65" y="338.75" width="34" height="24" rx="4" fill="#574178" fill-opacity="0.22" stroke="#574178" stroke-opacity="0.8"/>
-<path d="M802.65 344.75v12" stroke="#574178" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M809.65 344.75v12" stroke="#574178" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M816.65 344.75v12" stroke="#574178" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<rect x="637.95" y="390.0" width="34" height="24" rx="4" fill="#16634c" fill-opacity="0.22" stroke="#16634c" stroke-opacity="0.8"/>
-<path d="M647.95 396.0v12" stroke="#16634c" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M654.95 396.0v12" stroke="#16634c" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<path d="M661.95 396.0v12" stroke="#16634c" stroke-width="0.9" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
-<text x="424.0" y="318.0" fill="#574178" font-size="16" font-weight="675">Sales</text>
-<text x="898.0" y="318.0" fill="#574178" font-size="16" font-weight="675" text-anchor="end">In use</text>
-<text x="898.0" y="424.0" fill="#574178" font-size="16" font-weight="675" text-anchor="end">Retirement</text>
-<text x="424.0" y="424.0" fill="#574178" font-size="16" font-weight="675">Recovery</text>
-<circle cx="388" cy="508" r="3" fill="#574178" stroke="#574178" stroke-width="1.5"/>
-<text x="403.0" y="514.0" fill="#172d30" font-size="19" font-weight="570">New vehicle sales</text>
-<path d="M384 535H936" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="388" cy="558" r="3" fill="none" stroke="#574178" stroke-width="1.5"/>
-<text x="403.0" y="564.0" fill="#172d30" font-size="19" font-weight="570">Stock in use</text>
-<path d="M384 585H936" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="388" cy="608" r="3" fill="#574178" stroke="#574178" stroke-width="1.5"/>
-<text x="403.0" y="614.0" fill="#172d30" font-size="19" font-weight="570">Retirements</text>
-<path d="M976 167 V648" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
-<path d="M958 371 H1015" stroke="#574178" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#vi)"/>
-<text x="1030.0" y="193.0" fill="#16634c" font-size="26" font-weight="730">Battery materials</text>
-<text x="1040.0" y="308.0" fill="#574178" font-size="16" font-weight="660">Gross demand</text>
-<path d="M1174 303 C1249.62 303 1258.54 355 1312.06 355" stroke="#574178" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#vi)"/>
-<text x="1040.0" y="361.0" fill="#16634c" font-size="16" font-weight="660">Recycled supply</text>
-<path d="M1174 356 C1249.62 356 1258.54 355 1312.06 355" stroke="#16634c" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#green)"/>
-<text x="1040.0" y="414.0" fill="#245a82" font-size="16" font-weight="660">Retirements</text>
-<path d="M1174 409 C1249.62 409 1258.54 355 1312.06 355" stroke="#245a82" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#blue)"/>
-<text x="1334.4" y="348.0" fill="#16634c" font-size="16" font-weight="660">Battery metal</text>
-<text x="1334.4" y="370.0" fill="#16634c" font-size="16" font-weight="660">accounting</text>
-<circle cx="1034" cy="508" r="3" fill="#16634c" stroke="#16634c" stroke-width="1.5"/>
-<text x="1049.0" y="514.0" fill="#172d30" font-size="19" font-weight="570">New demand</text>
-<path d="M1030 535H1497" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="1034" cy="558" r="3" fill="none" stroke="#16634c" stroke-width="1.5"/>
-<text x="1049.0" y="564.0" fill="#172d30" font-size="19" font-weight="570">Retired battery recovery</text>
-<path d="M1030 585H1497" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="1034" cy="608" r="3" fill="#16634c" stroke="#16634c" stroke-width="1.5"/>
-<text x="1049.0" y="614.0" fill="#172d30" font-size="19" font-weight="570">Production emissions</text>
-<path d="M51 690 H1509" stroke="#a3b3b6" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
-<text x="51.0" y="728.0" fill="#52666b" font-size="17" font-weight="685">Study finding</text>
-<text x="51.0" y="779.0" fill="#16634c" font-size="34" font-weight="740">−80.5% vehicle stock</text>
-<text x="51.0" y="815.0" fill="#172d30" font-size="20" font-weight="570">2060 passenger LDVs · CN60-High versus CN60-No</text>
-<text x="51.0" y="864.0" fill="#52666b" font-size="18" font-weight="530">Passenger service and vehicle stock are not the same quantity.</text>
-<path d="M51 891 H1509" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="920" viewBox="0 0 1560 920" role="img" aria-labelledby="title desc">
+<title id="title">How shared EVs change the fleet and its materials</title><desc id="desc">China TIMES 2.0 links passenger mobility to fleet turnover, materials and recycling. Under CN60-High versus CN60-No, passenger light-duty fleet size is 80.5% lower in 2060 and gross demand for the four tracked battery metals is 77.6% lower in 2050.</desc>
+	<rect fill="#FAFCFB" width="1560" height="920"/>
+	<text fill="#112F46" font-size="51" font-family="Georgia,Times New Roman,serif" x="60" y="83">China TIMES 2.0 tracks vehicles through retirement</text>
+	<path fill="none" stroke="#CBDDDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60 117L1500 117"/>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 280 397)" d="M163 -10L62 36L62 53L163 7L163 -10Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 280 397)" d="M62 36L-76 32L-76 49L62 53L62 36Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 280 397)" d="M-76 32L-164 -8L-164 9L-76 49L-76 32Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M-164 -8L-61 -57L93 -53L163 -10L62 36L-76 32L-164 -8Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 280 397)" d="M-164 -8L-61 -57L93 -53L62 36L-76 32L-164 -8Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 280 397)" d="M163 -10L62 36L-76 32L-164 -8"/>
+	<ellipse fill="#153550" fill-opacity="0.23921569" transform="matrix(1.08 0 0 1.08 280 397)" cx="3" cy="0" rx="119" ry="15"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 280 397)" d="M-142 0L-104 -19L144 -19L99 4L-130 4L-142 0Z"/>
+	<rect fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" x="-107" y="-145" width="38" height="108"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 280 397)" d="M-69 -37L-54 -45.400002L-54 -153.39999L-69 -145L-69 -37Z"/>
+	<path fill="#85E4BD" transform="matrix(1.08 0 0 1.08 280 397)" d="M-107 -145L-69 -145L-54 -153.39999L-92 -153.39999L-107 -145Z"/>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 280 397)" d="M-101 -103L-101 -128Q-101 -128.09827 -100.99037 -128.19604Q-100.98074 -128.29382 -100.96156 -128.39017Q-100.9424 -128.48654 -100.91387 -128.58057Q-100.88535 -128.67459 -100.84775 -128.76535Q-100.81016 -128.85614 -100.76384 -128.94278Q-100.71752 -129.02943 -100.66293 -129.11111Q-100.60835 -129.19281 -100.54602 -129.26877Q-100.48369 -129.34473 -100.41421 -129.4142Q-100.34473 -129.48367 -100.26878 -129.54602Q-100.19283 -129.60834 -100.11113 -129.66292Q-100.02944 -129.71753 -99.942787 -129.76384Q-99.856133 -129.81015 -99.76535 -129.84775Q-99.674583 -129.88535 -99.580566 -129.91388Q-99.486542 -129.9424 -99.390175 -129.96156Q-99.293808 -129.98074 -99.19603 -129.99039Q-99.098251 -130 -99 -130L-77 -130Q-76.901749 -130 -76.80397 -129.99037Q-76.706192 -129.98074 -76.609818 -129.96156Q-76.513458 -129.9424 -76.419426 -129.91388Q-76.325409 -129.88535 -76.234627 -129.84775Q-76.143852 -129.81015 -76.057205 -129.76384Q-75.970551 -129.71753 -75.888847 -129.66293Q-75.807159 -129.60834 -75.731209 -129.54602Q-75.655258 -129.48367 -75.585777 -129.4142Q-75.516304 -129.34473 -75.453972 -129.26877Q-75.39164 -129.19283 -75.337051 -129.11113Q-75.282471 -129.02945 -75.236153 -128.94278Q-75.189835 -128.85614 -75.152237 -128.76535Q-75.114639 -128.67459 -75.086121 -128.58057Q-75.057602 -128.48654 -75.038422 -128.39017Q-75.019257 -128.29382 -75.009628 -128.19604Q-75 -128.09827 -75 -128L-75 -103Q-75 -102.90175 -75.009628 -102.80397Q-75.019257 -102.70619 -75.038422 -102.60982Q-75.057602 -102.51346 -75.086121 -102.41943Q-75.114639 -102.32541 -75.152237 -102.23463Q-75.189835 -102.14386 -75.236153 -102.05721Q-75.282471 -101.97055 -75.337059 -101.88885Q-75.391647 -101.80717 -75.453979 -101.73122Q-75.516312 -101.65527 -75.585785 -101.58578Q-75.655258 -101.51631 -75.731216 -101.45399Q-75.807159 -101.39165 -75.888855 -101.33705Q-75.970551 -101.28247 -76.057198 -101.23615Q-76.143852 -101.18984 -76.234627 -101.15224Q-76.325409 -101.11465 -76.419426 -101.08613Q-76.513458 -101.0576 -76.609818 -101.03842Q-76.706192 -101.01926 -76.80397 -101.00964Q-76.901749 -101.00001 -77 -101L-99 -101Q-99.098251 -101.00001 -99.19603 -101.00964Q-99.293808 -101.01927 -99.390167 -101.03843Q-99.486542 -101.0576 -99.580566 -101.08612Q-99.674591 -101.11464 -99.765358 -101.15223Q-99.85614 -101.18983 -99.942787 -101.23615Q-100.02944 -101.28247 -100.11113 -101.33705Q-100.19283 -101.39165 -100.26878 -101.45398Q-100.34473 -101.51631 -100.41421 -101.58578Q-100.48369 -101.65526 -100.54602 -101.73122Q-100.60835 -101.80716 -100.66293 -101.88885Q-100.71752 -101.97055 -100.76384 -102.0572Q-100.81016 -102.14384 -100.84775 -102.23462Q-100.88535 -102.3254 -100.91387 -102.41943Q-100.9424 -102.51346 -100.96156 -102.60982Q-100.98074 -102.70619 -100.99037 -102.80397Q-101 -102.90175 -101 -103Z"/>
+	<rect fill="#85E4BD" transform="matrix(1.08 0 0 1.08 280 397)" x="-97" y="-125" width="18" height="7"/>
+	<path fill="none" stroke="#FFD37B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 280 397)" d="M-55 -115L-37 -115L-37 -49"/>
+	<path fill="#F2FBEF" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-107 -13L-102 -49L-80 -55L-49 -85L21 -85L64 -53L97 -45L111 -23L107 -11L-93 -11L-107 -13Z"/>
+	<path fill="#153550" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-75 -53L-44 -79L18 -79L54 -53L-75 -53Z"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-19 -79L-19 -51"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-45 -74L-65 -56"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M21 -74L43 -57"/>
+	<path fill="none" stroke="#386484" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-102 -20L103 -20"/>
+	<path fill="none" stroke="#14556A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-7 -46L4 -46"/>
+	<path fill="none" stroke="#EF714E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-101 -44L-89 -44"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M87 -40L102 -37"/>
+	<ellipse fill="#153550" transform="matrix(1.0368 0 0 1.0368 292.96 397)" cx="-67" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(1.0368 0 0 1.0368 292.96 397)" cx="-67" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(1.0368 0 0 1.0368 292.96 397)" cx="-67" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-67 -18L-57 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-67 -18L-72 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M-67 -18L-72 -26.660254"/>
+	<ellipse fill="#153550" transform="matrix(1.0368 0 0 1.0368 292.96 397)" cx="68" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(1.0368 0 0 1.0368 292.96 397)" cx="68" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(1.0368 0 0 1.0368 292.96 397)" cx="68" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M68 -18L78 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M68 -18L63 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 292.96 397)" d="M68 -18L63 -26.660254"/>
+	<text fill="#112F46" font-size="38" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="133.61279" y="516">Passenger travel</text>
+	<text fill="#38556A" font-size="29" font-family="Segoe UI,Arial,sans-serif" x="129.1731" y="561">Trips per shared vehicle</text>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 780 397)" d="M163 -10L62 36L62 53L163 7L163 -10Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 780 397)" d="M62 36L-76 32L-76 49L62 53L62 36Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 780 397)" d="M-76 32L-164 -8L-164 9L-76 49L-76 32Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 780 397)" d="M-164 -8L-61 -57L93 -53L163 -10L62 36L-76 32L-164 -8Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 780 397)" d="M-164 -8L-61 -57L93 -53L62 36L-76 32L-164 -8Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 780 397)" d="M163 -10L62 36L-76 32L-164 -8"/>
+	<ellipse fill="#153550" fill-opacity="0.23921569" transform="matrix(1.08 0 0 1.08 780 397)" cx="3" cy="0" rx="119" ry="15"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 780 397)" d="M-142 0L-104 -19L144 -19L99 4L-130 4L-142 0Z"/>
+	<path fill="#87B9C8" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-107 -13L-102 -49L-80 -55L-49 -85L21 -85L64 -53L97 -45L111 -23L107 -11L-93 -11L-107 -13Z"/>
+	<path fill="#153550" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-75 -53L-44 -79L18 -79L54 -53L-75 -53Z"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-19 -79L-19 -51"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-45 -74L-65 -56"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M21 -74L43 -57"/>
+	<path fill="none" stroke="#386484" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-102 -20L103 -20"/>
+	<path fill="none" stroke="#14556A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-7 -46L4 -46"/>
+	<path fill="none" stroke="#EF714E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-101 -44L-89 -44"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M87 -40L102 -37"/>
+	<ellipse fill="#153550" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" cx="-67" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" cx="-67" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" cx="-67" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-67 -18L-57 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-67 -18L-72 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M-67 -18L-72 -26.660254"/>
+	<ellipse fill="#153550" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" cx="68" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" cx="68" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" cx="68" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M68 -18L78 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M68 -18L63 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 713.04 290.08)" d="M68 -18L63 -26.660254"/>
+	<path fill="#85E4BD" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-107 -13L-102 -49L-80 -55L-49 -85L21 -85L64 -53L97 -45L111 -23L107 -11L-93 -11L-107 -13Z"/>
+	<path fill="#153550" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-75 -53L-44 -79L18 -79L54 -53L-75 -53Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-19 -79L-19 -51"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-45 -74L-65 -56"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M21 -74L43 -57"/>
+	<path fill="none" stroke="#386484" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-102 -20L103 -20"/>
+	<path fill="none" stroke="#14556A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-7 -46L4 -46"/>
+	<path fill="none" stroke="#EF714E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-101 -44L-89 -44"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M87 -40L102 -37"/>
+	<ellipse fill="#153550" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" cx="-67" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" cx="-67" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" cx="-67" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-67 -18L-57 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-67 -18L-72 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M-67 -18L-72 -26.660254"/>
+	<ellipse fill="#153550" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" cx="68" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" cx="68" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" cx="68" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M68 -18L78 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M68 -18L63 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 777.84 310.6)" d="M68 -18L63 -26.660254"/>
+	<path fill="#FFAD65" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-107 -13L-102 -49L-80 -55L-49 -85L21 -85L64 -53L97 -45L111 -23L107 -11L-93 -11L-107 -13Z"/>
+	<path fill="#153550" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-75 -53L-44 -79L18 -79L54 -53L-75 -53Z"/>
+	<path fill="none" stroke="#FFAD65" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-19 -79L-19 -51"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-45 -74L-65 -56"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M21 -74L43 -57"/>
+	<path fill="none" stroke="#386484" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-102 -20L103 -20"/>
+	<path fill="none" stroke="#14556A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-7 -46L4 -46"/>
+	<path fill="none" stroke="#EF714E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-101 -44L-89 -44"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M87 -40L102 -37"/>
+	<ellipse fill="#153550" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" cx="-67" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" cx="-67" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" cx="-67" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-67 -18L-57 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-67 -18L-72 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M-67 -18L-72 -26.660254"/>
+	<ellipse fill="#153550" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" cx="68" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" cx="68" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" cx="68" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M68 -18L78 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M68 -18L63 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.7452 0 0 0.7452 842.64 331.12)" d="M68 -18L63 -26.660254"/>
+	<path fill="#F2FBEF" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-107 -13L-102 -49L-80 -55L-49 -85L21 -85L64 -53L97 -45L111 -23L107 -11L-93 -11L-107 -13Z"/>
+	<path fill="#153550" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-75 -53L-44 -79L18 -79L54 -53L-75 -53Z"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-19 -79L-19 -51"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-45 -74L-65 -56"/>
+	<path fill="none" stroke="#87B9C8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M21 -74L43 -57"/>
+	<path fill="none" stroke="#386484" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-102 -20L103 -20"/>
+	<path fill="none" stroke="#14556A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-7 -46L4 -46"/>
+	<path fill="none" stroke="#EF714E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-101 -44L-89 -44"/>
+	<path fill="none" stroke="#F2FBEF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M87 -40L102 -37"/>
+	<ellipse fill="#153550" transform="matrix(1.0368 0 0 1.0368 792.96 397)" cx="-67" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(1.0368 0 0 1.0368 792.96 397)" cx="-67" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(1.0368 0 0 1.0368 792.96 397)" cx="-67" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-67 -18L-57 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-67 -18L-72 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M-67 -18L-72 -26.660254"/>
+	<ellipse fill="#153550" transform="matrix(1.0368 0 0 1.0368 792.96 397)" cx="68" cy="-18" rx="20" ry="20"/>
+	<ellipse fill="#C1DFDD" transform="matrix(1.0368 0 0 1.0368 792.96 397)" cx="68" cy="-18" rx="13" ry="13"/>
+	<ellipse fill="#386484" transform="matrix(1.0368 0 0 1.0368 792.96 397)" cx="68" cy="-18" rx="7" ry="7"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M68 -18L78 -18"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M68 -18L63 -9.3397455"/>
+	<path fill="none" stroke="#153550" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.0368 0 0 1.0368 792.96 397)" d="M68 -18L63 -26.660254"/>
+	<text fill="#112F46" font-size="38" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="653.82812" y="516">Fleet turnover</text>
+	<text fill="#38556A" font-size="29" font-family="Segoe UI,Arial,sans-serif" x="619.68579" y="561">Sales, use and retirement</text>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 1280 397)" d="M163 -10L62 36L62 53L163 7L163 -10Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 1280 397)" d="M62 36L-76 32L-76 49L62 53L62 36Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-76 32L-164 -8L-164 9L-76 49L-76 32Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-164 -8L-61 -57L93 -53L163 -10L62 36L-76 32L-164 -8Z"/>
+	<path fill="#87B9C8" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-164 -8L-61 -57L93 -53L62 36L-76 32L-164 -8Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M163 -10L62 36L-76 32L-164 -8"/>
+	<ellipse fill="#153550" fill-opacity="0.23921569" transform="matrix(1.08 0 0 1.08 1280 397)" cx="3" cy="0" rx="119" ry="15"/>
+	<path fill="#87B9C8" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-118 -41.255432L-102 -80.255432L-66 -95.255432L-45 -58.255432L-52 -19.255432L-93 -11.255432L-118 -41.255432Z"/>
+	<path fill="#6594AB" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-118 -41.255432L-73 -52.255432L-52 -19.255432L-93 -11.255432L-118 -41.255432Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-102 -80.255432L-73 -52.255432L-66 -95.255432L-102 -80.255432Z"/>
+	<path fill="#476F85" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-73 -52.255432L-45 -58.255432L-52 -19.255432L-73 -52.255432Z"/>
+	<path fill="#FFD37B" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-43 -35.741245L-27 -74.741241L9 -89.741241L30 -52.741245L23 -13.741244L-18 -5.7412448L-43 -35.741245Z"/>
+	<path fill="#A9A37F" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-43 -35.741245L2 -46.741245L23 -13.741244L-18 -5.7412448L-43 -35.741245Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-27 -74.741241L2 -46.741245L9 -89.741241L-27 -74.741241Z"/>
+	<path fill="#7C7B63" transform="matrix(1.08 0 0 1.08 1280 397)" d="M2 -46.741245L30 -52.741245L23 -13.741244L2 -46.741245Z"/>
+	<path fill="#85E4BD" transform="matrix(1.08 0 0 1.08 1280 397)" d="M32 -34.142536L48 -73.14254L84 -88.14254L105 -51.142536L98 -12.142537L57 -4.1425371L32 -34.142536Z"/>
+	<path fill="#64ADA4" transform="matrix(1.08 0 0 1.08 1280 397)" d="M32 -34.142536L77 -45.142536L98 -12.142537L57 -4.1425371L32 -34.142536Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M48 -73.14254L77 -45.142536L84 -88.14254L48 -73.14254Z"/>
+	<path fill="#468280" transform="matrix(1.08 0 0 1.08 1280 397)" d="M77 -45.142536L105 -51.142536L98 -12.142537L77 -45.142536Z"/>
+	<path fill="#FFAD65" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-98 -99.929153L-82 -138.92915L-46 -153.92915L-25 -116.92915L-32 -77.929153L-73 -69.929153L-98 -99.929153Z"/>
+	<path fill="#A98E72" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-98 -99.929153L-53 -110.92915L-32 -77.929153L-73 -69.929153L-98 -99.929153Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-82 -138.92915L-53 -110.92915L-46 -153.92915L-82 -138.92915Z"/>
+	<path fill="#7C6A59" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-53 -110.92915L-25 -116.92915L-32 -77.929153L-53 -110.92915Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-23 -105.6197L-7 -144.61969L29 -159.61969L50 -122.6197L43 -83.619698L2 -75.619698L-23 -105.6197Z"/>
+	<path fill="#A2BAC1" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-23 -105.6197L22 -116.6197L43 -83.619698L2 -75.619698L-23 -105.6197Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-7 -144.61969L22 -116.6197L29 -159.61969L-7 -144.61969Z"/>
+	<path fill="#768C96" transform="matrix(1.08 0 0 1.08 1280 397)" d="M22 -116.6197L50 -122.6197L43 -83.619698L22 -116.6197Z"/>
+	<path fill="#6CD4FE" transform="matrix(1.08 0 0 1.08 1280 397)" d="M52 -107.98231L68 -146.9823L104 -161.9823L125 -124.98231L118 -85.982307L77 -77.982307L52 -107.98231Z"/>
+	<path fill="#56A4CA" transform="matrix(1.08 0 0 1.08 1280 397)" d="M52 -107.98231L97 -118.98231L118 -85.982307L77 -77.982307L52 -107.98231Z"/>
+	<path fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" d="M68 -146.9823L97 -118.98231L104 -161.9823L68 -146.9823Z"/>
+	<path fill="#3B7B9D" transform="matrix(1.08 0 0 1.08 1280 397)" d="M97 -118.98231L125 -124.98231L118 -85.982307L97 -118.98231Z"/>
+	<text fill="#112F46" font-size="38" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="1127.2578" y="516">Battery materials</text>
+	<text fill="#38556A" font-size="29" font-family="Segoe UI,Arial,sans-serif" x="1107.9187" y="561">New demand and recovery</text>
+	<path fill="none" stroke="#00695F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M472 328L587 328"/>
+	<path fill="#00695F" transform="translate(587 328)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<path fill="none" stroke="#00695F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M972 328L1087 328"/>
+	<path fill="#00695F" transform="translate(1087 328)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<path fill="none" stroke="#CBDDDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60 600L1500 600"/>
+	<text fill="#00695F" font-size="23" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="60" y="657">FINDING</text>
+	<text fill="#112F46" font-size="42" font-family="Georgia,Times New Roman,serif" x="58" y="717">More trips per car, fewer</text>
+	<text fill="#112F46" font-size="42" font-family="Georgia,Times New Roman,serif" x="58" y="765">cars</text>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="30" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="0" y="42">Passenger fleet · 2060</text>
+	<path fill="none" stroke="#CBDDDF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M335 32L657 32"/>
+	<path fill="none" stroke="#00695F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M335 32L594.21002 32"/>
+	<text fill="#00695F" transform="matrix(1.03 0 0 1.03 620 617)" font-size="35" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="723.02197" y="44">−80.5%</text>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="30" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="0" y="120">Final energy · 2060</text>
+	<path fill="none" stroke="#CBDDDF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M335 110L657 110"/>
+	<path fill="none" stroke="#B44920" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M335 110L420.32999 110"/>
+	<text fill="#B44920" transform="matrix(1.03 0 0 1.03 620 617)" font-size="35" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="723.02197" y="122">−26.5%</text>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="30" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="0" y="198">Metal demand · 2050</text>
+	<path fill="none" stroke="#CBDDDF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M335 188L657 188"/>
+	<path fill="none" stroke="#205C9C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M335 188L584.87201 188"/>
+	<text fill="#205C9C" transform="matrix(1.03 0 0 1.03 620 617)" font-size="35" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="723.02197" y="200">−77.6%</text>
+	<text fill="#38556A" font-size="27" font-family="Segoe UI,Arial,sans-serif" x="60" y="886">CN60-High relative to CN60-No • Gross demand covers four battery metals</text>
+</svg>

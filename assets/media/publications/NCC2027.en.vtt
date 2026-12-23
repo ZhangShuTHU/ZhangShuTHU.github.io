@@ -1,90 +1,90 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.293
+00:00:00.000 --> 00:00:06.293 line:0%
 The 1.5 degree goal constrains cumulative carbon dioxide, not
 the timing of mitigation.
 
-00:00:06.573 --> 00:00:12.547
+00:00:06.573 --> 00:00:12.547 line:0%
 Under a 400 gigatonne budget, different reduction schedules
 reshape climate and development outcomes.
 
-00:00:13.208 --> 00:00:17.475
+00:00:13.208 --> 00:00:17.475 line:0%
 Pathways vary by peak year, peak emissions, and end-century
 emissions.
 
-00:00:17.755 --> 00:00:23.088
+00:00:17.755 --> 00:00:23.088 line:0%
 The climate-prioritized representative approaches net zero
 around 2049.
 
-00:00:23.368 --> 00:00:31.091
+00:00:23.368 --> 00:00:31.091 line:0%
 The affordability-prioritized pathway approaches net zero
 around 2055, with deeper net negative emissions later.
 
-00:00:31.792 --> 00:00:35.845
+00:00:31.792 --> 00:00:35.845 line:0%
 Uniform sampling yields 350 converged pathways.
 
-00:00:36.125 --> 00:00:41.074
+00:00:36.125 --> 00:00:41.074 line:0%
 Bayesian optimization, guided by sustainability outcomes,
 adds 82.
 
-00:00:41.354 --> 00:00:49.610
+00:00:41.354 --> 00:00:49.610 line:0%
 The LLM agent coordinates execution and diagnoses failures;
 deterministic modules perform the calculations.
 
-00:00:50.292 --> 00:00:56.521
+00:00:50.292 --> 00:00:56.521 line:0%
 GCAM links energy, land, water, climate and economic activity
 across 32 regions.
 
-00:00:56.801 --> 00:01:00.214
+00:00:56.801 --> 00:01:00.214 line:0%
 24 indicators spanning 12 goals guide the search.
 
-00:01:00.494 --> 00:01:06.126
+00:01:00.494 --> 00:01:06.126 line:0%
 K-means clustering and TOPSIS ranking identify three
 representative pathway profiles.
 
-00:01:06.792 --> 00:01:16.008
+00:01:06.792 --> 00:01:16.008 line:0%
 The climate-prioritized pathway reduces overshoot intensity
 to 10.1 °C·yr, versus 12.55 for the benchmark.
 
-00:01:16.288 --> 00:01:25.098
+00:01:16.288 --> 00:01:25.098 line:0%
 The affordability-prioritized pathway lowers mitigation costs
 to 2.69% of global GDP, but overshoot increases.
 
-00:01:25.378 --> 00:01:29.816
+00:01:25.378 --> 00:01:29.816 line:0%
 Identical carbon budgets do not imply identical development
 outcomes.
 
-00:01:30.500 --> 00:01:36.644
+00:01:30.500 --> 00:01:36.644 line:0%
 Earlier mitigation brings biomass demand forward and reduces
 fossil fuel air pollutants sooner.
 
-00:01:36.924 --> 00:01:43.239
+00:01:36.924 --> 00:01:43.239 line:0%
 Delayed mitigation raises late century carbon capture and
 demand for biomass, land and water.
 
-00:01:43.519 --> 00:01:48.895
+00:01:43.519 --> 00:01:48.895 line:0%
 By 2100, all three pathways converge on deeply electrified
 energy systems.
 
-00:01:49.583 --> 00:01:56.538
+00:01:49.583 --> 00:01:56.538 line:0%
 Across 640 regional indicator comparisons, multi-balanced
 ranks strictly worst in only 18.
 
-00:01:56.818 --> 00:02:01.213
+00:01:56.818 --> 00:02:01.213 line:0%
 The carbon-tax benchmark ranks strictly worst in 235.
 
-00:02:01.493 --> 00:02:06.399
+00:02:01.493 --> 00:02:06.399 line:0%
 This is a relative ranking, not proof that all regional
 outcomes are satisfactory.
 
-00:02:07.083 --> 00:02:11.521
+00:02:07.083 --> 00:02:11.521 line:0%
 Development outcomes can complement climate milestones in
 national plans.
 
-00:02:11.801 --> 00:02:19.267
+00:02:11.801 --> 00:02:19.267 line:0%
 In China, earlier mitigation raises groundwater extraction by
 18.7% relative to the benchmark.
 
-00:02:19.547 --> 00:02:25.009
+00:02:19.547 --> 00:02:25.009 line:0%
 Track local affordability, food, water and storage
 constraints as technologies evolve.
