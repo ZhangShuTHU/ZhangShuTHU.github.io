@@ -1,107 +1,107 @@
 {
   "NC2027": {
-    "title": "Part-load operation hides coal emissions",
-    "desc": "Monthly coal-unit records show a nonlinear rise in emissions intensity at low utilisation. The model attributes 0.1029 Gt CO₂ to lower output factors in China in 2023.",
-    "source": "Manuscript abstract and Methods. The curve illustrates the response. The estimate uses 2011 output factors as a reference."
+    "title": "Coal emissions at low output",
+    "desc": "Below 50% output, the estimated CO₂ intensity rises 2.96% for each percentage point of further decline. The low-load group emits 26.78% more per kWh than the group at or above 90%. Both estimates are based on 108 generating units.",
+    "source": "Fig. 1a–d and Eqs. 3–4. Coefficients and 95% intervals were digitised from the PDF vector plot. Headline percentages use the manuscript text."
   },
   "AE2026": {
-    "title": "How shared EVs change the fleet and its materials",
-    "desc": "China TIMES 2.0 links passenger mobility to fleet turnover, materials and recycling. Under CN60-High versus CN60-No, passenger light-duty fleet size is 80.5% lower in 2060 and gross demand for the four tracked battery metals is 77.6% lower in 2050.",
-    "source": "Published abstract, CN60-High versus CN60-No. Bar lengths show percentage reductions relative to no uptake."
+    "title": "Shared mobility and the battery supply chain",
+    "desc": "The model links passenger demand to utilisation, replacement and recycling. With high uptake under CN60, gross demand for four metals falls 77.6% in 2050 versus no uptake. Extra trips weaken the energy savings.",
+    "source": "China TIMES 2.0  ·  Tables 2–3 and fleet results"
   },
   "CCR2026-2": {
-    "title": "A shared direction across different models",
-    "desc": "Across studies, 2060 non-fossil energy share is about 80% (77–97%, P10–P90) and end-use electrification is 62% (56–77%).",
-    "source": "Published Chinese abstract, synthesis of 22 domestic and international models. Non-fossil energy uses coal-equivalent power-generation accounting."
+    "title": "Agreement and uncertainty across 22 models",
+    "desc": "By 2060, the studies point to about 80% non-fossil primary energy and 62% end-use electrification. Carbon capture spans 0.86–2.79 Gt CO₂ between the 10th and 90th percentiles, leaving infrastructure needs uncertain.",
+    "source": "Synthesis of 22 models. Primary energy uses coal-equivalent accounting. The investment range is cumulative for 2025–2060."
   },
   "Energy2026": {
-    "title": "Hourly forecasts reveal grid adequacy risks",
-    "desc": "Climate-conditioned hourly electricity load is simulated over 30 provinces and 8,760 hours. The study tests more than 300 transmission and storage configurations per transition scenario. Targeted expansion increases national system adequacy by 16.25%.",
-    "source": "Published abstract. The +16.25% adequacy value is reported by the study, not a change in percentage points."
+    "title": "Where transmission and storage relieve shortages",
+    "desc": "Hourly simulations across 30 provinces separate the effects of transmission and storage. Tripling transmission with three hours of storage raises Zhejiang’s modelled adequacy from 50.56% to 75.87%.",
+    "source": "HELM and infrastructure sensitivity analysis. Neural connections illustrate the process, not the trained architecture."
   },
   "EST2026": {
-    "title": "Probabilistic modelling of the energy–land–water nexus",
-    "desc": "Latin hypercube sampling generates over 4,000 cases. China TIMES 2.0 embeds 84 pre-optimised GLOBIOM–G4M land pathways, with land use and sectoral water demands linked to CWatM. Water availability and cost feed back into both land and energy models. The early-action comparison implies lower dependence on carbon removal.",
-    "source": "Published article, sections 2.1–2.3 and 3.1. Water availability and cost feed back to energy and land choices."
+    "title": "Early action and competing carbon sinks",
+    "desc": "The model feeds water costs and availability back into energy and land decisions. In the early pathway, one extra unit of bioenergy removal displaces 0.01 units of forest uptake in 2060, rising to 0.14 in 2100.",
+    "source": "Table 1  ·  Fig. 2 and carbon sink analysis"
   },
   "NC2026": {
-    "title": "Planning for hourly flexibility",
-    "desc": "Technology investments and endogenous hourly demand inform power balance, dispatch and inter-hour storage states. Demand-side flexibility reduces modelled pumped-hydro investment by 23% in the study comparison; operating profiles are schematic.",
-    "source": "Published abstract. The percentages compare different outcomes and baselines, so no common quantitative axis is drawn."
+    "title": "Linking hourly dispatch to long-term investment",
+    "desc": "Resolving hourly constraints raises the modelled marginal abatement cost by over 9% in 2060 versus the coarse baseline. Within the hourly model, active demand response cuts pumped hydro investment by 23%.",
+    "source": "China TIMES 2.0. Fig. 2 and investment analysis. The time hierarchy is schematic."
   },
   "CCR2026": {
-    "title": "CCUS scale-up depends on the whole value chain",
-    "desc": "The review compares Chinese demonstrations and international experience. It identifies high costs, incomplete value chains and immature business models and proposes coordination and policy support.",
-    "source": "Published Chinese abstract. Qualitative synthesis of findings and authors’ recommendations; no numerical effect claimed."
+    "title": "From demonstration projects to a complete CO₂ chain",
+    "desc": "The review counts 54 operating projects in China at the end of 2024, with about 4.4 Mt of yearly capture capacity. International cases show how incentives, transport coordination and storage rules address different barriers.",
+    "source": "China’s CCUS demonstrations  ·  Fig. 1 and Table 1"
   },
   "NC2025": {
-    "title": "Sub-technology choices reshape material demand",
-    "desc": "Changing the PV and wind mix affects demand for 19 critical materials. Cumulative demand to 2060 is 52.2 Mt in China’s net-zero power scenario, around 2.7× business as usual. Dynamic material-flow accounting distinguishes sub-technologies and includes demand beyond electricity generation.",
-    "source": "Published abstract. The 56× example refers only to gallium demand from solar PV as thin-film shares rise."
+    "title": "Technology choices and demand for critical materials",
+    "desc": "In the moderate mix, total material demand rises from 19.3 to 52.2 Mt between business as usual and net zero. Solar PV accounts for about 35 Mt in the latter. Under the conservative mix, power accounts for at least a tenth of demand for Ga, Te, Nd and Tb in 2060.",
+    "source": "Figs. 1c,d and 5. The stacked bars combine structural and technology-specific subtotals in Mt. The separate gallium sensitivity concerns thin-film uptake."
   },
   "JECC2025": {
-    "title": "Provinces reach power-sector milestones at different times",
-    "desc": "China TIMES-30PE projects that the named provincial examples reach power-sector carbon neutrality around 2050, while all regional power sectors contribute net-negative emissions by 2060.",
-    "source": "Published Chinese abstract, coordinated national transition. Highlighted places are named examples, not a regional map."
+    "title": "Coordinating provincial power transitions",
+    "desc": "At similar cumulative national emissions, province-specific constraints raise modelled wind and solar capacity from 5,522 to 6,393 GW in 2060. Wind and solar in the northwest complement coastal nuclear power and southwestern hydropower.",
+    "source": "China TIMES-30PE. Sections 3.2–3.4, Figs. 8 and 12. Generation and investment refer to different scenario comparisons."
   },
   "AE2024": {
-    "title": "Power transmission follows a west-to-east mismatch",
-    "desc": "The provincial model places renewable and storage growth in western China and rapid demand growth in the east. Example corridors include Northwest to Central China and the Yangtze River Delta, Sichuan to the Yangtze River Delta, and Yunnan to Guangdong. China TIMES-30PE uses 20 time slices.",
-    "source": "Published abstract. Schematic corridors, not geographical routes or line capacities."
+    "title": "Power corridors under two net-zero dates",
+    "desc": "Moving net zero from 2060 to 2050 raises modelled ultra-high-voltage transfers in 2060 from 2,855 to 4,215 TWh. Storage capacity also grows as the grid balances regional supply and demand.",
+    "source": "China TIMES-30PE  ·  Figs. 14–15  ·  Schematic connections only. Arrow width carries no quantity."
   },
   "NS2024": {
     "title": "Climate action brings benefits and trade-offs",
-    "desc": "China’s net-zero scenarios improve energy and water sustainability. Uncoordinated renewables and bioenergy expansion can create energy-security and food-security risks, requiring targeted demand, food, irrigation and air-pollution policies.",
-    "source": "Published abstract. Comparison across linked systems; no magnitude is implied by arrows."
+    "desc": "The linked models show how food, irrigation and air controls interact with energy policy. Water withdrawals in 2060 fall 20% relative to CN60. Enhanced pollution controls lower estimated 2050 premature deaths from 1.8 to 0.7 million per year.",
+    "source": "Figs. 1–5 and the climate feedback sensitivity analysis. Mortality counts are model estimates."
   },
   "iScience2023": {
-    "title": "Shared CO₂ networks can reuse pipeline corridors",
-    "desc": "Spatial source–sink matching linked to national planning gives nearly 19,000 km of trunk lines for 1.74 Gt CO₂ captured per year in 2050. About 50% of total route length matches oil and gas rights-of-way.",
-    "source": "Published abstract. Route geometry is schematic; 50% refers to total route length, not the map or each segment."
+    "title": "Shared pipelines and access to offshore storage",
+    "desc": "The model matches plants across industries with 113 candidate sinks. In 2050, offshore reservoirs receive 11.5% of captured CO₂. About half the route length follows existing oil and gas corridors.",
+    "source": "Plant-level source–sink matching. Pipeline paths and geological sections are conceptual."
   },
   "RSER2022": {
-    "title": "Three industries account for most emissions cuts",
-    "desc": "Across scenarios, cement, steel and chemicals contribute 83–85% of modeled industrial CO₂ reductions between 2015 and 2050. Other subsectors have a larger role for electrification.",
-    "source": "Published abstract. 83–85% is the combined contribution to total industrial reductions, not individual shares."
+    "title": "Industrial abatement by subsector",
+    "desc": "Cement, steel and chemicals accounted for 81% of industrial CO₂ emissions in 2015. They deliver 83–85% of the modelled cuts through 2050 across three net-zero dates, with different roles for capture, hydrogen and electrification.",
+    "source": "GCAM 5.4  ·  Fig. 6 and technology pathways"
   },
   "Engineering2022": {
     "title": "In 2050, clean power outruns economy-wide renewables",
-    "desc": "The China TIMES scenarios yield about 90% renewables in electricity generation versus about 60% in total energy consumption in 2050.",
-    "source": "Published abstract. The four cases cross peak years (2025 and 2030) with carbon-neutral years (2055 and 2060), as specified in Table 1. The bars use distinct denominators; total energy is measured on a calorific-value basis."
+    "desc": "China TIMES pairs two peak years with two net-zero dates. Compared with a 2030 peak, a 2025 peak lowers modelled SO₂ by 21% and fine particle emissions by 14% in 2030. Renewables account for about 90% of electricity and 60% of total energy by 2050.",
+    "source": "Table 1 and air pollution results. Total energy is on a calorific basis."
   },
   "NC2022": {
     "title": "An early peak still leaves wide technology choices",
-    "desc": "In cases with emissions peaking in 2025, the 2050 outcome ranges are 45–62% electrification and 47–78% renewables in primary energy.",
-    "source": "Published abstract, filtered 2025-peak cases in a 3,000-case Monte Carlo analysis. These are reported outcome ranges, not confidence intervals."
+    "desc": "Each peak year has 1,000 simulations. All 2030-peak cases require net negative power-sector CO₂ by 2050. Among 2025-peak cases, electricity supplies 45–62% of final energy and carbon removal ranges from 64 to 1,649 Mt CO₂.",
+    "source": "Abstract and Results. Ranges summarise scenarios rather than statistical uncertainty."
   },
   "EST2021": {
-    "title": "More CO₂ capture requires a larger pipeline network",
-    "desc": "Power-sector scenarios pair annual capture of 0.4, 1.1 and 1.7 Gt CO₂ with 5,100, 18,000 and 37,000 km of total pipelines, respectively.",
-    "source": "Published abstract. The three bars represent separate deployment scenarios."
+    "title": "Power-sector capture targets and pipeline length",
+    "desc": "Three capture levels and three maximum transport distances give nine scenarios. The representative 2050 networks require around 5,100, 18,000 and 37,000 km of pipelines to transport 0.4, 1.1 and 1.7 Gt CO₂ per year.",
+    "source": "Table 2 and conclusions. The matrix identifies design cases. Symbols do not represent actual routes."
   },
   "ICAE2020": {
     "title": "Energy storage charging shifts from night to day",
-    "desc": "In the China TIMES scenarios, higher night EV load and a daytime net-load trough from distributed PV shift energy storage from night charging and day discharging to day charging and night discharging.",
-    "source": "Published abstract. These are representative periods, not clock-hour estimates or charging curves."
+    "desc": "Distributed solar lowers daytime net load while electric vehicles raise night demand. Grid storage consequently shifts towards daytime charging and night discharge. In ZERO60, electric vehicles account for 85% of vehicles in 2050.",
+    "source": "Sections 3.2–3.3. The two net-load shapes are schematic and do not show measured hourly loads."
   },
   "AE2020": {
     "title": "Combine predictive densities for better load forecasts",
-    "desc": "Discrete quantiles are converted into densities through kernel estimation and combined with optimised weights. The combined density improves CRPS by 2.9% in ISO New England relative to the best individual forecast.",
-    "source": "Published abstract. The quantiles and density curves illustrate the method. The bars compare reported CRPS improvements."
+    "desc": "Combining kernel density estimates improves the continuous ranked probability score by 1.54% in Guangdong and 2.90% on average in ISO New England. The gain varies from 2.05% to 6.24% across ISO New England zones.",
+    "source": "Sections on forecast combination and load case studies. Quantiles and kernel shapes illustrate the method."
   },
   "EFC2022": {
     "title": "Electrification differs across end-use sectors",
-    "desc": "The seven-model synthesis reports around 80% electrification in buildings and around 65% and 60% direct electrification in industry and passenger transport, respectively, by 2060.",
-    "source": "Original Energy Foundation China synthesis, §9.1, reproduced as a new data graphic; approximate values."
+    "desc": "The seven-model synthesis links renewable supply to end-use electrification. The roadmap reaches about 80% in buildings, 65% in industry, 60% in passenger travel and 35% in freight in 2060.",
+    "source": "Energy Foundation China synthesis, electrification roadmap, p. 46 of supplied PDF. Lines join three milestones."
   },
   "THESIS2024": {
     "title": "A subannual transition model connects multiple systems",
-    "desc": "The thesis links subannual energy modeling to land, water and air quality. In 2060, the modeled total water withdrawal is 28% below 2019 and power-sector withdrawal is 78% below 2019.",
-    "source": "Tsinghua thesis abstract. Bars compare reductions to each category’s 2019 level."
+    "desc": "A subannual model links energy, land, water and air quality. Relative to 2019, total water withdrawals fall 28% by 2060 and power-sector withdrawals fall 78%. Stronger pollution controls bring more provinces up to the Grade II standard.",
+    "source": "Tsinghua doctoral thesis, abstract and synthesis."
   },
   "NCC2027": {
-    "title": "Mitigation pacing redistributes sustainability pressures",
-    "desc": "Under a common 400 Gt CO₂ budget, an LLM-coordinated GCAM exploration evaluates 432 converged pathways against 24 indicators spanning 12 SDGs. Multi-Balanced ranks strictly worst in 18 of 640 regional indicator comparisons (2.81%), versus 235 (36.72%) for the carbon-tax benchmark.",
-    "source": "Main manuscript, Figs. 1–5 and Methods; Supplementary Notes S2–S4. Emissions-profile curves are schematic; bars show reported representative values; all 640 regional comparisons are retained in the denominator."
+    "title": "Climate ambition, cost and regional burdens",
+    "desc": "Under the same 400 Gt CO₂ budget, the climate-first path peaks in 2023 and limits overshoot. The affordability-first path peaks in 2029 and relies on net negative emissions later. The balanced path improves on the tax in 16 of 24 global indicators and ranks strictly worst in 18 of 640 regional comparisons.",
+    "source": "Figs. 1–2, 5 and Methods. Each square counts one simulation or one global indicator. The regional denominator includes three ties."
   }
 }

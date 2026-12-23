@@ -9,7 +9,7 @@
         <span class="review-plate theme-plate" role="img" aria-label="{{ science.desc | escape }}">
           <img
             class="theme-plate__light"
-            src="{{ figure_prefix | append: 'light.svg' | relative_url }}"
+            src="{{ figure_prefix | append: 'light.svg' | relative_url | bust_file_cache }}"
             alt=""
             width="1560"
             height="{% if include.key == 'EST2026' %}1040{% else %}920{% endif %}"
@@ -18,7 +18,7 @@
           >
           <img
             class="theme-plate__dark"
-            src="{{ figure_prefix | append: 'dark.svg' | relative_url }}"
+            src="{{ figure_prefix | append: 'dark.svg' | relative_url | bust_file_cache }}"
             alt=""
             width="1560"
             height="{% if include.key == 'EST2026' %}1040{% else %}920{% endif %}"

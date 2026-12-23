@@ -294,7 +294,7 @@ html[data-theme="dark"] .faculty-archive {
 }
 .faculty-archive .review-dialog__bar {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   gap: 0.6rem;
   padding: 0.7rem 1rem;
@@ -349,16 +349,6 @@ html[data-theme="dark"] .faculty-archive {
 .faculty-archive .review-dialog__pan {
   display: none;
 }
-@media (max-width: 540px) {
-  .faculty-archive .review-dialog__pan {
-    display: block;
-    margin: 0;
-    padding: 0 1rem 0.6rem;
-    color: var(--pub-muted);
-    font-size: 0.73rem;
-  }
-}
-
 /* The archive uses a single entry separator; research content is not boxed. */
 .faculty-archive .archive-media,
 .faculty-archive .research-graphic__result,
@@ -467,6 +457,8 @@ html[data-theme="dark"] .theme-plate .theme-plate__light {
 html[data-theme="dark"] .theme-plate .theme-plate__dark {
   display: block;
 }
+.faculty-archive .review-figure .research-graphic__title,
+.faculty-archive #publication-figure-title,
 .faculty-archive .review-figure .research-graphic__result,
 .faculty-archive .review-dialog__caption {
   position: absolute;
@@ -478,7 +470,6 @@ html[data-theme="dark"] .theme-plate .theme-plate__dark {
   clip-path: inset(50%);
   white-space: nowrap;
 }
-
 
 /* Energy Icons masters retain their original path data. */
 .engraved-plate .library-glyph {
