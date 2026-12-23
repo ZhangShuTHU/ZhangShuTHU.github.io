@@ -7,6 +7,8 @@ on:
       - main
     paths:
       - "assets/**"
+      - "_data/**"
+      - "scripts/check-publication-assets.py"
       - "_sass/**"
       - "_scripts/**"
       - "**.bib"
@@ -37,6 +39,8 @@ on:
       - main
     paths:
       - "assets/**"
+      - "_data/**"
+      - "scripts/check-publication-assets.py"
       - "_sass/**"
       - "_scripts/**"
       - "**.bib"
@@ -83,6 +87,8 @@ jobs:
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
+      - name: Check publication media references
+        run: python scripts/check-publication-assets.py
       - name: Setup Node 🧰
         uses: actions/setup-node@v7
         with:

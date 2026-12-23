@@ -379,7 +379,7 @@ def figure_thesis():
     return 410,a
 
 def plates():
-    return {"NC2026-2":figure_coal(),"CCR2026-2":figure_comparison(),"Energy2026":figure_adequacy(),
+    return {"NC2027":figure_coal(),"CCR2026-2":figure_comparison(),"Energy2026":figure_adequacy(),
         "CCR2026":figure_policy_ccus(),"NC2025":figure_materials(),"JECC2025":figure_provincial(),
         "AE2024":figure_corridors(),"NS2024":figure_sdg(),"iScience2023":figure_shared_ccus(),
         "RSER2022":figure_industry(),"Engineering2022":figure_engineering(),"NC2022":figure_mc(),
