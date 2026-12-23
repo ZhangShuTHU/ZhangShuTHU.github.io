@@ -1,73 +1,215 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="920" viewBox="0 0 1560 920" role="img" aria-labelledby="figtitle figdesc" font-family="Noto Sans, Inter, Arial, sans-serif"><title id="figtitle">A net-zero pathway is not a complete SDG strategy</title><desc id="figdesc">China’s net-zero scenarios improve energy and water sustainability. Uncoordinated renewables and bioenergy expansion can create energy-security and food-security risks, requiring targeted demand, food, irrigation and air-pollution policies.</desc><defs><marker id="ink" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#172d30"/></marker><marker id="mut" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#52666b"/></marker><marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#16634c"/></marker><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#245a82"/></marker><marker id="vi" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#574178"/></marker><marker id="gold" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#845318"/></marker><marker id="sub" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#a3b3b6"/></marker></defs><text x="51.0" y="64.0" fill="#172d30" font-size="42" font-weight="750">A net-zero pathway is not a complete SDG strategy</text>
-<path d="M51 104 H1509" stroke="#a3b3b6" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.68"/>
-<text x="51.0" y="158.0" fill="#52666b" font-size="19" font-weight="695">Inputs &amp; comparison</text>
-<text x="51.0" y="199.0" fill="#845318" font-size="26" font-weight="730">Policy scenarios</text>
-<circle cx="57" cy="240" r="4.5" fill="none" stroke="#845318" stroke-width="1.5"/>
-<text x="77.0" y="246.0" fill="#172d30" font-size="19" font-weight="590">Climate action</text>
-<path d="M57 248V277" stroke="#845318" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="57" cy="294" r="4.5" fill="#845318" stroke="#845318" stroke-width="1.5"/>
-<text x="77.0" y="300.0" fill="#172d30" font-size="19" font-weight="590">Sectoral sustainability</text>
-<text x="77.0" y="325.0" fill="#172d30" font-size="19" font-weight="590">policies</text>
-<path d="M57 302V356" stroke="#845318" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="57" cy="373" r="4.5" fill="none" stroke="#845318" stroke-width="1.5"/>
-<text x="77.0" y="379.0" fill="#172d30" font-size="19" font-weight="590">Alternative scenarios</text>
-<image x="51" y="450" width="253" height="170" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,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"/>
-<text x="51.0" y="644.0" fill="#52666b" font-size="14" font-weight="470">Technology or resource illustration</text>
-<path d="M338 167 V648" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
-<path d="M309 371 H365" stroke="#845318" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#gold)"/>
-<text x="384.0" y="193.0" fill="#16634c" font-size="26" font-weight="730">Linked sector assessments</text>
-<path d="M473.73 317.0Q614.43 317.0 614.43 362.0" stroke="#245a82" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#blue)"/>
-<path d="M614.43 362.0Q473.73 362.0 473.73 324.0" stroke="#245a82" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 6" marker-end="url(#blue)"/>
-<circle cx="473.73" cy="317.0" r="8" fill="none" stroke="#245a82" stroke-width="1.5"/>
-<path d="M478.42 410.0Q614.43 410.0 614.43 362.0" stroke="#16634c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#green)"/>
-<path d="M614.43 362.0Q478.42 362.0 478.42 417.0" stroke="#16634c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 6" marker-end="url(#green)"/>
-<circle cx="478.42" cy="410.0" r="8" fill="none" stroke="#16634c" stroke-width="1.5"/>
-<path d="M736.37 314.0Q614.43 314.0 614.43 362.0" stroke="#245a82" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#blue)"/>
-<path d="M614.43 362.0Q736.37 362.0 736.37 321.0" stroke="#245a82" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 6" marker-end="url(#blue)"/>
-<circle cx="736.37" cy="314.0" r="8" fill="none" stroke="#245a82" stroke-width="1.5"/>
-<path d="M741.06 413.0Q614.43 413.0 614.43 362.0" stroke="#16634c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#green)"/>
-<path d="M614.43 362.0Q741.06 362.0 741.06 420.0" stroke="#16634c" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 6" marker-end="url(#green)"/>
-<circle cx="741.06" cy="413.0" r="8" fill="none" stroke="#16634c" stroke-width="1.5"/>
-<circle cx="614.43" cy="362.0" r="8" fill="#16634c" stroke="#16634c" stroke-width="1.5"/>
-<circle cx="614.43" cy="362.0" r="14" fill="none" stroke="#16634c" stroke-width="1.5"/>
-<circle cx="388" cy="508" r="3" fill="#16634c" stroke="#16634c" stroke-width="1.5"/>
-<text x="403.0" y="514.0" fill="#172d30" font-size="19" font-weight="570">Energy</text>
-<path d="M384 535H874" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="388" cy="558" r="3" fill="none" stroke="#16634c" stroke-width="1.5"/>
-<text x="403.0" y="564.0" fill="#172d30" font-size="19" font-weight="570">Food and water</text>
-<path d="M384 585H874" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="388" cy="608" r="3" fill="#16634c" stroke="#16634c" stroke-width="1.5"/>
-<text x="403.0" y="614.0" fill="#172d30" font-size="19" font-weight="570">Air quality</text>
-<path d="M914 167 V648" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
-<path d="M896 371 H953" stroke="#16634c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" marker-end="url(#green)"/>
-<text x="968.0" y="193.0" fill="#245a82" font-size="26" font-weight="730">Co-benefits and trade-offs</text>
-<path d="M978 302.0H1130.4 C1206.6 302.0 1201.52 362.0 1257.4 362.0" stroke="#245a82" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
-<circle cx="984" cy="302.0" r="3" fill="none" stroke="#245a82" stroke-width="1.5"/>
-<path d="M1257.4 362.0 C1323.44 362.0 1333.6 302.0 1460.6 302.0" stroke="#574178" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.72" marker-end="url(#vi)"/>
-<path d="M978 332.0H1130.4 C1206.6 332.0 1201.52 362.0 1257.4 362.0" stroke="#574178" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
-<circle cx="984" cy="332.0" r="3" fill="none" stroke="#574178" stroke-width="1.5"/>
-<path d="M1257.4 362.0 C1323.44 362.0 1333.6 332.0 1460.6 332.0" stroke="#245a82" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.72" marker-end="url(#blue)"/>
-<path d="M978 362.0H1130.4 C1206.6 362.0 1201.52 362.0 1257.4 362.0" stroke="#245a82" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
-<circle cx="984" cy="362.0" r="3" fill="none" stroke="#245a82" stroke-width="1.5"/>
-<path d="M1257.4 362.0 C1323.44 362.0 1333.6 362.0 1460.6 362.0" stroke="#574178" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.72" marker-end="url(#vi)"/>
-<path d="M978 392.0H1130.4 C1206.6 392.0 1201.52 362.0 1257.4 362.0" stroke="#574178" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
-<circle cx="984" cy="392.0" r="3" fill="none" stroke="#574178" stroke-width="1.5"/>
-<path d="M1257.4 362.0 C1323.44 362.0 1333.6 392.0 1460.6 392.0" stroke="#245a82" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.72" marker-end="url(#blue)"/>
-<path d="M978 422.0H1130.4 C1206.6 422.0 1201.52 362.0 1257.4 362.0" stroke="#245a82" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
-<circle cx="984" cy="422.0" r="3" fill="none" stroke="#245a82" stroke-width="1.5"/>
-<path d="M1257.4 362.0 C1323.44 362.0 1333.6 422.0 1460.6 422.0" stroke="#574178" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.72" marker-end="url(#vi)"/>
-<circle cx="1257.4" cy="362.0" r="5" fill="#245a82" stroke="#245a82" stroke-width="1.5"/>
-<circle cx="972" cy="508" r="3" fill="#245a82" stroke="#245a82" stroke-width="1.5"/>
-<text x="987.0" y="514.0" fill="#172d30" font-size="19" font-weight="570">Cleaner energy and water</text>
-<path d="M968 535H1497" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="972" cy="558" r="3" fill="none" stroke="#245a82" stroke-width="1.5"/>
-<text x="987.0" y="564.0" fill="#172d30" font-size="19" font-weight="570">Bioenergy and food competition</text>
-<path d="M968 585H1497" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
-<circle cx="972" cy="608" r="3" fill="#245a82" stroke="#245a82" stroke-width="1.5"/>
-<text x="987.0" y="614.0" fill="#172d30" font-size="19" font-weight="570">Variable renewables and security</text>
-<path d="M51 690 H1509" stroke="#a3b3b6" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
-<text x="51.0" y="728.0" fill="#52666b" font-size="17" font-weight="685">Study finding</text>
-<text x="51.0" y="779.0" fill="#245a82" font-size="34" font-weight="740">Pair climate action with SDG policy</text>
-<text x="51.0" y="815.0" fill="#172d30" font-size="20" font-weight="570">Demand management, food efficiency, irrigation and air pollution controls</text>
-<text x="51.0" y="864.0" fill="#52666b" font-size="18" font-weight="530">Uncoordinated mitigation can shift pressures into other systems.</text>
-<path d="M51 891 H1509" stroke="#a3b3b6" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="920" viewBox="0 0 1560 920" role="img" aria-labelledby="title desc">
+<title id="title">Climate action brings benefits and trade-offs</title><desc id="desc">China’s net-zero scenarios improve energy and water sustainability. Uncoordinated renewables and bioenergy expansion can create energy-security and food-security risks, requiring targeted demand, food, irrigation and air-pollution policies.</desc>
+	<rect fill="#FAFCFB" width="1560" height="920"/>
+	<text fill="#112F46" font-size="51" font-family="Georgia,Times New Roman,serif" x="60" y="83">Link energy, food, water and air-quality models</text>
+	<path fill="none" stroke="#CBDDDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60 117L1500 117"/>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 280 397)" d="M163 -10L62 36L62 53L163 7L163 -10Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 280 397)" d="M62 36L-76 32L-76 49L62 53L62 36Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 280 397)" d="M-76 32L-164 -8L-164 9L-76 49L-76 32Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M-164 -8L-61 -57L93 -53L163 -10L62 36L-76 32L-164 -8Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 280 397)" d="M-164 -8L-61 -57L93 -53L62 36L-76 32L-164 -8Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 280 397)" d="M163 -10L62 36L-76 32L-164 -8"/>
+	<ellipse fill="#153550" fill-opacity="0.23921569" transform="matrix(1.08 0 0 1.08 280 397)" cx="3" cy="0" rx="119" ry="15"/>
+	<path fill="none" stroke="#14556A" stroke-width="3.6400001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 280 397)" d="M113 -10L113 -22.74"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M100.26 -17.280001L113 -49.130001L125.74 -17.280001L100.26 -17.280001Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 280 397)" d="M113 -17.280001L113 -49.130001L125.74 -17.280001L113 -17.280001Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 280 397)" d="M100.26 -30.02L113 -61.869999L125.74 -30.02L100.26 -30.02Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M113 -30.02L113 -61.869999L125.74 -30.02L113 -30.02Z"/>
+	<path fill="none" stroke="#14556A" stroke-width="2.6800001" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 280 397)" d="M133 -4L133 -13.38"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M123.62 -9.3599997L133 -32.810001L142.38 -9.3599997L123.62 -9.3599997Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 280 397)" d="M133 -9.3599997L133 -32.810001L142.38 -9.3599997L133 -9.3599997Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 280 397)" d="M123.62 -18.74L133 -42.189999L142.38 -18.74L123.62 -18.74Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M133 -18.74L133 -42.189999L142.38 -18.74L133 -18.74Z"/>
+	<path fill="none" stroke="#14556A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 280 397)" d="M-122 -6L-122 -15.8"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M-131.8 -11.6L-122 -36.099998L-112.2 -11.6L-131.8 -11.6Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 280 397)" d="M-122 -11.6L-122 -36.099998L-112.2 -11.6L-122 -11.6Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 280 397)" d="M-131.8 -21.4L-122 -45.900002L-112.2 -21.4L-131.8 -21.4Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 280 397)" d="M-122 -21.4L-122 -45.900002L-112.2 -21.4L-122 -21.4Z"/>
+	<path fill="#C1DFDD" transform="matrix(0.756 0 0 0.756 364.24 377.56)" d="M-7 0L7 0L3 -140L-3 -140L-7 0Z"/>
+	<path fill="#87B9C8" transform="matrix(0.756 0 0 0.756 364.24 377.56)" d="M2 0L7 0L3 -140L0 -140L2 0Z"/>
+	<ellipse fill="#386484" transform="matrix(0.756 0 0 0.756 364.24 377.56)" cx="0" cy="0" rx="8" ry="2"/>
+	<path fill="#386484" transform="matrix(-0.745719 0.124256 -0.124256 -0.745719 364.24 274.744)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(-0.745719 0.124256 -0.124256 -0.745719 364.24 274.744)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<path fill="#386484" transform="matrix(0.265251 -0.707939 0.707939 0.265251 364.24 274.744)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(0.265251 -0.707939 0.707939 0.265251 364.24 274.744)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<path fill="#386484" transform="matrix(0.480468 0.583684 -0.583684 0.480468 364.24 274.744)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(0.480468 0.583684 -0.583684 0.480468 364.24 274.744)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<ellipse fill="#386484" transform="matrix(-0.745719 0.124255 -0.124255 -0.745719 364.24 274.744)" cx="0" cy="0" rx="10" ry="10"/>
+	<ellipse fill="#F2FBEF" transform="matrix(-0.745719 0.124255 -0.124255 -0.745719 364.24 274.744)" cx="-2" cy="-2" rx="7" ry="7"/>
+	<ellipse fill="#EF714E" transform="matrix(-0.745719 0.124255 -0.124255 -0.745719 364.24 274.744)" cx="-2" cy="-2" rx="4" ry="4"/>
+	<path fill="#C1DFDD" transform="matrix(0.54 0 0 0.54 182.8 389.44)" d="M-7 0L7 0L3 -140L-3 -140L-7 0Z"/>
+	<path fill="#87B9C8" transform="matrix(0.54 0 0 0.54 182.8 389.44)" d="M2 0L7 0L3 -140L0 -140L2 0Z"/>
+	<ellipse fill="#386484" transform="matrix(0.54 0 0 0.54 182.8 389.44)" cx="0" cy="0" rx="8" ry="2"/>
+	<path fill="#386484" transform="matrix(0.527524 0.115405 -0.115405 0.527524 182.8 316)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(0.527524 0.115405 -0.115405 0.527524 182.8 316)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<path fill="#386484" transform="matrix(-0.363706 0.399147 -0.399147 -0.363706 182.8 316)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(-0.363706 0.399147 -0.399147 -0.363706 182.8 316)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<path fill="#386484" transform="matrix(-0.163819 -0.514552 0.514552 -0.163819 182.8 316)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(-0.163819 -0.514552 0.514552 -0.163819 182.8 316)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<ellipse fill="#386484" transform="matrix(0.527524 0.115405 -0.115405 0.527524 182.8 316)" cx="0" cy="0" rx="10" ry="10"/>
+	<ellipse fill="#F2FBEF" transform="matrix(0.527524 0.115405 -0.115405 0.527524 182.8 316)" cx="-2" cy="-2" rx="7" ry="7"/>
+	<ellipse fill="#EF714E" transform="matrix(0.527524 0.115405 -0.115405 0.527524 182.8 316)" cx="-2" cy="-2" rx="4" ry="4"/>
+	<path fill="#C1DFDD" transform="matrix(1.08 0 0 1.08 264.88 400.24)" d="M-7 0L7 0L3 -140L-3 -140L-7 0Z"/>
+	<path fill="#87B9C8" transform="matrix(1.08 0 0 1.08 264.88 400.24)" d="M2 0L7 0L3 -140L0 -140L2 0Z"/>
+	<ellipse fill="#386484" transform="matrix(1.08 0 0 1.08 264.88 400.24)" cx="0" cy="0" rx="8" ry="2"/>
+	<path fill="#386484" transform="matrix(0.304205 1.03627 -1.03627 0.304205 264.88 253.36)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(0.304205 1.03627 -1.03627 0.304205 264.88 253.36)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<path fill="#386484" transform="matrix(-1.04954 -0.254686 0.254686 -1.04954 264.88 253.36)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(-1.04954 -0.254686 0.254686 -1.04954 264.88 253.36)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<path fill="#386484" transform="matrix(0.745335 -0.781585 0.781585 0.745335 264.88 253.36)" d="M-3 -4L-8 -24L-2 -77L1 -83L4 -28L2 -5L-3 -4Z"/>
+	<path fill="#87B9C8" transform="matrix(0.745335 -0.781585 0.781585 0.745335 264.88 253.36)" d="M-8 -24L-2 -77L-3 -22L0 -5L-8 -24Z"/>
+	<ellipse fill="#386484" transform="matrix(0.304205 1.03627 -1.03627 0.304205 264.88 253.36)" cx="0" cy="0" rx="10" ry="10"/>
+	<ellipse fill="#F2FBEF" transform="matrix(0.304205 1.03627 -1.03627 0.304205 264.88 253.36)" cx="-2" cy="-2" rx="7" ry="7"/>
+	<ellipse fill="#EF714E" transform="matrix(0.304205 1.03627 -1.03627 0.304205 264.88 253.36)" cx="-2" cy="-2" rx="4" ry="4"/>
+	<text fill="#112F46" font-size="38" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="169.11719" y="516">Clean power</text>
+	<text fill="#38556A" font-size="29" font-family="Segoe UI,Arial,sans-serif" x="117.20776" y="561">Variable electricity supply</text>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 780 397)" d="M163 -10L62 36L62 53L163 7L163 -10Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 780 397)" d="M62 36L-76 32L-76 49L62 53L62 36Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 780 397)" d="M-76 32L-164 -8L-164 9L-76 49L-76 32Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 780 397)" d="M-164 -8L-61 -57L93 -53L163 -10L62 36L-76 32L-164 -8Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 780 397)" d="M-164 -8L-61 -57L93 -53L62 36L-76 32L-164 -8Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 780 397)" d="M163 -10L62 36L-76 32L-164 -8"/>
+	<ellipse fill="#153550" fill-opacity="0.23921569" transform="matrix(1.08 0 0 1.08 780 397)" cx="3" cy="0" rx="119" ry="15"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 780 397)" d="M-134 0L-114 0L-63 -56L-83 -56L-134 0Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 780 397)" d="M-107 0L-87 0L-36 -56L-56 -56L-107 0Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 780 397)" d="M-80 0L-60 0L-9 -56L-29 -56L-80 0Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 780 397)" d="M-53 0L-33 0L18 -56L-2 -56L-53 0Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 780 397)" d="M-26 0L-6 0L45 -56L25 -56L-26 0Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 780 397)" d="M1 0L21 0L72 -56L52 -56L1 0Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 780 397)" d="M28 0L48 0L99 -56L79 -56L28 0Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 780 397)" d="M55 0L75 0L126 -56L106 -56L55 0Z"/>
+	<path fill="none" stroke="#FFD37B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 0L0 -131"/>
+	<path fill="#FFD37B" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -70L-13 -80L-16 -95L-4 -86L0 -70Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -70L13 -80L16 -95L4 -86L0 -70Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -83L-13 -93L-16 -108L-4 -99L0 -83Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -83L13 -93L16 -108L4 -99L0 -83Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -96L-13 -106L-16 -121L-4 -112L0 -96Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -96L13 -106L16 -121L4 -112L0 -96Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -109L-13 -119L-16 -134L-4 -125L0 -109Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -109L13 -119L16 -134L4 -125L0 -109Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -122L-13 -132L-16 -147L-4 -138L0 -122Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -122L13 -132L16 -147L4 -138L0 -122Z"/>
+	<path fill="#33B9A8" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -14L-31 -40L-43 -69L-10 -43L0 -14Z"/>
+	<path fill="#85E4BD" transform="matrix(0.755306 0.0323868 -0.0323868 0.755306 702.24 386.2)" d="M0 -14L31 -40L43 -69L10 -43L0 -14Z"/>
+	<path fill="none" stroke="#FFD37B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 0L0 -131"/>
+	<path fill="#FFD37B" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -70L-13 -80L-16 -95L-4 -86L0 -70Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -70L13 -80L16 -95L4 -86L0 -70Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -83L-13 -93L-16 -108L-4 -99L0 -83Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -83L13 -93L16 -108L4 -99L0 -83Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -96L-13 -106L-16 -121L-4 -112L0 -96Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -96L13 -106L16 -121L4 -112L0 -96Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -109L-13 -119L-16 -134L-4 -125L0 -109Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -109L13 -119L16 -134L4 -125L0 -109Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -122L-13 -132L-16 -147L-4 -138L0 -122Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -122L13 -132L16 -147L4 -138L0 -122Z"/>
+	<path fill="#33B9A8" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -14L-31 -40L-43 -69L-10 -43L0 -14Z"/>
+	<path fill="#85E4BD" transform="matrix(1.02598 0.00661344 -0.00661344 1.02598 743.28 366.76)" d="M0 -14L31 -40L43 -69L10 -43L0 -14Z"/>
+	<path fill="none" stroke="#FFD37B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 0L0 -131"/>
+	<path fill="#FFD37B" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -70L-13 -80L-16 -95L-4 -86L0 -70Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -70L13 -80L16 -95L4 -86L0 -70Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -83L-13 -93L-16 -108L-4 -99L0 -83Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -83L13 -93L16 -108L4 -99L0 -83Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -96L-13 -106L-16 -121L-4 -112L0 -96Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -96L13 -106L16 -121L4 -112L0 -96Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -109L-13 -119L-16 -134L-4 -125L0 -109Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -109L13 -119L16 -134L4 -125L0 -109Z"/>
+	<path fill="#FFD37B" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -122L-13 -132L-16 -147L-4 -138L0 -122Z"/>
+	<path fill="#FFAD65" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -122L13 -132L16 -147L4 -138L0 -122Z"/>
+	<path fill="#33B9A8" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -14L-31 -40L-43 -69L-10 -43L0 -14Z"/>
+	<path fill="#85E4BD" transform="matrix(0.755642 -0.0232716 0.0232716 0.755642 784.32 386.2)" d="M0 -14L31 -40L43 -69L10 -43L0 -14Z"/>
+	<path fill="none" stroke="#FFD37B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 0L0 -131"/>
+	<path fill="#FFD37B" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -70L-13 -80L-16 -95L-4 -86L0 -70Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -70L13 -80L16 -95L4 -86L0 -70Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -83L-13 -93L-16 -108L-4 -99L0 -83Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -83L13 -93L16 -108L4 -99L0 -83Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -96L-13 -106L-16 -121L-4 -112L0 -96Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -96L13 -106L16 -121L4 -112L0 -96Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -109L-13 -119L-16 -134L-4 -125L0 -109Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -109L13 -119L16 -134L4 -125L0 -109Z"/>
+	<path fill="#FFD37B" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -122L-13 -132L-16 -147L-4 -138L0 -122Z"/>
+	<path fill="#FFAD65" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -122L13 -132L16 -147L4 -138L0 -122Z"/>
+	<path fill="#33B9A8" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -14L-31 -40L-43 -69L-10 -43L0 -14Z"/>
+	<path fill="#85E4BD" transform="matrix(1.02389 -0.0656945 0.0656945 1.02389 825.36 366.76)" d="M0 -14L31 -40L43 -69L10 -43L0 -14Z"/>
+	<path fill="none" stroke="#FFD37B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 0L0 -131"/>
+	<path fill="#FFD37B" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -70L-13 -80L-16 -95L-4 -86L0 -70Z"/>
+	<path fill="#FFAD65" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -70L13 -80L16 -95L4 -86L0 -70Z"/>
+	<path fill="#FFD37B" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -83L-13 -93L-16 -108L-4 -99L0 -83Z"/>
+	<path fill="#FFAD65" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -83L13 -93L16 -108L4 -99L0 -83Z"/>
+	<path fill="#FFD37B" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -96L-13 -106L-16 -121L-4 -112L0 -96Z"/>
+	<path fill="#FFAD65" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -96L13 -106L16 -121L4 -112L0 -96Z"/>
+	<path fill="#FFD37B" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -109L-13 -119L-16 -134L-4 -125L0 -109Z"/>
+	<path fill="#FFAD65" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -109L13 -119L16 -134L4 -125L0 -109Z"/>
+	<path fill="#FFD37B" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -122L-13 -132L-16 -147L-4 -138L0 -122Z"/>
+	<path fill="#FFAD65" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -122L13 -132L16 -147L4 -138L0 -122Z"/>
+	<path fill="#33B9A8" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -14L-31 -40L-43 -69L-10 -43L0 -14Z"/>
+	<path fill="#85E4BD" transform="matrix(0.752998 -0.0673045 0.0673045 0.752998 866.4 386.2)" d="M0 -14L31 -40L43 -69L10 -43L0 -14Z"/>
+	<text fill="#112F46" font-size="38" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="618.01758" y="516">Food and biomass</text>
+	<text fill="#38556A" font-size="29" font-family="Segoe UI,Arial,sans-serif" x="628.08276" y="561">Competing uses of land</text>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 1280 397)" d="M163 -10L62 36L62 53L163 7L163 -10Z"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 1280 397)" d="M62 36L-76 32L-76 49L62 53L62 36Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-76 32L-164 -8L-164 9L-76 49L-76 32Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-164 -8L-61 -57L93 -53L163 -10L62 36L-76 32L-164 -8Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-164 -8L-61 -57L93 -53L62 36L-76 32L-164 -8Z"/>
+	<path fill="none" stroke="#85E4BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M163 -10L62 36L-76 32L-164 -8"/>
+	<ellipse fill="#153550" fill-opacity="0.23921569" transform="matrix(1.08 0 0 1.08 1280 397)" cx="3" cy="0" rx="119" ry="15"/>
+	<path fill="none" stroke="#14556A" stroke-width="6.3200002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-85 -19L-85 -41.119999"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-107.12 -31.639999L-85 -86.940002L-62.880001 -31.639999L-107.12 -31.639999Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-85 -31.639999L-85 -86.940002L-62.880001 -31.639999L-85 -31.639999Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-107.12 -53.759998L-85 -109.06L-62.880001 -53.759998L-107.12 -53.759998Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-85 -53.759998L-85 -109.06L-62.880001 -53.759998L-85 -53.759998Z"/>
+	<path fill="none" stroke="#14556A" stroke-width="6.3200002" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M92 -19L92 -41.119999"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 1280 397)" d="M69.879997 -31.639999L92 -86.940002L114.12 -31.639999L69.879997 -31.639999Z"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 1280 397)" d="M92 -31.639999L92 -86.940002L114.12 -31.639999L92 -31.639999Z"/>
+	<path fill="#33B9A8" transform="matrix(1.08 0 0 1.08 1280 397)" d="M69.879997 -53.759998L92 -109.06L114.12 -53.759998L69.879997 -53.759998Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 1280 397)" d="M92 -53.759998L92 -109.06L114.12 -53.759998L92 -53.759998Z"/>
+	<path fill="#198584" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -47.445446L-110 -48.415058L-105 -49.296688L-100 -50.035522L-95 -50.585625L-90 -50.912785L-85 -50.996674L-80 -50.832062L-75 -50.429195L-70 -49.813118L-65 -49.022133L-60 -48.105423L-55 -47.119984L-50 -46.127083L-45 -45.188454L-40 -44.362461L-35 -43.700459L-30 -43.243603L-25 -43.020302L-20 -43.044441L-15 -43.314518L-10 -43.81374L-5 -44.511066L0 -45.363144L5 -46.316994L10 -47.313309L15 -48.290142L20 -49.186764L25 -49.947422L30 -50.524822L35 -50.883068L40 -50.999886L45 -50.868004L50 -50.495632L55 -49.905918L60 -49.135529L65 -48.232361L70 -47.252575L75 -46.25708L80 -45.307777L85 -44.463692L90 -43.777298L95 -43.291279L100 -43.035847L105 -43.02689L110 -43.264961L115 -43.73526L115 4L-115 4L-115 -47.445446Z"/>
+	<path fill="none" stroke="#6CD4FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -47.445446L-110 -48.415058L-105 -49.296688L-100 -50.035522L-95 -50.585625L-90 -50.912785L-85 -50.996674L-80 -50.832062L-75 -50.429195L-70 -49.813118L-65 -49.022133L-60 -48.105423L-55 -47.119984L-50 -46.127083L-45 -45.188454L-40 -44.362461L-35 -43.700459L-30 -43.243603L-25 -43.020302L-20 -43.044441L-15 -43.314518L-10 -43.81374L-5 -44.511066L0 -45.363144L5 -46.316994L10 -47.313309L15 -48.290142L20 -49.186764L25 -49.947422L30 -50.524822L35 -50.883068L40 -50.999886L45 -50.868004L50 -50.495632L55 -49.905918L60 -49.135529L65 -48.232361L70 -47.252575L75 -46.25708L80 -45.307777L85 -44.463692L90 -43.777298L95 -43.291279L100 -43.035847L105 -43.02689L110 -43.264961L115 -43.73526"/>
+	<path fill="#2267A7" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -39.585625L-110 -39.912785L-105 -39.996674L-100 -39.832062L-95 -39.429195L-90 -38.813118L-85 -38.022133L-80 -37.105423L-75 -36.119984L-70 -35.127083L-65 -34.188454L-60 -33.362461L-55 -32.700459L-50 -32.243603L-45 -32.020302L-40 -32.044441L-35 -32.314518L-30 -32.81374L-25 -33.511066L-20 -34.363144L-15 -35.316994L-10 -36.313309L-5 -37.290142L0 -38.186764L5 -38.947422L10 -39.524822L15 -39.883068L20 -39.999886L25 -39.868004L30 -39.495632L35 -38.905918L40 -38.135529L45 -37.232361L50 -36.252575L55 -35.25708L60 -34.307777L65 -33.463692L70 -32.777298L75 -32.291279L80 -32.035847L85 -32.02689L90 -32.264961L95 -32.73526L100 -33.408543L105 -34.24295L110 -35.1866L115 -36.180828L115 4L-115 4L-115 -39.585625Z"/>
+	<path fill="none" stroke="#6CD4FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -39.585625L-110 -39.912785L-105 -39.996674L-100 -39.832062L-95 -39.429195L-90 -38.813118L-85 -38.022133L-80 -37.105423L-75 -36.119984L-70 -35.127083L-65 -34.188454L-60 -33.362461L-55 -32.700459L-50 -32.243603L-45 -32.020302L-40 -32.044441L-35 -32.314518L-30 -32.81374L-25 -33.511066L-20 -34.363144L-15 -35.316994L-10 -36.313309L-5 -37.290142L0 -38.186764L5 -38.947422L10 -39.524822L15 -39.883068L20 -39.999886L25 -39.868004L30 -39.495632L35 -38.905918L40 -38.135529L45 -37.232361L50 -36.252575L55 -35.25708L60 -34.307777L65 -33.463692L70 -32.777298L75 -32.291279L80 -32.035847L85 -32.02689L90 -32.264961L95 -32.73526L100 -33.408543L105 -34.24295L110 -35.1866L115 -36.180828"/>
+	<path fill="#14556A" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -28.429195L-110 -27.813118L-105 -27.022133L-100 -26.105423L-95 -25.119982L-90 -24.127081L-85 -23.188456L-80 -22.362461L-75 -21.700457L-70 -21.243603L-65 -21.020302L-60 -21.044441L-55 -21.314516L-50 -21.813738L-45 -22.511066L-40 -23.363144L-35 -24.316992L-30 -25.313309L-25 -26.290144L-20 -27.186764L-15 -27.947422L-10 -28.524824L-5 -28.88307L0 -28.999884L5 -28.868006L10 -28.495632L15 -27.905918L20 -27.135529L25 -26.232363L30 -25.252573L35 -24.25708L40 -23.307779L45 -22.463692L50 -21.777298L55 -21.291279L60 -21.035849L65 -21.02689L70 -21.264961L75 -21.735258L80 -22.408541L85 -23.242949L90 -24.186602L95 -25.180826L100 -26.163809L105 -27.074432L110 -27.856077L115 -28.460144L115 4L-115 4L-115 -28.429195Z"/>
+	<path fill="none" stroke="#6CD4FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -28.429195L-110 -27.813118L-105 -27.022133L-100 -26.105423L-95 -25.119982L-90 -24.127081L-85 -23.188456L-80 -22.362461L-75 -21.700457L-70 -21.243603L-65 -21.020302L-60 -21.044441L-55 -21.314516L-50 -21.813738L-45 -22.511066L-40 -23.363144L-35 -24.316992L-30 -25.313309L-25 -26.290144L-20 -27.186764L-15 -27.947422L-10 -28.524824L-5 -28.88307L0 -28.999884L5 -28.868006L10 -28.495632L15 -27.905918L20 -27.135529L25 -26.232363L30 -25.252573L35 -24.25708L40 -23.307779L45 -22.463692L50 -21.777298L55 -21.291279L60 -21.035849L65 -21.02689L70 -21.264961L75 -21.735258L80 -22.408541L85 -23.242949L90 -24.186602L95 -25.180826L100 -26.163809L105 -27.074432L110 -27.856077L115 -28.460144"/>
+	<path fill="#386484" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -14.119982L-110 -13.127082L-105 -12.188455L-100 -11.362461L-95 -10.700458L-90 -10.243603L-85 -10.020303L-80 -10.044441L-75 -10.314517L-70 -10.813738L-65 -11.511065L-60 -12.363143L-55 -13.316993L-50 -14.313308L-45 -15.290144L-40 -16.186764L-35 -16.947422L-30 -17.524824L-25 -17.88307L-20 -17.999884L-15 -17.868006L-10 -17.495632L-5 -16.905918L0 -16.135529L5 -15.232362L10 -14.252573L15 -13.25708L20 -12.307778L25 -11.463691L30 -10.777299L35 -10.291279L40 -10.035849L45 -10.026891L50 -10.264961L55 -10.735258L60 -11.408541L65 -12.242949L70 -13.186601L75 -14.180826L80 -15.163809L85 -16.074432L90 -16.856077L95 -17.460144L100 -17.849077L105 -17.998692L110 -17.899689L115 -17.558222L115 4L-115 4L-115 -14.119982Z"/>
+	<path fill="none" stroke="#6CD4FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 -14.119982L-110 -13.127082L-105 -12.188455L-100 -11.362461L-95 -10.700458L-90 -10.243603L-85 -10.020303L-80 -10.044441L-75 -10.314517L-70 -10.813738L-65 -11.511065L-60 -12.363143L-55 -13.316993L-50 -14.313308L-45 -15.290144L-40 -16.186764L-35 -16.947422L-30 -17.524824L-25 -17.88307L-20 -17.999884L-15 -17.868006L-10 -17.495632L-5 -16.905918L0 -16.135529L5 -15.232362L10 -14.252573L15 -13.25708L20 -12.307778L25 -11.463691L30 -10.777299L35 -10.291279L40 -10.035849L45 -10.026891L50 -10.264961L55 -10.735258L60 -11.408541L65 -12.242949L70 -13.186601L75 -14.180826L80 -15.163809L85 -16.074432L90 -16.856077L95 -17.460144L100 -17.849077L105 -17.998692L110 -17.899689L115 -17.558222"/>
+	<path fill="#153550" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 0.29954284L-110 0.75639743L-105 0.97969741L-100 0.95555907L-95 0.68548322L-90 0.18626189L-85 -0.51106578L-80 -1.3631433L-75 -2.3169928L-70 -3.3133082L-65 -4.2901435L-60 -5.1867642L-55 -5.9474225L-50 -6.5248241L-45 -6.8830695L-40 -6.9998841L-35 -6.8680058L-30 -6.4956331L-25 -5.9059191L-20 -5.135529L-15 -4.2323623L-10 -3.252573L-5 -2.2570801L0 -1.3077784L5 -0.46369079L10 0.2227014L15 0.70872164L20 0.9641515L25 0.97310966L30 0.73503911L35 0.26474187L40 -0.40854117L45 -1.2429485L50 -2.1866009L55 -3.1808264L60 -4.1638093L65 -5.0744319L70 -5.8560762L75 -6.460144L80 -6.8490763L85 -6.998692L90 -6.8996882L95 -6.5582209L100 -5.9955206L105 -5.246573L110 -4.357945L115 -3.384886L115 4L-115 4L-115 0.29954284Z"/>
+	<path fill="none" stroke="#6CD4FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-115 0.29954284L-110 0.75639743L-105 0.97969741L-100 0.95555907L-95 0.68548322L-90 0.18626189L-85 -0.51106578L-80 -1.3631433L-75 -2.3169928L-70 -3.3133082L-65 -4.2901435L-60 -5.1867642L-55 -5.9474225L-50 -6.5248241L-45 -6.8830695L-40 -6.9998841L-35 -6.8680058L-30 -6.4956331L-25 -5.9059191L-20 -5.135529L-15 -4.2323623L-10 -3.252573L-5 -2.2570801L0 -1.3077784L5 -0.46369079L10 0.2227014L15 0.70872164L20 0.9641515L25 0.97310966L30 0.73503911L35 0.26474187L40 -0.40854117L45 -1.2429485L50 -2.1866009L55 -3.1808264L60 -4.1638093L65 -5.0744319L70 -5.8560762L75 -6.460144L80 -6.8490763L85 -6.998692L90 -6.8996882L95 -6.5582209L100 -5.9955206L105 -5.246573L110 -4.357945L115 -3.384886"/>
+	<ellipse fill="#2267A7" transform="matrix(1.08 0 0 1.08 1280 397)" cx="0" cy="-89.330002" rx="42" ry="42"/>
+	<path fill="#2267A7" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-36 -110.33L0 -192.33L36 -110.33L-36 -110.33Z"/>
+	<path fill="#6CD4FE" transform="matrix(1.08 0 0 1.08 1280 397)" d="M-36 -110.33L0 -192.33L-14 -101.33L-6 -62.330006L-28 -75.330002L-36 -110.33Z"/>
+	<ellipse fill="#F2FBEF" transform="matrix(1.08 0 0 1.08 1280 397)" cx="-19" cy="-97.330002" rx="7" ry="7"/>
+	<text fill="#112F46" font-size="38" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="1158.2998" y="516">Water and air</text>
+	<text fill="#38556A" font-size="29" font-family="Segoe UI,Arial,sans-serif" x="1078.4868" y="561">Resource and pollution impacts</text>
+	<path fill="none" stroke="#00695F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M472 328L587 328"/>
+	<path fill="#00695F" transform="translate(587 328)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<path fill="none" stroke="#205C9C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M587 354L472 354"/>
+	<path fill="#205C9C" transform="matrix(-1 0 0 -1 472 354)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<path fill="none" stroke="#00695F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M972 328L1087 328"/>
+	<path fill="#00695F" transform="translate(1087 328)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<path fill="none" stroke="#205C9C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M1087 354L972 354"/>
+	<path fill="#205C9C" transform="matrix(-1 0 0 -1 972 354)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<path fill="none" stroke="#CBDDDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60 600L1500 600"/>
+	<text fill="#00695F" font-size="23" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="60" y="657">FINDING</text>
+	<text fill="#112F46" font-size="42" font-family="Georgia,Times New Roman,serif" x="58" y="717">Benefits depend on</text>
+	<text fill="#112F46" font-size="42" font-family="Georgia,Times New Roman,serif" x="58" y="765">coordination</text>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="31" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="0" y="42">Energy and water</text>
+	<path fill="none" stroke="#00695F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M277 32L347 32"/>
+	<path fill="#00695F" transform="matrix(1.03 0 0 1.03 977.41 649.96)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<ellipse fill="#00695F" fill-opacity="0.20784314" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="32" rx="9" ry="9"/>
+	<ellipse fill="#00695F" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="32" rx="5" ry="5"/>
+	<ellipse fill="#F2FBEF" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="32" rx="2.6000061" ry="2.5999994"/>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="31" font-family="Segoe UI,Arial,sans-serif" x="373" y="42">Sustainability gains</text>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="32" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="0" y="120">Variable supply</text>
+	<path fill="none" stroke="#B44920" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M277 110L347 110"/>
+	<path fill="#B44920" transform="matrix(1.03 0 0 1.03 977.41 730.3)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<ellipse fill="#B44920" fill-opacity="0.20784314" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="110" rx="9" ry="9"/>
+	<ellipse fill="#B44920" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="110" rx="5" ry="5"/>
+	<ellipse fill="#F2FBEF" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="110" rx="2.6000061" ry="2.5999985"/>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="31" font-family="Segoe UI,Arial,sans-serif" x="373" y="120">Energy security risk</text>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="32" font-weight="600" font-family="Segoe UI,Arial,sans-serif" x="0" y="198">Bioenergy</text>
+	<path fill="none" stroke="#205C9C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.03 0 0 1.03 620 617)" d="M277 188L347 188"/>
+	<path fill="#205C9C" transform="matrix(1.03 0 0 1.03 977.41 810.64)" d="M-14 -8L3 0L-14 8L-14 -8Z"/>
+	<ellipse fill="#205C9C" fill-opacity="0.20784314" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="188" rx="9" ry="9"/>
+	<ellipse fill="#205C9C" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="188" rx="5" ry="5"/>
+	<ellipse fill="#F2FBEF" transform="matrix(1.03 0 0 1.03 620 617)" cx="342" cy="188" rx="2.6000061" ry="2.6000061"/>
+	<text fill="#112F46" transform="matrix(1.03 0 0 1.03 620 617)" font-size="31" font-family="Segoe UI,Arial,sans-serif" x="373" y="198">Food security risk</text>
+	<text fill="#38556A" font-size="27" font-family="Segoe UI,Arial,sans-serif" x="60" y="886">China’s net-zero scenarios • Qualitative relationships across linked systems</text>
+</svg>

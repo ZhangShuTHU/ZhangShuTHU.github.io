@@ -30,7 +30,7 @@
       }
     ],
     "duration": "1:25",
-    "film_version": "e296892842b3"
+    "film_version": "11e6f5c85e58"
   },
   "AE2026": {
     "title": "What if passenger travel needs fewer cars?",
@@ -63,7 +63,7 @@
       }
     ],
     "duration": "1:35",
-    "film_version": "ca049568b514"
+    "film_version": "93f2914dde15"
   },
   "CCR2026-2": {
     "title": "Where China's transition models agree",
@@ -96,7 +96,7 @@
       }
     ],
     "duration": "1:30",
-    "film_version": "72385cd6e945"
+    "film_version": "c6c6ff2e75d7"
   },
   "Energy2026": {
     "title": "Can a net-zero grid meet peak demand?",
@@ -129,7 +129,7 @@
       }
     ],
     "duration": "1:27",
-    "film_version": "8dc91e712526"
+    "film_version": "e9ef10adbe5f"
   },
   "EST2026": {
     "title": "Net zero across the water–energy–food nexus",
@@ -162,7 +162,7 @@
       }
     ],
     "duration": "1:33",
-    "film_version": "c85563169e05"
+    "film_version": "81df54399d18"
   },
   "NC2026": {
     "title": "Planning a flexible grid at hourly resolution",
@@ -195,7 +195,7 @@
       }
     ],
     "duration": "1:33",
-    "film_version": "7d9c27d9a324"
+    "film_version": "5886a5d0fe34"
   },
   "CCR2026": {
     "title": "What would it take to scale up CCUS?",
@@ -228,7 +228,7 @@
       }
     ],
     "duration": "1:32",
-    "film_version": "46cd102bcfe3"
+    "film_version": "4cdbc500f900"
   },
   "NC2025": {
     "title": "Clean power uses different metals depending on design",
@@ -261,7 +261,7 @@
       }
     ],
     "duration": "1:34",
-    "film_version": "3bb119ce087b"
+    "film_version": "aec99e28ff00"
   },
   "JECC2025": {
     "title": "Coordinating provincial power-sector transitions",
@@ -294,7 +294,7 @@
       }
     ],
     "duration": "1:30",
-    "film_version": "bd548b836c6c"
+    "film_version": "815076f9e105"
   },
   "AE2024": {
     "title": "Where China’s electricity may travel in 2060",
@@ -327,7 +327,7 @@
       }
     ],
     "duration": "1:31",
-    "film_version": "b0cb47983246"
+    "film_version": "5db71d0c7946"
   },
   "NS2024": {
     "title": "When climate action helps or strains other goals",
@@ -360,7 +360,7 @@
       }
     ],
     "duration": "1:30",
-    "film_version": "802bb257c956"
+    "film_version": "821e239a61bc"
   },
   "iScience2023": {
     "title": "Planning a shared CO₂ transport network",
@@ -393,7 +393,7 @@
       }
     ],
     "duration": "1:33",
-    "film_version": "60b065c5e387"
+    "film_version": "9b6253d76f8a"
   },
   "RSER2022": {
     "title": "Different routes for industrial decarbonization",
@@ -426,7 +426,7 @@
       }
     ],
     "duration": "1:28",
-    "film_version": "50ce84256a5a"
+    "film_version": "3ad36af503f9"
   },
   "Engineering2022": {
     "title": "The consequences of peaking earlier",
@@ -459,7 +459,7 @@
       }
     ],
     "duration": "1:25",
-    "film_version": "ed7c98274c32"
+    "film_version": "6a56d068a61d"
   },
   "NC2022": {
     "title": "How much can Chinese net-zero pathways vary?",
@@ -492,7 +492,7 @@
       }
     ],
     "duration": "1:25",
-    "film_version": "32bed4693c5a"
+    "film_version": "35f366f11b1f"
   },
   "EST2021": {
     "title": "How CO₂ capture volume changes pipeline needs",
@@ -525,7 +525,7 @@
       }
     ],
     "duration": "1:26",
-    "film_version": "1c052a96beb0"
+    "film_version": "b4e96ed1ead9"
   },
   "ICAE2020": {
     "title": "Why grid storage switches from night to day",
@@ -558,7 +558,7 @@
       }
     ],
     "duration": "1:30",
-    "film_version": "8d2be4a02bce"
+    "film_version": "c811ecc4cd23"
   },
   "AE2020": {
     "title": "Turning load quantiles into full forecasts",
@@ -591,7 +591,7 @@
       }
     ],
     "duration": "1:29",
-    "film_version": "791ddddd621f"
+    "film_version": "8be8ae3c5983"
   },
   "EFC2022": {
     "title": "Electrification means different things across sectors",
@@ -624,7 +624,7 @@
       }
     ],
     "duration": "1:27",
-    "film_version": "a73b967e505c"
+    "film_version": "d5f735fb5b8d"
   },
   "THESIS2024": {
     "title": "Putting flexibility, resource trade-offs and uncertainty together",
@@ -657,7 +657,7 @@
       }
     ],
     "duration": "1:35",
-    "film_version": "733c0884ee05"
+    "film_version": "8023d3cc0915"
   },
   "NCC2027": {
     "title": "Why mitigation timing matters for sustainable development",
@@ -690,6 +690,6 @@
       }
     ],
     "duration": "2:26",
-    "film_version": "c98e46f85157"
+    "film_version": "a48710c3c44c"
   }
 }
