@@ -1,5 +1,5 @@
 {
-  "NC2026-2": {
+  "NC2027": {
     "title": "Part-load operation hides coal emissions",
     "desc": "Monthly coal-unit records show a nonlinear rise in emissions intensity at low utilisation. The model attributes 0.1029 Gt CO₂ to lower output factors in China in 2023.",
     "source": "Accepted manuscript abstract in the archive; schematic response (no fitted curve reproduced)."

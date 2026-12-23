@@ -1,12 +1,12 @@
 {
-  "NC2026-2": {
+  "NC2027": {
     "title": "The hidden emissions of flexible coal",
     "variant": "curve",
     "problem": "Monthly unit data",
     "method": "Nonlinear efficiency losses",
     "result": "0.1029 Gt CO₂",
     "note": "Estimated additional coal-power emissions, China, 2023",
-    "source": "https://zhang-shu.top/publications/#NC2026-2",
+    "source": "https://zhang-shu.top/publications/#NC2027",
     "scenes": [
       {
         "chapter": "Lower output, higher intensity",
