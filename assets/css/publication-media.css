@@ -20,9 +20,43 @@ html[data-mode="dark"] .faculty-archive {
     --pub-figure-line: #78969f;
   }
 }
-.faculty-archive .archive-masthead {
+.post.faculty-archive .archive-masthead {
   min-height: 0;
-  padding-block: clamp(1rem, 4vw, 2.5rem);
+  padding-block: 1rem;
+}
+.faculty-archive .archive-main .archive-toolbar {
+  padding-block: 0.25rem;
+  row-gap: 0.4rem;
+}
+.faculty-archive .archive-filter label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.faculty-archive .archive-main .archive-meta {
+  gap: 0.2rem 0.8rem;
+  font-size: 0.875rem;
+}
+.faculty-archive .archive-meta .archive-compact {
+  font-size: inherit;
+}
+.faculty-archive .archive-main .archive-sections {
+  padding-block: 0;
+  margin: 0;
+}
+.faculty-archive #publication-results h2.bibliography:first-child {
+  margin-block-start: 0.55rem;
+}
+@media (max-width: 42rem) {
+  .faculty-archive .archive-main .archive-meta {
+    gap: 0.15rem 0.5rem;
+  }
+  .faculty-archive .archive-status {
+    position: absolute;
+    clip-path: inset(50%);
+  }
 }
 .faculty-archive .archive-masthead h1 {
   margin-block: 0;
@@ -74,10 +108,6 @@ html[data-mode="dark"] .faculty-archive {
 }
 .faculty-archive .archive-brief {
   margin-top: 0.4rem;
-}
-.faculty-archive .archive-brief__langs {
-  font-size: 0.72rem;
-  font-weight: 500;
 }
 .faculty-archive .archive-brief video {
   max-width: 100%;
@@ -148,11 +178,54 @@ html[data-mode="dark"] .faculty-archive {
   font-size: 0.78rem;
   line-height: 1.4;
 }
-.faculty-archive .archive-results--compact .archive-media-row {
-  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.24fr);
+/* Expand the selected paper without changing the reading width of its neighbours. */
+.faculty-archive #publication-results ol.bibliography > li:not(:has(.archive-media[open])) {
+  margin-block: 0;
+  padding-block: 0.8rem;
 }
-.faculty-archive .archive-results--compact .archive-media-row .title {
-  font-size: clamp(1rem, 1.6vw, 1.24rem);
+.faculty-archive #publication-results .archive-media-row:not(:has(.archive-media[open])) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+.faculty-archive #publication-results .archive-media-row:not(:has(.archive-media[open])) .title {
+  font-size: clamp(1rem, 1.55vw, 1.18rem);
+  line-height: 1.32;
+}
+.faculty-archive #publication-results .archive-media-row .links.archive-actions {
+  margin-block: 0.15rem 0;
+  gap: 0 0.48rem;
+}
+.faculty-archive #publication-results .archive-media-row:not(:has(.archive-media[open])) :is(.title, .author, .periodical) {
+  max-width: none;
+  margin-block: 0;
+}
+.faculty-archive #publication-results .archive-media-row:not(:has(.archive-media[open])) .author {
+  margin-top: 0.22rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.faculty-archive #publication-results summary[hidden] {
+  display: none;
+}
+.faculty-archive #publication-results .film-play-mark {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+.faculty-archive #publication-results .archive-media-row .archive-actions > :is(a, button),
+.faculty-archive #publication-results :is(.archive-media, .archive-brief) > summary {
+  padding-block: 0.15rem;
+  min-height: 2rem;
+  border: 0;
+}
+.faculty-archive #publication-results .archive-brief {
+  margin: 0;
+}
+@media (pointer: coarse) {
+  .faculty-archive #publication-results .archive-media-row .archive-actions > :is(a, button),
+  .faculty-archive #publication-results :is(.archive-media, .archive-brief) > summary {
+    min-height: 2.5rem;
+  }
 }
 @media (max-width: 720px) {
   .faculty-archive .archive-results .archive-media-row {
@@ -476,7 +549,7 @@ html[data-theme="dark"] .theme-plate .theme-plate__dark {
   color: var(--pigment);
 }
 @media (min-width: 1000px) {
-  .faculty-archive .archive-results:not(.archive-results--compact) .archive-media-row:has(.review-figure) {
+  .faculty-archive .archive-results .archive-media-row:has(.archive-media[open]) {
     grid-template-columns: minmax(0, 0.73fr) minmax(0, 1.27fr);
   }
 }
