@@ -18,7 +18,7 @@ nav_order: 1
     </div>
   </div>
   <div class="archive-meta">
-    <button type="button" class="academic-interactive archive-compact" data-archive-compact hidden aria-pressed="false">Compact list</button>
+    <button type="button" class="academic-interactive archive-compact" data-archive-compact hidden aria-pressed="true">Expand figures</button>
     <p class="archive-status" role="status" aria-live="polite" aria-atomic="true" data-publications-status hidden></p>
     <details class="archive-source">
       <summary>Citation sources</summary>
@@ -50,6 +50,6 @@ nav_order: 1
   <button type="button" data-publications-clear class="academic-interactive">Clear filter</button>
 </div>
 
-<div id="publication-results" class="publications archive-results">
+<div id="publication-results" class="publications archive-results archive-results--compact">
   {{ grouped_publications }}
 </div>

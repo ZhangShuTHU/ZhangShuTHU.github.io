@@ -56,6 +56,44 @@ if (archive) {
     updateResults();
   };
 
+  // Keep native disclosures for readers without JS. With JS, put both controls
+  // beside Abstract and Cite, leaving the media in its original reading order.
+  for (const row of rows) {
+    const actions = row.querySelector(".archive-actions");
+    if (!actions) continue;
+    for (const [selector, kind, label] of [
+      ["[data-archive-graphic]", "figure", "Figure"],
+      [".archive-brief", "film", "Film"],
+    ]) {
+      const detail = row.querySelector(selector);
+      if (!detail) continue;
+      const summary = detail.querySelector("summary");
+      const button = document.createElement("button");
+      detail.id = `${actions.closest("[id]").id}-media-${kind}`;
+      button.type = "button";
+      button.className = "archive-action academic-interactive";
+      button.textContent = label;
+      button.setAttribute("aria-controls", detail.id);
+      button.setAttribute("aria-label", `${label} · ${summary.textContent.trim()}`);
+      const mark = summary.querySelector(".film-play-mark")?.cloneNode(true);
+      if (mark) button.prepend(mark);
+      else {
+        const chevron = document.createElement("span");
+        chevron.className = "archive-action__chevron";
+        button.append(chevron);
+      }
+      const sync = () => button.setAttribute("aria-expanded", String(detail.open));
+      button.addEventListener("click", () => {
+        detail.open = !detail.open;
+        sync();
+      });
+      detail.addEventListener("toggle", sync);
+      sync();
+      actions.append(button);
+      summary.hidden = true;
+    }
+  }
+
   const compact = toolbar.querySelector("[data-archive-compact]");
   const graphics = [...root.querySelectorAll("[data-archive-graphic]")];
   if (compact && graphics.length) {
@@ -65,6 +103,7 @@ if (archive) {
       compact.textContent = closed ? "Expand figures" : "Compact list";
       root.classList.toggle("archive-results--compact", closed);
     };
+    syncCompact();
     compact.hidden = false;
     compact.addEventListener("click", () => {
       const open = graphics.every((detail) => !detail.open);
@@ -213,7 +252,7 @@ if (archive) {
         close(button, panel);
         return;
       }
-      for (const other of button.closest(".archive-actions").querySelectorAll('[aria-expanded="true"]')) {
+      for (const other of button.closest(".archive-actions").querySelectorAll('[data-publication-panel][aria-expanded="true"]')) {
         const previousPanel = document.getElementById(other.getAttribute("aria-controls"));
         if (previousPanel) close(other, previousPanel);
       }
