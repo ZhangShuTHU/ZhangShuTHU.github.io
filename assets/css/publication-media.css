@@ -429,15 +429,22 @@ html[data-theme="dark"] .faculty-archive {
   border: 0;
   box-shadow: none;
 }
-.faculty-archive .archive-citation-stat {
+.faculty-archive .archive-citation-stat,
+.publications ol.bibliography li .badges span.archive-citation-stat {
   color: var(--pub-muted);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-family: var(--site-sans);
 }
-.faculty-archive .archive-citation-stat strong {
+.faculty-archive .archive-citation-stat strong,
+.publications ol.bibliography li .badges span.archive-citation-stat strong {
   color: var(--pub-text);
-  font-weight: 680;
+  font-weight: 650;
   margin-inline-start: 0.16em;
+}
+html[data-theme="dark"] .faculty-archive .badges img,
+html[data-theme="dark"] .faculty-archive .badges .__dimensions_badge_embed__ {
+  filter: brightness(0.8) contrast(0.94);
+  border-radius: 3px;
 }
 .faculty-archive .badges:has(.archive-citation-stat) {
   display: flex;

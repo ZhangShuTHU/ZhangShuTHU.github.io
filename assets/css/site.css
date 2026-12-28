@@ -601,7 +601,7 @@ html .post .cv-pdf-controls .icon-btn {
 }
 
 /* A flow footer never obscures papers or PDF controls. */
-footer.fixed-bottom {
+body > footer {
   position: static;
   margin-top: 64px;
   border-top: 1px solid var(--site-line);
@@ -609,7 +609,7 @@ footer.fixed-bottom {
   padding-block: 24px;
 }
 
-footer.fixed-bottom :is(.container, a) {
+body > footer :is(.container, a) {
   color: var(--site-muted);
 }
 
@@ -800,7 +800,7 @@ footer.fixed-bottom :is(.container, a) {
   .post article .project-metadata dd:not(:last-child) {
     margin-bottom: 0.75rem;
   }
-  footer.fixed-bottom {
+  body > footer {
     margin-top: 40px;
   }
 }

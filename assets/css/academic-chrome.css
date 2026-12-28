@@ -177,18 +177,14 @@ body.fixed-top-nav {
   }
 }
 
-body:has(> footer.fixed-bottom) {
-  padding-bottom: 0;
-}
-
-footer.fixed-bottom {
+body > footer {
   position: static;
   background: var(--acad-surface, var(--site-surface));
   border-top: 1px solid var(--acad-line, var(--site-line));
   padding-block: 24px max(24px, env(safe-area-inset-bottom));
 }
 
-footer.fixed-bottom .container {
+body > footer .container {
   padding: 0 20px;
   font-size: 0.8125rem;
   line-height: 1.65;
@@ -196,7 +192,7 @@ footer.fixed-bottom .container {
   text-wrap: balance;
 }
 
-footer.fixed-bottom a {
+body > footer a {
   color: var(--acad-accent, var(--site-link));
 }
 
