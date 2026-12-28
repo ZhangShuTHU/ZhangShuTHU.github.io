@@ -90,7 +90,7 @@
 - title: Research Grants & Funding
   type: grouped_grants
   groups:
-    - label: As Principal Investigator
+    - label: As PI or co-PI
       items:
         - period: Jan 2027 – Dec 2028
           funder: NSFC International (Regional) Cooperation and Exchange Program

@@ -108,7 +108,7 @@ layout: default
       {% assign image_stem = page.img | split: '.' | first %}
       <div class="project-detail-visual" aria-hidden="true">
         <picture>
-          {% if page.project_image_width >= 800 %}
+          {% if site.imagemagick.enabled and site.imagemagick.output_formats.webp and page.project_image_width >= 800 %}
             <source
               type="image/webp"
               srcset="{{ image_stem | append: '-480.webp' | relative_url }} 480w, {{ image_stem | append: '-800.webp' | relative_url }} 800w"

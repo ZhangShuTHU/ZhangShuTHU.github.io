@@ -2,6 +2,11 @@
 layout: default
 ---
 <div class="post utility-page utility-{{ page.utility_kind | default: 'generic' }}" lang="{{ page.lang | default: site.lang }}">
+  {% if page.utility_kind == 'news-detail' %}
+    <nav class="utility-breadcrumb utility-breadcrumb--top" aria-label="News navigation">
+      <a class="utility-back academic-interactive" href="{{ '/news/' | relative_url }}"><span class="link-arrow" aria-hidden="true">←</span> All news</a>
+    </nav>
+  {% endif %}
   <div class="post-header utility-masthead">
     {% if page.utility_eyebrow %}
       <p class="utility-kicker">{{ page.utility_eyebrow | escape }}</p>

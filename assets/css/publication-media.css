@@ -443,7 +443,7 @@ html[data-theme="dark"] .faculty-archive {
 }
 html[data-theme="dark"] .faculty-archive .badges img,
 html[data-theme="dark"] .faculty-archive .badges .__dimensions_badge_embed__ {
-  filter: brightness(0.88) contrast(0.96);
+  filter: brightness(0.8) contrast(0.94);
   border-radius: 3px;
 }
 .faculty-archive .badges:has(.archive-citation-stat) {

@@ -24,7 +24,6 @@ body > [role="main"] {
   width: 100%;
 }
 
-footer.fixed-bottom,
 body > footer {
   flex-shrink: 0;
   margin-top: clamp(3rem, 6vw, 4.5rem);
@@ -191,7 +190,7 @@ body > footer {
   padding-block: clamp(2.25rem, 4.5vw, 3.6rem);
 }
 
-/* Light hero gradient: matches baseline academic-daylight.css (inherited when not overridden). */
+/* Light hero gradient: preserves baseline academic-daylight.css (desktop darkening band >= 42.01rem, mobile unshaded). */
 html:root:not([data-theme="dark"]) .research-home > .post-header::before {
   content: "";
   position: absolute;
@@ -200,7 +199,13 @@ html:root:not([data-theme="dark"]) .research-home > .post-header::before {
   width: 100vw;
   transform: translateX(-50%);
   pointer-events: none;
-  background: linear-gradient(180deg, transparent 42%, rgb(4 40 27 / 42%) 67%, rgb(4 40 27 / 45%)), var(--faculty-hero-bg);
+  background: var(--faculty-hero-bg);
+}
+
+@media (min-width: 42.01rem) {
+  html:root:not([data-theme="dark"]) .research-home > .post-header::before {
+    background: linear-gradient(180deg, transparent 42%, rgb(4 40 27 / 42%) 67%, rgb(4 40 27 / 45%)), var(--faculty-hero-bg);
+  }
 }
 
 /* Dark hero gradient: preserves exact currently rendered live dark homepage hero background. */
@@ -612,6 +617,9 @@ html[data-mode="dark"] .research-home > .post-header::before {
 
 .post .project-feature-visual,
 .post .project-detail-visual {
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
   border: 1px solid var(--site-line);
   border-radius: 2px;
   box-shadow: none;
@@ -619,11 +627,60 @@ html[data-mode="dark"] .research-home > .post-header::before {
   background-color: #fff;
 }
 
+.post .project-feature-visual img,
+.post .project-detail-visual img,
+.post .project-detail-visual picture {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 html[data-theme="dark"] .post .project-feature-visual,
 html[data-theme="dark"] .post .project-detail-visual {
-  background-color: #f3f5f8;
+  background-color: #d6dde7;
   border-color: var(--site-line);
-  opacity: 0.92;
+  filter: brightness(0.9);
+}
+
+/* Keep arrow glyphs crisp and un-underlined on action/navigation links. */
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a) {
+  text-decoration: none;
+}
+
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a) .link-text,
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more) {
+  text-underline-offset: 0.22em;
+}
+
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a) :is(.project-arrow, .link-arrow, span[aria-hidden="true"]) {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a):hover {
+  text-decoration: none;
+}
+
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a):hover .link-label {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.post .utility-breadcrumb--top {
+  border-bottom: 0;
+  margin: 0.75rem 0 -0.85rem;
+}
+
+/* Tone down 404 primary button to match restrained academic styling of sibling actions. */
+.utility-not-found .utility-button--primary {
+  background: var(--site-surface) !important;
+  border-color: var(--site-link) !important;
+  color: var(--site-ink) !important;
+}
+
+.utility-not-found .utility-button--primary:hover {
+  background: var(--site-raised) !important;
+  color: var(--site-link) !important;
 }
 
 .post .project-summary-links {

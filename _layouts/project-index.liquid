@@ -9,7 +9,7 @@ layout: default
       <p class="project-masthead-lead">{{ page.description | escape }}</p>
     </div>
     <a class="project-link project-masthead-link academic-interactive" href="#project-archive">
-      Browse archive ↓
+      <span class="link-label">Browse archive</span> <span class="project-arrow" aria-hidden="true">↓</span>
     </a>
   </div>
 
@@ -20,7 +20,7 @@ layout: default
         <h2 id="featured-project-title" lang="{{ featured.project_title_lang | default: 'en' }}">{{ featured.title | escape }}</h2>
         <p class="project-feature-summary" lang="{{ featured.project_body_lang | default: 'en' }}">{{ featured.project_summary | escape }}</p>
         <a class="project-link academic-interactive" href="{{ featured.url | relative_url }}">
-          Explore {{ featured.title | escape }}
+          <span class="link-label">Explore {{ featured.title | escape }}</span>
           <span class="project-arrow" aria-hidden="true">→</span>
         </a>
       </div>
@@ -60,7 +60,7 @@ layout: default
                       href="{{ entry.url | relative_url }}"
                       lang="{{ entry.project_title_lang | default: 'en' }}"
                     >
-                      {{ entry.title | escape }}
+                      <span class="link-label">{{ entry.title | escape }}</span>
                       <span class="project-arrow" aria-hidden="true">→</span>
                     </a>
                   </h4>
@@ -82,12 +82,12 @@ layout: default
     <ul role="list">
       <li>
         <a class="project-link academic-interactive" href="{{ '/Summary/' | relative_url }}"
-          >English project summary →</a
+          ><span class="link-label">English project summary</span> <span class="project-arrow" aria-hidden="true">→</span></a
         >
       </li>
       <li>
         <a class="project-link academic-interactive" href="{{ '/SummaryCN/' | relative_url }}" lang="zh-CN"
-          >中文项目列表 →</a
+          ><span class="link-label">中文项目列表</span> <span class="project-arrow" aria-hidden="true">→</span></a
         >
       </li>
     </ul>
