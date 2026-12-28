@@ -48,12 +48,14 @@
 {% if site.plugins contains 'al_icons' %}
   {% include plugins/al_icons_styles.liquid %}
 {% endif %}
-<link
-  defer
-  rel="stylesheet"
-  type="text/css"
-  href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
->
+{% if site.third_party_libraries.google_fonts.url.fonts and site.third_party_libraries.google_fonts.url.fonts != '' %}
+  <link
+    defer
+    rel="stylesheet"
+    type="text/css"
+    href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
+  >
+{% endif %}
 
 <!-- Code Syntax Highlighting -->
 <link
@@ -120,9 +122,6 @@
   <link rel="apple-touch-icon" href="{{ apple_touch_icon_url }}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
-{% if page.layout == 'cv' and site.plugins contains 'al_folio_cv' and site.al_folio.features.cv.enabled != false %}
-  <link rel="stylesheet" href="{{ '/assets/css/al-folio-cv.css' | relative_url | bust_file_cache }}">
-{% endif %}
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 {% if page.utility_alternate %}
   <link rel="alternate" hreflang="{{ page.utility_alternate_lang }}" href="{{ page.utility_alternate | absolute_url }}">
@@ -237,14 +236,13 @@
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-foundation.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-chrome.css' | relative_url | bust_file_cache }}">
-<link rel="stylesheet" href="{{ '/assets/css/academic-home.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-research.css' | relative_url | bust_file_cache }}">
-<link rel="stylesheet" href="{{ '/assets/css/academic-composition.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-daylight.css' | relative_url | bust_file_cache }}">
 <link rel="stylesheet" href="{{ '/assets/css/academic-night.css' | relative_url | bust_file_cache }}">
 
 {% if page.layout == 'publications' %}
   <link rel="stylesheet" href="{{ '/assets/css/academic-publications.css' | relative_url | bust_file_cache }}">
+  <link rel="stylesheet" href="{{ '/assets/css/publication-media.css' | relative_url | bust_file_cache }}">
 {% endif %}
 {% if page.layout == 'project' or page.layout == 'project-index' %}
   <link rel="stylesheet" href="{{ '/assets/css/academic-projects.css' | relative_url | bust_file_cache }}">
@@ -253,11 +251,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/academic-utility.css' | relative_url | bust_file_cache }}">
 {% endif %}
 {% if page.layout == 'faculty' and page.research_framework %}
-  <link rel="stylesheet" href="{{ '/assets/css/academic-journal.css' | relative_url | bust_file_cache }}">
   <link rel="stylesheet" href="{{ '/assets/css/academic-framework.css' | relative_url | bust_file_cache }}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/academic-motion.css' | relative_url | bust_file_cache }}">
-
 <link rel="stylesheet" href="{{ '/assets/css/academic-open-layout.css' | relative_url | bust_file_cache }}">
-
 <link rel="stylesheet" href="{{ '/assets/css/academic-editorial.css' | relative_url | bust_file_cache }}">

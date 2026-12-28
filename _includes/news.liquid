@@ -1,0 +1,25 @@
+<div class="news">
+  {% if site.news != blank %}
+    {% assign news_size = site.news | size %}
+    <div class="table-responsive">
+      <table class="table table-sm table-borderless">
+        {% assign news = site.news | sort: 'date' | reverse %}
+        {% if include.limit and page.announcements.limit %}
+          {% assign news_limit = page.announcements.limit %}
+        {% else %}
+          {% assign news_limit = news_size %}
+        {% endif %}
+        {% for item in news limit: news_limit %}
+          <tr>
+            <th scope="row">{{ item.date | date: '%b %Y' }}</th>
+            <td>
+              <a class="news-title" href="{{ item.url | relative_url }}">{{ item.utility_heading | default: item.title | escape }}</a>
+            </td>
+          </tr>
+        {% endfor %}
+      </table>
+    </div>
+  {% else %}
+    <p>No news so far.</p>
+  {% endif %}
+</div>

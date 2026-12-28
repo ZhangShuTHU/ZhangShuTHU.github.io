@@ -19,16 +19,16 @@ layout: default
   {% assign facts_period_label = 'Project period' %}
   {% assign facts_publication_label = 'Related publication' %}
 {% endif %}
-<div class="academic-projects project-detail">
+<div class="post academic-projects project-detail">
   <nav class="project-return" aria-label="{{ return_nav_label }}" lang="{{ body_lang }}">
     <a class="project-link academic-interactive" href="{{ '/projects/' | relative_url }}#project-archive">
       <span class="project-arrow project-arrow-back" aria-hidden="true">←</span> {{ back_label }}
     </a>
   </nav>
 
-  <div class="project-masthead project-detail-masthead">
+  <div class="post-header archive-masthead project-masthead project-detail-masthead">
     <div class="project-masthead-copy">
-      <p class="project-kicker" lang="{{ body_lang }}">{{ page.project_topic | escape }}</p>
+      <p class="project-topic-line" lang="{{ body_lang }}">{{ page.project_topic | escape }}</p>
       <h1 lang="{{ title_lang }}">{{ page.title | escape }}</h1>
       {% if page.description %}
         <p class="project-masthead-lead project-deck" lang="{{ body_lang }}">{{ page.description | escape }}</p>

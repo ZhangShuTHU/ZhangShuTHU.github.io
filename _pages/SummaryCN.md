@@ -2,13 +2,13 @@
 layout: academic-utility
 permalink: /SummaryCN/
 title: 项目列表
+utility_heading: 项目列表
 description: "科研项目及合作一览。展开项目可查看执行周期、项目编号等信息。"
 nav: false
 nav_order: 6
 lang: zh-CN
 utility_style: true
 utility_kind: summary
-utility_eyebrow: "科研档案"
 utility_alternate: /Summary/
 utility_alternate_lang: en
 ---
@@ -32,7 +32,7 @@ utility_alternate_lang: en
   <summary class="utility-project-summary utility-disclosure-control academic-interactive">
     <span class="utility-project-index" aria-hidden="true">10</span>
     <span class="utility-project-label">
-      <span class="utility-project-funder">国家自然科学基金国际(地区)合作与交流项目</span>
+      <span class="utility-project-funder">国家自然科学基金国际（地区）合作与交流项目</span>
       <span class="utility-project-title">（IIASA）全球温室气体减排与国家发展优先事项协同的净零转型路径及其系统影响评估（BRIDGE）</span>
     </span>
     <span class="utility-project-role utility-project-role--pi">项目负责人</span>
@@ -41,7 +41,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>72611547391</dd>
   <dt>项目周期</dt>
-  <dd>2027/01-2028/12</dd>
+  <dd>2027/01–2028/12</dd>
 </dl>
 </details>
 
@@ -60,7 +60,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>2026YFE0102600</dd>
   <dt>项目周期</dt>
-  <dd>2026/03-2029/02</dd>
+  <dd>2026/03–2029/02</dd>
 </dl>
 </details>
 
@@ -68,7 +68,7 @@ utility_alternate_lang: en
   <summary class="utility-project-summary utility-disclosure-control academic-interactive">
     <span class="utility-project-index" aria-hidden="true">08</span>
     <span class="utility-project-label">
-      <span class="utility-project-funder">国家自然科学基金国际(地区)合作与交流项目</span>
+      <span class="utility-project-funder">国家自然科学基金国际（地区）合作与交流项目</span>
       <span class="utility-project-title">赴港澳参加“港澳应对气候变化评估专题研讨会”</span>
     </span>
     <span class="utility-project-role utility-project-role--pi">项目负责人</span>
@@ -77,7 +77,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>72681260006</dd>
   <dt>项目周期</dt>
-  <dd>2026/03-2026/09</dd>
+  <dd>2026/03–2026/09</dd>
 </dl>
 </details>
 
@@ -94,7 +94,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>72504162</dd>
   <dt>项目周期</dt>
-  <dd>2026/01-2028/12</dd>
+  <dd>2026/01–2028/12</dd>
 </dl>
 </details>
 
@@ -117,7 +117,7 @@ utility_alternate_lang: en
   <dt>课题号</dt>
   <dd>2024ZD1406606</dd>
   <dt>课题周期</dt>
-  <dd>2024/11-2030/12</dd>
+  <dd>2024/11–2030/12</dd>
 </dl>
 </details>
 
@@ -136,7 +136,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>22JJD480001</dd>
   <dt>项目周期</dt>
-  <dd>2023/01-2025/10</dd>
+  <dd>2023/01–2025/10</dd>
 </dl>
 </details>
 
@@ -144,7 +144,7 @@ utility_alternate_lang: en
   <summary class="utility-project-summary utility-disclosure-control academic-interactive">
     <span class="utility-project-index" aria-hidden="true">04</span>
     <span class="utility-project-label">
-      <span class="utility-project-funder">国家自然科学基金重点国际(地区)合作研究项目</span>
+      <span class="utility-project-funder">国家自然科学基金重点国际（地区）合作研究项目</span>
       <span class="utility-project-title">城市能源系统可持续发展：政策设计，运营优化与市场协调</span>
     </span>
     <span class="utility-project-role">项目骨干</span>
@@ -155,7 +155,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>71961137004</dd>
   <dt>项目周期</dt>
-  <dd>2019/03-2022/02</dd>
+  <dd>2019/03–2022/02</dd>
 </dl>
 </details>
 
@@ -178,7 +178,7 @@ utility_alternate_lang: en
   <dt>课题号</dt>
   <dd>2018YFC1509006</dd>
   <dt>课题周期</dt>
-  <dd>2019/01-2021/12</dd>
+  <dd>2019/01–2021/12</dd>
 </dl>
 </details>
 
@@ -186,7 +186,7 @@ utility_alternate_lang: en
   <summary class="utility-project-summary utility-disclosure-control academic-interactive">
     <span class="utility-project-index" aria-hidden="true">02</span>
     <span class="utility-project-label">
-      <span class="utility-project-funder">国家自然科学基金重点国际(地区)合作研究项目</span>
+      <span class="utility-project-funder">国家自然科学基金重点国际（地区）合作研究项目</span>
       <span class="utility-project-title">可持续能源环境转型之路：全球和中爱能源经济环境气候多模型创新集成模拟</span>
     </span>
     <span class="utility-project-role">项目骨干</span>
@@ -197,7 +197,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>51861135102</dd>
   <dt>项目周期</dt>
-  <dd>2018/01-2021/12</dd>
+  <dd>2018/01–2021/12</dd>
 </dl>
 </details>
 
@@ -220,7 +220,7 @@ utility_alternate_lang: en
   <dt>课题号</dt>
   <dd>71690243</dd>
   <dt>课题周期</dt>
-  <dd>2017/01-2021/12</dd>
+  <dd>2017/01–2021/12</dd>
 </dl>
 </details>
 
@@ -240,7 +240,7 @@ utility_alternate_lang: en
   </summary>
 <dl class="project-metadata">
   <dt>项目周期</dt>
-  <dd>2027/01-2028/12</dd>
+  <dd>2027/01–2028/12</dd>
 </dl>
 </details>
 
@@ -259,7 +259,7 @@ utility_alternate_lang: en
   <dt>课题负责人</dt>
   <dd>陈文颖教授</dd>  
   <dt>项目周期</dt>
-  <dd>2027/01-2028/12</dd>
+  <dd>2027/01–2028/12</dd>
 </dl>
 </details>
 
@@ -276,7 +276,7 @@ utility_alternate_lang: en
   <dt>项目负责人</dt>
   <dd>周胜研究员</dd>
   <dt>项目周期</dt>
-  <dd>2026/05-2028/12</dd>
+  <dd>2026/05–2028/12</dd>
 </dl>
 </details>
 
@@ -293,7 +293,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>20253080082、20263930042</dd>
   <dt>项目周期</dt>
-  <dd>2025/09-2026/09</dd>
+  <dd>2025/09–2026/09</dd>
 </dl>
 </details>
 
@@ -316,7 +316,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>101183367</dd>
   <dt>项目周期</dt>
-  <dd>2025/01-2028/06</dd>
+  <dd>2025/01–2028/06</dd>
 </dl>
 </details>
 
@@ -333,7 +333,7 @@ utility_alternate_lang: en
   <dt>项目负责人</dt>
   <dd>陈文颖教授</dd>
   <dt>项目周期</dt>
-  <dd>2024/08-2025/05</dd>
+  <dd>2024/08–2025/05</dd>
 </dl>
 </details>
 
@@ -356,7 +356,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>14020241/2022/884157/SER/CLIMA.A.2</dd>
   <dt>项目周期</dt>
-  <dd>2023/03-2026/06</dd>
+  <dd>2023/03–2026/06</dd>
 </dl>
 </details>
 
@@ -379,7 +379,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>7202065</dd>
   <dt>项目周期</dt>
-  <dd>2021/06-2023/06</dd>
+  <dd>2021/06–2023/06</dd>
 </dl>
 </details>
 
@@ -402,7 +402,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>821471</dd>
   <dt>项目周期</dt>
-  <dd>2019/01-2023/12</dd>
+  <dd>2019/01–2023/12</dd>
 </dl>
 </details>
 
@@ -425,7 +425,7 @@ utility_alternate_lang: en
   <dt>项目号</dt>
   <dd>642147</dd>
   <dt>项目周期</dt>
-  <dd>2015/09-2019/09</dd>
+  <dd>2015/09–2019/09</dd>
 </dl>
 </details>
 

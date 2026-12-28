@@ -1,12 +1,11 @@
 ---
 layout: academic-news-post
-title: Nature Sustainability paper was featured.
+title: Nature Sustainability article featured
 date: 2024-8-27 8:00:00+0800
 inline: false
 related_posts: false
 utility_style: true
 utility_kind: news-detail
-utility_eyebrow: "Publication"
 utility_heading: "Nature Sustainability article featured"
 news_category: "Publication"
 news_summary: "The journal selected our paper on advancing sustainable development goals alongside net-zero emissions."

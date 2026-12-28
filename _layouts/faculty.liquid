@@ -20,41 +20,62 @@ layout: default
       <p class="research-affiliation">{{ page.subtitle }}</p>
     </div>
     <div class="research-claim">
-      <h2>{{ page.research | escape }}</h2>
-      <nav class="research-frontlinks" aria-label="Explore this website">
-        <a href="#selected-research">Research framework ↓</a>
-        <a href="{{ '/publications/' | relative_url }}">Publications →</a>
+      <p class="research-summary">{{ page.research | escape }}</p>
+      <nav class="research-frontlinks" aria-label="Primary links">
+        <a href="mailto:{{ site.email | escape }}">Email</a>
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid | url_encode }}">Google Scholar</a>
+        <a href="https://orcid.org/{{ site.data.socials.orcid_id | url_encode }}">ORCID</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <a href="{{ '/publications/' | relative_url }}">Publications</a>
       </nav>
     </div>
     <div class="faculty-portrait">
       {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
-      {% include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800" sizes="(max-width: 42rem) 27vw, (max-width: 75rem) 23vw, 17rem" cache_bust=true %}
+      {% include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800" sizes="(max-width: 42rem) 27vw, (max-width: 75rem) 20vw, 13rem" cache_bust=true %}
     </div>
   </div>
+
   <article>
-    {% include research-framework.liquid %}
-    <div class="academic-life">
+    <div class="academic-life academic-life--top">
       <section aria-labelledby="home-about" class="home-about" id="about">
         <h2 id="home-about">Biography</h2>
         <div class="faculty-bio">{{ content }}</div>
         <div class="academic-directory">
-          <a href="{{ '/cv/' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
-          <a href="{{ '/projects/' | relative_url }}">Research projects <span aria-hidden="true">↗</span></a>
-          <a href="{{ '/repositories/' | relative_url }}">Research code &amp; data <span aria-hidden="true">↗</span></a>
+          <a href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a>
+          <a href="{{ '/projects/' | relative_url }}">Research projects</a>
+          <a href="{{ '/repositories/' | relative_url }}">Code &amp; data</a>
         </div>
       </section>
       <section aria-labelledby="home-news" class="home-news">
         <h2 id="home-news">News</h2>
         {% include news.liquid limit=true %}
-        <a class="home-news-more" href="{{ '/news/' | relative_url }}">All news <span aria-hidden="true">↗</span></a>
+        <a class="home-news-more" href="{{ '/news/' | relative_url }}">All news →</a>
       </section>
     </div>
+
+    <section class="home-selected-pubs" id="selected-publications" aria-labelledby="selected-pubs-title">
+      <header class="section-heading">
+        <h2 id="selected-pubs-title">Selected publications</h2>
+        <a href="{{ '/publications/' | relative_url }}">All publications →</a>
+      </header>
+      <div class="selected-papers-list">
+        {% bibliography -f papers --query @*[selected=true] --group_by none --template selected-paper %}
+      </div>
+    </section>
+
+    {% include research-framework.liquid %}
+
     <section aria-labelledby="contact-heading" class="research-contact" id="contact">
       <div class="research-contact-overview">
         <h2 id="contact-heading">Contact</h2>
-        <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+        <p><a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></p>
+        <p><a href="tel:+861062772759">+86-10-62772759</a></p>
       </div>
-      <address>{{ page.profile.more_info }}</address>
+      <address>
+        <p lang="zh-CN">北京市海淀区清华大学 能科楼&nbsp;C203</p>
+        <p>Room C203, Energy Sciences Building</p>
+        <p>Tsinghua University, Beijing 100084, P.R. China</p>
+      </address>
       <nav aria-label="Research profiles" class="contact-profiles">
         <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid | url_encode }}">Google Scholar</a>
         <a href="https://orcid.org/{{ site.data.socials.orcid_id | url_encode }}">ORCID</a>

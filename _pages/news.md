@@ -1,11 +1,10 @@
 ---
 layout: academic-utility
-title: 动态/News
+title: News
 utility_heading: News
 utility_heading_zh: 动态
 utility_kind: news
 utility_style: true
-utility_eyebrow: Updates
 description: Research announcements, funding, and academic milestones.
 permalink: /news/
 ---

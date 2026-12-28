@@ -2,13 +2,14 @@
 layout: academic-utility
 permalink: /Summary/
 title: Project summary
+utility_heading: Project summary
+utility_heading_zh: 项目列表
 description: "Funded projects and research collaborations. Expand a project to see its dates and funding details."
 nav: false
 nav_order: 6
 lang: en
 utility_style: true
 utility_kind: summary
-utility_eyebrow: "Project portfolio"
 utility_alternate: /SummaryCN/
 utility_alternate_lang: zh-CN
 ---
@@ -45,7 +46,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>72611547391</dd>
   <dt>Period</dt>
-  <dd>2027/01-2028/12</dd>
+  <dd>2027/01–2028/12</dd>
 </dl>
 </details>
 
@@ -54,7 +55,7 @@ utility_alternate_lang: zh-CN
     <span class="utility-project-index" aria-hidden="true">09</span>
     <span class="utility-project-label">
       <span class="utility-project-funder">MOST National Key Research and Development Program</span>
-      <span class="utility-project-title">New pathways for China's carbonneutrality considering equitable climate responsibility and sustainable development</span>
+      <span class="utility-project-title">New pathways for China's carbon neutrality considering equitable climate responsibility and sustainable development</span>
     </span>
     <span class="utility-project-role">Member</span>
   </summary>
@@ -68,7 +69,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>2026YFE0102600</dd>
   <dt>Period</dt>
-  <dd>2026/03-2029/02</dd>
+  <dd>2026/03–2029/02</dd>
 </dl>
 </details>
 
@@ -89,7 +90,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>72681260006</dd>
   <dt>Period</dt>
-  <dd>2026/03-2026/09</dd>
+  <dd>2026/03–2026/09</dd>
 </dl>
 </details>
 
@@ -110,7 +111,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>72504162</dd>
   <dt>Period</dt>
-  <dd>2026/01-2028/12</dd>
+  <dd>2026/01–2028/12</dd>
 </dl>
 </details>
 
@@ -135,11 +136,11 @@ utility_alternate_lang: zh-CN
   <dt>Original project name</dt>
   <dd>CO2驱油与封存发展战略规划研究</dd>
   <dt>Project PI</dt>
-  <dd>Zechen Wu</dd>
+  <dd>Ninghong Jia</dd>
   <dt>Grant No.</dt>
   <dd>2024ZD1406606</dd>
   <dt>Period</dt>
-  <dd>2024/11-2030/12</dd>
+  <dd>2024/11–2030/12</dd>
 </dl>
 </details>
 
@@ -162,7 +163,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>22JJD480001</dd>
   <dt>Period</dt>
-  <dd>2023/01-2025/10</dd>
+  <dd>2023/01–2025/10</dd>
 </dl>
 </details>
 
@@ -185,7 +186,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>71961137004</dd>
   <dt>Period</dt>
-  <dd>2019/03-2022/02</dd>
+  <dd>2019/03–2022/02</dd>
 </dl>
 </details>
 
@@ -214,7 +215,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>2018YFC1509006</dd>
   <dt>Period</dt>
-  <dd>2019/01-2021/12</dd>
+  <dd>2019/01–2021/12</dd>
 </dl>
 </details>
 
@@ -237,7 +238,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>51861135102</dd>
   <dt>Period</dt>
-  <dd>2018/01-2021/12</dd>
+  <dd>2018/01–2021/12</dd>
 </dl>
 </details>
 
@@ -266,7 +267,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>71690243</dd>
   <dt>Period</dt>
-  <dd>2017/01-2021/12</dd>
+  <dd>2017/01–2021/12</dd>
 </dl>
 </details>
 
@@ -290,7 +291,7 @@ utility_alternate_lang: zh-CN
   <dt>Original project name</dt>
   <dd>多时间尺度碳排放动态优化方法研究</dd>
   <dt>Period</dt>
-  <dd>2027/01-2028/12</dd>
+  <dd>2027/01–2028/12</dd>
 </dl>
 </details>
 
@@ -317,7 +318,7 @@ utility_alternate_lang: zh-CN
   <dt>Project PI</dt>
   <dd>Wenying Chen</dd>
   <dt>Period</dt>
-  <dd>2027/01-2028/12</dd>
+  <dd>2027/01–2028/12</dd>
 </dl>
 </details>
 
@@ -338,7 +339,7 @@ utility_alternate_lang: zh-CN
   <dt>Project PI</dt>
   <dd>Sheng Zhou</dd>
   <dt>Period</dt>
-  <dd>2026/05-2028/12</dd>
+  <dd>2026/05–2028/12</dd>
 </dl>
 </details>
 
@@ -359,7 +360,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>20253080082, 20263930042</dd>
   <dt>Period</dt>
-  <dd>2025/09-2026/09</dd>
+  <dd>2025/09–2026/09</dd>
 </dl>
 </details>
 
@@ -378,7 +379,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>101183367</dd>
   <dt>Period</dt>
-  <dd>2025/01-2028/06</dd>
+  <dd>2025/01–2028/06</dd>
 </dl>
 </details>
 
@@ -399,7 +400,7 @@ utility_alternate_lang: zh-CN
   <dt>Project PI</dt>
   <dd>Wenying Chen</dd>
   <dt>Period</dt>
-  <dd>2024/08-2025/05</dd>
+  <dd>2024/08–2025/05</dd>
 </dl>
 </details>
 
@@ -418,7 +419,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>14020241/2022/884157/SER/CLIMA.A.2</dd>
   <dt>Period</dt>
-  <dd>2023/03-2026/06</dd>
+  <dd>2023/03–2026/06</dd>
 </dl>
 </details>
 
@@ -437,7 +438,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>7202065</dd>
   <dt>Period</dt>
-  <dd>2021/06-2023/06</dd>
+  <dd>2021/06–2023/06</dd>
 </dl>
 </details>
 
@@ -456,7 +457,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>821471</dd>
   <dt>Period</dt>
-  <dd>2019/01-2023/12</dd>
+  <dd>2019/01–2023/12</dd>
 </dl>
 </details>
 
@@ -475,7 +476,7 @@ utility_alternate_lang: zh-CN
   <dt>Grant No.</dt>
   <dd>642147</dd>
   <dt>Period</dt>
-  <dd>2015/09-2019/09</dd>
+  <dd>2015/09–2019/09</dd>
 </dl>
 </details>
 

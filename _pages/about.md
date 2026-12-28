@@ -1,10 +1,10 @@
 ---
 layout: faculty
-title: 关于/About
+title: About
 permalink: /
 name_zh: 张枢
-position: Assistant professor
-research: Modeling pathways to net zero
+position: Assistant Professor
+research: Energy systems modeling, decarbonization pathways, and the climate–land–energy–water nexus.
 subtitle: >-
   <a href='https://www.3e.tsinghua.edu.cn/en/'>Institute of Energy, Environment and Economy</a>, <a href='https://www.tsinghua.edu.cn/en/'>Tsinghua University</a>
 
@@ -30,6 +30,8 @@ research_framework: true
 social: false # includes social icons at the bottom of the page
 ---
 
-I earned my Ph.D. in Management at Tsinghua University under the supervision of Prof. <a href="https://www.3e.tsinghua.edu.cn/en/article/158">Wenying Chen</a>. I also earned a B.Eng. in Electrical Engineering, supervised by Prof. <a href="https://www.eea.tsinghua.edu.cn/en/faculties/cqkang.htm">Chongqing Kang</a>, and a B.Econ. in Economics at Tsinghua.
+I am an Assistant Professor at the Institute of Energy, Environment and Economy, Tsinghua University. My research examines energy-system decarbonization pathways and interactions across energy, land, water, and air quality systems, developing China TIMES and probabilistic frameworks to evaluate cross-sector synergies and transition feasibility.
+
+I earned my Ph.D. in Management Science and Engineering at Tsinghua University under the supervision of Prof. <a href="https://www.3e.tsinghua.edu.cn/en/article/158">Wenying Chen</a>. Previously, I received a B.Eng. in Electrical Engineering, supervised by Prof. <a href="https://www.eea.tsinghua.edu.cn/en/faculties/cqkang.htm">Chongqing Kang</a>, a B.Econ. in Economics, and a minor in Finance at Tsinghua.
 
 From March 2022 to April 2023, I was a visiting research scholar at the International Institute for Applied Systems Analysis (IIASA), where my advisor was Prof. <a href="https://iiasa.ac.at/staff/volker-krey">Volker Krey</a>.

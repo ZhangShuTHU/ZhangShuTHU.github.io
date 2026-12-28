@@ -1,12 +1,14 @@
 ---
 layout: academic-utility
+utility_heading: Research code & data
+utility_heading_zh: 代码与数据
 utility_kind: resources
 utility_style: true
 permalink: /repositories/
-title: "Research code & data"
-description: "Public code, data, and model resources used in my published research."
-nav: false
-nav_order: 4
+title: "Code & Data"
+description: "Public code, data, and model resources used in published research."
+nav: true
+nav_order: 3
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/academic-resources.css' | relative_url | bust_file_cache }}">

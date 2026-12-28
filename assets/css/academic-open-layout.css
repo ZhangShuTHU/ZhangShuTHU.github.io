@@ -3,17 +3,20 @@ html:root {
   --site-sans:
     "Academic Latin Greek", "Academic CJK", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Hiragino Sans GB", system-ui,
     -apple-system, "Segoe UI", Arial, sans-serif;
-  --site-serif: var(--site-sans);
+  --site-serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", "STSong", SimSun, serif;
   --font-sans: var(--site-sans);
   --acad-sans: var(--site-sans);
-  --acad-serif: var(--site-sans);
+  --acad-serif: var(--site-serif);
   --site-body-type: 0.95rem;
   --site-meta-type: 0.82rem;
   --site-section-type: clamp(1.18rem, 1.7vw, 1.55rem);
 }
 body,
-.post :is(h1, h2, h3, h4, p, li, dt, dd, figcaption, label, summary, button, input, select) {
+.post :is(p, li, dt, dd, figcaption, label, summary, button, input, select) {
   font-family: var(--site-sans);
+}
+.post :is(h1, h2, h3) {
+  font-family: var(--site-serif);
 }
 body input,
 body select,
@@ -53,11 +56,11 @@ body button {
   padding-inline: 0.3rem;
 }
 .faculty-archive .archive-media-row .title {
-  font-family: var(--site-sans);
-  font-size: clamp(1.03rem, 1.55vw, 1.38rem);
-  font-weight: 635;
-  letter-spacing: -0.026em;
-  line-height: 1.38;
+  font-family: var(--site-serif);
+  font-size: clamp(1.06rem, 1.45vw, 1.3rem);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  line-height: 1.35;
 }
 .faculty-archive .archive-media-row :is(.author, .research-graphic__title) {
   font-size: var(--site-body-type);

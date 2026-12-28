@@ -1,7 +1,7 @@
 ---
 layout: publications
 permalink: /publications/
-title: 论著/Publications
+title: Publications
 heading: Publications
 heading_zh: 论著
 description: Research on energy system modeling, climate policy, and the water–energy–food nexus.

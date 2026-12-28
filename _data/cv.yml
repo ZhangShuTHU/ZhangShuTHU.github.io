@@ -1,97 +1,202 @@
-- title: General Information
+# Verified CV data populated from assets/pdf/ZhangShu_CV_EN.pdf,
+# assets/pdf/ZhangShu_CV_CN.pdf, _pages/Summary.md, assets/json/resume.json,
+# and _bibliography/papers.bib.
+
+- title: Research Profile
+  type: prose
+  text: >-
+    Shu Zhang is an Assistant Professor at the Institute of Energy, Environment and Economy,
+    Tsinghua University. His research focuses on integration and interactions across energy, land,
+    water, and air quality systems, with particular emphasis on cross-sector synergies. He develops
+    and applies the energy–environment–economy model China TIMES to explore pathways that integrate
+    power, transport, buildings, and industry sectors while accounting for shared infrastructures
+    such as power grids, energy storage, and CO2 transport networks. A central strand of his work
+    quantifies uncertainty in decarbonization pathways using probabilistic frameworks to support
+    robust climate and energy policy.
+
+- title: Contact
   type: map
   contents:
-    - name: Full Name
-      value: Shu Zhang
-    - name: Date of Birth
-      value: 22nd November 1879
+    - name: Name
+      value: Shu Zhang (张枢)
+    - name: Position
+      value: Assistant Professor, Institute of Energy, Environment and Economy, Tsinghua University
+    - name: Address
+      value: Room C203, Energy Sciences Building, Tsinghua University, Beijing 100084, P.R. China
+    - name: Email
+      value: zhang-s@mail.tsinghua.edu.cn
+      href: mailto:zhang-s@mail.tsinghua.edu.cn
+    - name: Telephone
+      value: "+86-10-62772759"
+      href: tel:+861062772759
     - name: Languages
-      value: English, Chinese
+      value: Chinese (Native), English (Fluent)
+
+- title: Academic Appointments
+  type: time_table
+  contents:
+    - period: Jul 2024 – present
+      title: Assistant Professor
+      institution: Institute of Energy, Environment and Economy, Tsinghua University, Beijing, China
+    - period: Mar 2022 – Apr 2023
+      title: Visiting Scholar
+      institution: International Institute for Applied Systems Analysis (IIASA), Laxenburg, Austria
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: Tsinghua University, Beijing, China
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+    - period: Aug 2019 – Jun 2024
+      title: Ph.D. in Management Science and Engineering
+      institution: Institute of Energy, Environment and Economy, Tsinghua University, Beijing, China
+      details:
+        - "Dissertation: Assessing the Energy Transition, Synergies and Uncertainties toward Carbon Neutrality in China"
+        - "Supervisor: Prof. Wenying Chen"
+    - period: Aug 2015 – Jul 2019
+      title: B.Eng. in Electrical Engineering (Major)
+      institution: Department of Electrical Engineering, Tsinghua University, Beijing, China
+      details:
+        - "Core field: Power load forecasting (Supervisor: Prof. Chongqing Kang)"
+    - period: Aug 2015 – Jul 2019
+      title: B.Econ. in Economics (Second Degree)
+      institution: School of Economics and Management, Tsinghua University, Beijing, China
+      details:
+        - "Core field: Behavioral Economics"
+    - period: Aug 2015 – Jul 2019
+      title: Finance (Minor)
+      institution: People's Bank of China School of Finance, Tsinghua University, Beijing, China
 
-- title: Experience
+- title: Selected Honors & Awards
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+    - period: "2026"
+      title: CNKI High Impact Paper
+      institution: "Climate Change Research 22, 70–83 (Lyu, Zhang & Chen, 2026)"
+    - period: "2025"
+      title: Best Paper Award
+      institution: "Journal of Energy and Climate Change 1, 1–15 (Chen et al., 2025)"
+    - period: "2024"
+      title: Outstanding Doctoral Dissertation of Tsinghua University
+      institution: Tsinghua University
+    - period: "2024"
+      title: ESI Highly Cited Paper, ESI Hot Paper & Featured Paper
+      institution: "Nature Sustainability 7, 1107–1119 (Zhang et al., 2024)"
+    - period: "2022"
+      title: ESI Highly Cited Paper, ESI Hot Paper & Best Paper Award
+      institution: "Engineering 14, 64–76 (Zhang & Chen, 2022)"
+    - period: "2022"
+      title: ESI Highly Cited Paper, ESI Hot Paper & Top 25 Earth, Environmental, and Planetary Sciences Article
+      institution: "Nature Communications 13, 87 (Zhang & Chen, 2022)"
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
+- title: Research Grants & Funding
+  type: grouped_grants
+  groups:
+    - label: As Principal Investigator
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
+        - period: Jan 2027 – Dec 2028
+          funder: NSFC International (Regional) Cooperation and Exchange Program
+          title: (IIASA) Bridging Regional Imperatives and Development Goals with Global Emission-reduction Pathways (BRIDGE)
+          meta: "Grant No. 72611547391"
+        - period: Jan 2027 – Dec 2028
+          funder: China Electric Power Research Institute (EPRI)
+          title: Methods for Multi-Timescale Dynamic Optimization of Carbon Emissions
+        - period: Mar 2026 – Sep 2026
+          funder: NSFC International (Regional) Cooperation and Exchange Program
+          title: Special Seminar on Climate Change Assessment in Hong Kong and Macao
+          meta: "Grant No. 72681260006"
+        - period: Jan 2026 – Dec 2028
+          funder: NSFC Young Scientists Fund (C)
+          title: Hydrogen Energy and Hydrogen-based Fuel Supply Potential and Development Pathway in China under the Carbon Neutrality Target
+          meta: "Grant No. 72504162"
+        - period: Sep 2025 – Sep 2026
+          funder: International Joint Mission on Climate Change and Carbon Neutrality
+          title: China’s green hydrogen, green ammonia and green methanol fuel development pathways under the carbon neutrality target
+          meta: "Grant No. 20253080082, 20263930042"
+    - label: As Project Member
       items:
-        - Max Planck Medal
+        - period: Jan 2027 – Dec 2028
+          funder: State Grid
+          title: Development and Application of Methods for Allocating Carbon Emission and Intensity Targets across National, Provincial, and Municipal Levels and Dynamically Assessing Electricity-Related Performance
+          meta: "Program PI: Zechen Wu · Subproject PI: Wenying Chen"
+        - period: May 2026 – Dec 2028
+          funder: China National Nuclear Corporation (CNNC)
+          title: Methodological research on voluntary greenhouse gas reduction projects in the nuclear energy industry
+          meta: "PI: Sheng Zhou"
+        - period: Mar 2026 – Feb 2029
+          funder: MOST National Key Research and Development Program
+          title: New pathways for China's carbon neutrality considering equitable climate responsibility and sustainable development
+          meta: "Grant No. 2026YFE0102600 · PI: Wenying Chen"
+        - period: Jan 2025 – Jun 2028
+          funder: EU Horizon Europe
+          title: New Pathways for Equitable Climate Action in Line with the Paris Agreement and Sustainable Development (NEWPATHWAYS)
+          meta: "Grant No. 101183367 · PI: Wenying Chen"
+        - period: Nov 2024 – Dec 2030
+          funder: MOST National Science and Technology Major Project
+          title: CO2 driven technology for significant enhanced oil recovery and long term sequestration
+          meta: "Grant No. 2024ZD1406606 · Program Lead: Weifeng Lyu · Subproject PI: Ninghong Jia"
+        - period: Aug 2024 – May 2025
+          funder: China National Nuclear Corporation (CNNC)
+          title: Methodological research on carbon emission accounting for the nuclear energy industry chain
+          meta: "PI: Wenying Chen"
+        - period: Mar 2023 – Jun 2026
+          funder: EU DG-CLIMA
+          title: Climate pOlicy assessment and Mitigation Modeling to Integrate national and global TransiTion pathways for Environmental-friendly Development (COMMITTED)
+          meta: "Grant No. 14020241/2022/884157/SER/CLIMA.A.2 · PI: Wenying Chen"
+        - period: Jan 2023 – Oct 2025
+          funder: MOE Key Research Base for Humanities and Social Sciences Major Project
+          title: Research on Electricity Transition Pathways and Policies under the Carbon Neutral Vision 2060
+          meta: "Grant No. 22JJD480001 · PI: Wenying Chen"
+        - period: Jun 2021 – Jun 2023
+          funder: World Bank Group
+          title: "Green China: Towards Cleaner and More Sustainable Growth"
+          meta: "Grant No. 7202065 · PI: Wenying Chen"
+        - period: Mar 2019 – Feb 2022
+          funder: NSFC Key International (Regional) Joint Research Program
+          title: Socio-Techno-Economic Pathways for sustainable Urban energy development (STEP-UP)
+          meta: "Grant No. 71961137004 · PI: Chongqing Kang"
+        - period: Jan 2019 – Dec 2023
+          funder: EU Horizon 2020
+          title: Exploring National and Global Actions to reduce Greenhouse gas Emissions (ENGAGE)
+          meta: "Grant No. 821471 · PI: Wenying Chen"
+        - period: Jan 2019 – Dec 2021
+          funder: MOST National Key Research and Development Program
+          title: Research on Global Governance and Domestic Responses to Climate Change Risks
+          meta: "Grant No. 2018YFC1509006 · Program PI: Qingchen Chao · Subproject PI: Wenying Chen"
+        - period: Jan 2018 – Dec 2021
+          funder: NSFC Key International (Regional) Joint Research Program
+          title: Multi-model innovations in Integrated Assessment Modelling of Global, Chinese, and Irish energy-economy-environment-climate systems (CHIMERA)
+          meta: "Grant No. 51861135102 · PI: Wenying Chen"
+        - period: Jan 2017 – Dec 2021
+          funder: NSFC Major Program
+          title: Research on Green and Low-carbon Economy Transformation Management and Policy
+          meta: "Grant No. 71690243 · Program PI: Xiliang Zhang · Subproject PI: Wenying Chen"
+        - period: Sep 2015 – Sep 2019
+          funder: EU Horizon 2020
+          title: Linking Climate and Development Policies – Leveraging International Networks and Knowledge Sharing (CD-LINKS)
+          meta: "Grant No. 642147 · PI: Wenying Chen"
 
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
+- title: Professional Service
+  type: service
+  groups:
+    - label: Editorial Roles
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - "Editor, <em>Energy and Climate Management</em>"
+    - label: Scientific Assessments & Reports
       items:
-        - Description 1.
-        - Description 2.
+        - "Lead Author, <em>Fifth National Assessment Report on Climate Change: Climate Change Mitigation</em> (Chap. 1: Assessment framework and methodology; Chap. 2: China’s transition pathway toward carbon neutrality), MOST"
+        - "Lead Author, <em>Fifth National Assessment Report on Climate Change: Special Report on Greenhouse Gas Scenario Framework</em> (Chap. 4: Differences in scenarios and key influencing factors), MOST"
+        - "Contributing Author, <em>IPCC Seventh Assessment Report (AR7), Working Group III: Mitigation of Climate Change</em> (Chap. 3: Projected futures in the context of sustainable development and climate change)"
+        - "First Order Draft (FOD) Reviewer, <em>IPCC Seventh Assessment Report (AR7), Working Group I: The Physical Science Basis</em>"
+        - "Lead Author, <em>Synthesis Report 2022 on China's Carbon Neutrality: Electrification in China’s Carbon Neutrality Pathways</em>, Energy Foundation China"
+    - label: Journal Reviewer
+      items:
+        - "<em>Nature Sustainability</em>, <em>Nature Climate Change</em>, <em>Renewable &amp; Sustainable Energy Reviews</em>, <em>Applied Energy</em>, <em>Geoscientific Model Development</em>, <em>Progress in Energy</em>, <em>Communications Earth &amp; Environment</em>, <em>npj Climate Action</em>, <em>Climatic Change</em>, <em>Journal of Cleaner Production</em>, and <em>International Journal of Environmental Science and Development</em>"
 
-- title: Other Interests
+- title: Working Papers & Manuscripts Under Review
   type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+  items:
+    - "Zhang, S., Zhang, Q., &amp; Chen, W.* (2027). China’s Hydrogen-Based Energy Development and Policy Requirements Toward Carbon Neutrality. <em>Climate Change Research</em>. (In Chinese)"
+    - "Zhang, Q.†, Zhang, S.†, Gong, C., &amp; Chen, W.* (2027). Annual-average assessments overstate off-grid renewable fuel competitiveness. <em>Green Energy &amp; Environment</em>. (In Peer Review)"
+    - "Vishwanathan, S.*, Garg, A., et al. (2027). Commonalities and differences in national pathways toward net-zero emissions. <em>Nature Climate Change</em>. (In Peer Review)"
+    - "Vishwanathan, S.*, Garg, A., et al. (2027). National Scenarios Dataset 2025 – Business As Usual, Current Policies and Net-Zero. <em>Scientific Data</em>. (In Peer Review)"
+    - "Lyu, J., Chen, G., Zhang, S., &amp; Chen, W.* (2027). Hourly consumption-based carbon intensity reveals spatiotemporal patterns and load-carbon mismatch in China’s high-renewable power system. <em>Applied Energy</em>. (In Peer Review)"
+    - "Ren, J., Zhang, Q., Zhang, S., Zhang, S., &amp; Chen, W.* (2027). Climate-driven impacts in renewable resources alter green hydrogen supply. <em>Nature Climate Change</em>. (In Peer Review)"
