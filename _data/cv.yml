@@ -65,6 +65,13 @@
       title: Finance (Minor)
       institution: People's Bank of China School of Finance, Tsinghua University, Beijing, China
 
+- title: Teaching
+  type: time_table
+  contents:
+    - period: Every spring semester
+      title: Energy Planning and System Analysis (能源规划与系统分析)
+      institution: Tsinghua University
+
 - title: Selected Honors & Awards
   type: time_table
   contents:

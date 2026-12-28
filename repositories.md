@@ -7,7 +7,7 @@ utility_style: true
 permalink: /repositories/
 title: "Code & Data"
 description: "Public code, data, and model resources used in published research."
-nav: true
+nav: false
 nav_order: 3
 ---
 

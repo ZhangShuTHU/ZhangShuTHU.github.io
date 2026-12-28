@@ -25,45 +25,63 @@ layout: default
         <a href="mailto:{{ site.email | escape }}">Email</a>
         <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid | url_encode }}">Google Scholar</a>
         <a href="https://orcid.org/{{ site.data.socials.orcid_id | url_encode }}">ORCID</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
         <a href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a href="{{ '/projects/' | relative_url }}">Projects</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
       </nav>
     </div>
     <div class="faculty-portrait">
       {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
-      {% include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800" sizes="(max-width: 42rem) 27vw, (max-width: 75rem) 20vw, 13rem" cache_bust=true %}
+      {% include figure.liquid path=portrait alt=page.profile.image_alt loading="eager" width="1569" height="1800" sizes="(max-width: 42rem) 24vw, 8.5rem" cache_bust=true %}
     </div>
   </div>
 
   <article>
-    <div class="academic-life academic-life--top">
+    {% include research-framework.liquid %}
+
+    <nav class="home-explore" aria-label="Explore site sections">
+      <div class="home-explore__item">
+        <h2>
+          <a class="section-more" href="{{ '/publications/' | relative_url }}"><span class="link-label">Publications</span> <span class="link-arrow" aria-hidden="true">→</span></a>
+        </h2>
+        <p>Journal articles, proceedings, technical report, and doctoral dissertation.</p>
+        <p class="home-explore__meta">21 entries</p>
+      </div>
+      <div class="home-explore__item">
+        <h2>
+          <a class="section-more" href="{{ '/projects/' | relative_url }}"><span class="link-label">Projects</span> <span class="link-arrow" aria-hidden="true">→</span></a>
+        </h2>
+        <p>National, ministry, and international collaborative research programs.</p>
+        <p class="home-explore__meta">
+          <a href="{{ '/Summary/' | relative_url }}">Project summary</a>
+        </p>
+      </div>
+      <div class="home-explore__item">
+        <h2>
+          <a class="section-more" href="{{ '/cv/' | relative_url }}"><span class="link-label">Curriculum vitae</span> <span class="link-arrow" aria-hidden="true">→</span></a>
+        </h2>
+        <p>Appointments, education, funding, and academic service.</p>
+        <p class="home-explore__meta">
+          <a href="{{ '/assets/pdf/ZhangShu_CV_EN.pdf' | relative_url }}" download>EN PDF</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/assets/pdf/ZhangShu_CV_CN.pdf' | relative_url }}" download lang="zh-CN">CN PDF</a>
+        </p>
+      </div>
+    </nav>
+
+    <div class="academic-life academic-life--lower">
       <section aria-labelledby="home-about" class="home-about" id="about">
         <h2 id="home-about">Biography</h2>
         <div class="faculty-bio">{{ content }}</div>
-        <div class="academic-directory">
-          <a href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a>
-          <a href="{{ '/projects/' | relative_url }}">Research projects</a>
-          <a href="{{ '/repositories/' | relative_url }}">Code &amp; data</a>
-        </div>
       </section>
-      <section aria-labelledby="home-news" class="home-news">
-        <h2 id="home-news">News</h2>
+      <section aria-labelledby="home-news" class="home-news" id="news">
+        <header class="section-heading section-heading--compact">
+          <h2 id="home-news">Recent news</h2>
+          <a class="section-more" href="{{ '/news/' | relative_url }}"><span class="link-label">All news</span> <span class="link-arrow" aria-hidden="true">→</span></a>
+        </header>
         {% include news.liquid limit=true %}
-        <a class="home-news-more" href="{{ '/news/' | relative_url }}">All news →</a>
       </section>
     </div>
-
-    <section class="home-selected-pubs" id="selected-publications" aria-labelledby="selected-pubs-title">
-      <header class="section-heading">
-        <h2 id="selected-pubs-title">Selected publications</h2>
-        <a href="{{ '/publications/' | relative_url }}">All publications →</a>
-      </header>
-      <div class="selected-papers-list">
-        {% bibliography -f papers --query @*[selected=true] --group_by none --template selected-paper %}
-      </div>
-    </section>
-
-    {% include research-framework.liquid %}
 
     <section aria-labelledby="contact-heading" class="research-contact" id="contact">
       <div class="research-contact-overview">
