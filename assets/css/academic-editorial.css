@@ -137,6 +137,10 @@ body > footer {
   font-size: 0.9rem;
 }
 
+[role="main"] .post .project-masthead .project-masthead-link :is(.link-label, .project-arrow, .link-arrow, span[aria-hidden="true"]) {
+  color: var(--site-link) !important;
+}
+
 [role="main"] .post :is(.archive-masthead h1, .project-masthead h1, .utility-masthead h1, .utility-masthead .post-title) {
   font-family: var(--site-serif);
   font-size: var(--edition-page);
@@ -642,13 +646,19 @@ html[data-theme="dark"] .post .project-detail-visual {
   filter: brightness(0.9);
 }
 
-/* Keep arrow glyphs crisp and un-underlined on action/navigation links. */
+/* Keep arrow glyphs crisp and un-underlined while preserving resting link underlines and link color. */
 .post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a) {
   text-decoration: none;
 }
 
-.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a) .link-text,
-.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more) {
+.post :is(.project-link, .utility-back, .utility-read-more, .research-resource__actions a),
+.post :is(.project-link, .utility-back, .utility-read-more, .research-resource__actions a) :is(.link-label, .link-arrow, .project-arrow, span[aria-hidden="true"]) {
+  color: var(--site-link);
+}
+
+.post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a) .link-label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
 }
 
@@ -663,6 +673,7 @@ html[data-theme="dark"] .post .project-detail-visual {
 
 .post :is(.project-link, .project-title-link, .utility-back, .utility-read-more, .research-resource__actions a):hover .link-label {
   text-decoration: underline;
+  text-decoration-thickness: 2px;
   text-underline-offset: 0.22em;
 }
 
