@@ -59,3 +59,40 @@
     U+96C6, U+96F6, U+9700, U+9732, U+9752, U+975E, U+9760, U+9762, U+9769, U+9875-9876, U+9879, U+9884, U+9886, U+9896, U+9898, U+989D, U+98CE,
     U+98DF, U+9996, U+9A71, U+9A76, U+9A7E, U+9A8C, U+9AA8, U+9AD4, U+9AD8, U+9E3F, U+9ECE, U+9F13, U+FF08-FF09, U+FF0C, U+FF1A-FF1B, U+FF1F, U+FF5E;
 }
+
+/* Single authoritative China-safe typography token block (zero Google Fonts).
+   Uses self-hosted variable Noto Sans / Noto Sans SC subset + OS fallbacks. */
+:root {
+  --font-serif: Georgia, "Times New Roman", "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  --font-sans:
+    "Academic Latin Greek", "Academic CJK", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Synchronized aliases for legacy and component stylesheets. */
+  --site-serif: var(--font-serif);
+  --site-sans: var(--font-sans);
+  --site-mono: var(--font-mono);
+  --acad-serif: var(--font-serif);
+  --acad-sans: var(--font-sans);
+
+  /* Calibrated scale (12px / 0.75rem minimum readable floor). */
+  --type-hero-h1: clamp(2.15rem, 3.2vw, 2.65rem);
+  --type-page-h1: clamp(1.75rem, 2.4vw, 2.15rem);
+  --type-h2: 1.375rem;
+  --type-h3: 1.0625rem;
+  --type-body: 0.9375rem;
+  --type-small: 0.875rem;
+  --type-meta: 0.8125rem;
+  --type-micro: 0.75rem;
+
+  /* Legacy scale aliases mapped directly to the authoritative scale. */
+  --site-body-type: var(--type-body);
+  --site-meta-type: var(--type-meta);
+  --site-section-type: var(--type-h2);
+  --edition-page: var(--type-page-h1);
+  --edition-head: var(--type-h2);
+  --edition-item: var(--type-h3);
+  --edition-body: var(--type-body);
+  --edition-meta: var(--type-meta);
+}

@@ -20,8 +20,6 @@ html:root {
   --site-banner-muted: #d7d1e1;
   --site-banner-link: #a1e3d8;
 
-  --site-serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", SimSun, serif;
-  --site-sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   --site-paper: var(--site-reading);
   --site-link: var(--site-teal);
   --site-focus: var(--site-accent);
@@ -35,8 +33,6 @@ html:root {
   --acad-line: var(--site-line);
   --acad-accent: var(--site-accent);
   --acad-teal: var(--site-teal);
-  --acad-serif: var(--site-serif);
-  --acad-sans: var(--site-sans);
   --acad-focus: var(--site-focus);
 
   --global-bg-color: var(--site-reading);
@@ -74,8 +70,11 @@ html[data-theme="dark"] {
 body {
   background-color: var(--site-reading);
   color: var(--site-ink);
-  font-family: var(--site-sans);
-  line-height: 1.7;
+  font-family: var(--font-sans);
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0;
   accent-color: var(--site-accent);
 }
 

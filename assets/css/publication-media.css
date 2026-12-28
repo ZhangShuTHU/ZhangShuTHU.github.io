@@ -188,8 +188,8 @@ html[data-mode="dark"] .faculty-archive {
   gap: 0;
 }
 .faculty-archive #publication-results .archive-media-row:not(:has(.archive-media[open])) .title {
-  font-size: clamp(1rem, 1.55vw, 1.18rem);
-  line-height: 1.32;
+  font-size: var(--type-h3);
+  line-height: 1.36;
 }
 .faculty-archive #publication-results .archive-media-row .links.archive-actions {
   margin-block: 0.15rem 0;

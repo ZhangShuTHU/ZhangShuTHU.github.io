@@ -73,7 +73,8 @@ body.fixed-top-nav {
   align-items: center;
   min-height: 44px;
   padding: 8px 12px;
-  font-size: 0.9375rem;
+  font-family: var(--font-sans);
+  font-size: var(--type-small);
   font-weight: 500;
   line-height: 1.45;
   white-space: nowrap;
@@ -186,14 +187,15 @@ body > footer {
 
 body > footer .container {
   padding: 0 20px;
-  font-size: 0.8125rem;
-  line-height: 1.65;
-  color: var(--acad-muted, var(--site-muted));
+  font-family: var(--font-sans);
+  font-size: var(--type-meta);
+  line-height: 1.45;
+  color: var(--site-muted);
   text-wrap: balance;
 }
 
 body > footer a {
-  color: var(--acad-accent, var(--site-link));
+  color: var(--site-link);
 }
 
 /* Projects is a native disclosure button rather than a fake link to the top of the page. */

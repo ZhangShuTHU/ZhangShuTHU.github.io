@@ -311,7 +311,7 @@
   }
 
   .publications ol.bibliography li .abbr abbr.badge {
-    font-size: 0.6875rem;
+    font-size: var(--type-micro);
     padding-inline: 0.125rem;
   }
 

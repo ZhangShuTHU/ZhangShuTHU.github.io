@@ -262,8 +262,8 @@
 
 .archive-results ol.bibliography .abbr abbr.badge {
   border-radius: 0.2rem;
-  font-size: 0.705rem;
-  font-weight: 660;
+  font-size: var(--type-micro);
+  font-weight: 600;
 }
 
 .archive-results ol.bibliography .abbr .preview {
@@ -397,7 +397,7 @@
   align-items: center;
   gap: 0.3rem 0.65rem;
   color: var(--archive-muted);
-  font-size: 0.8125rem;
+  font-size: var(--type-meta);
 }
 
 .post .archive-main .archive-source,

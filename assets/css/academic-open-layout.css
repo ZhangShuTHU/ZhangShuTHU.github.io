@@ -1,22 +1,13 @@
 /* Shared reading system. Preserve code, math-renderer, icon and embedded PDF fonts. */
-html:root {
-  --site-sans:
-    "Academic Latin Greek", "Academic CJK", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Hiragino Sans GB", system-ui,
-    -apple-system, "Segoe UI", Arial, sans-serif;
-  --site-serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", "STSong", SimSun, serif;
-  --font-sans: var(--site-sans);
-  --acad-sans: var(--site-sans);
-  --acad-serif: var(--site-serif);
-  --site-body-type: 0.95rem;
-  --site-meta-type: 0.82rem;
-  --site-section-type: clamp(1.18rem, 1.7vw, 1.55rem);
-}
 body,
 .post :is(p, li, dt, dd, figcaption, label, summary, button, input, select) {
-  font-family: var(--site-sans);
+  font-family: var(--font-sans);
 }
 .post :is(h1, h2, h3) {
-  font-family: var(--site-serif);
+  font-family: var(--font-serif);
+}
+body :is(code, pre, kbd, samp) {
+  font-family: var(--font-mono);
 }
 body input,
 body select,
@@ -56,11 +47,11 @@ body button {
   padding-inline: 0.3rem;
 }
 .faculty-archive .archive-media-row .title {
-  font-family: var(--site-serif);
-  font-size: clamp(1.06rem, 1.45vw, 1.3rem);
+  font-family: var(--font-serif);
+  font-size: var(--type-h3);
   font-weight: 600;
-  letter-spacing: -0.012em;
-  line-height: 1.35;
+  letter-spacing: -0.005em;
+  line-height: 1.36;
 }
 .faculty-archive .archive-media-row :is(.author, .research-graphic__title) {
   font-size: var(--site-body-type);

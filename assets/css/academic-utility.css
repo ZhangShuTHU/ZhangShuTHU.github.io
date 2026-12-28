@@ -37,9 +37,9 @@
 .utility-kicker,
 .utility-caption,
 .utility-project-funder {
-  font-family: var(--site-sans);
-  font-size: 0.74rem;
-  font-weight: 650;
+  font-family: var(--font-sans);
+  font-size: var(--type-micro);
+  font-weight: 600;
   line-height: 1.45;
 }
 
@@ -300,7 +300,9 @@ details[open] > .utility-disclosure-control::after {
 .utility-news-entry > time {
   align-self: start;
   color: var(--site-muted);
-  font-size: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: var(--type-meta);
+  line-height: 1.45;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -457,7 +459,8 @@ details[open] > .utility-disclosure-control::after {
   align-self: start;
   padding-top: 0.1rem;
   color: var(--site-muted);
-  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: var(--type-micro);
   font-variant-numeric: tabular-nums;
 }
 

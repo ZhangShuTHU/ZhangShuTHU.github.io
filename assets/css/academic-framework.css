@@ -1,28 +1,16 @@
-/* Research framework schematic: calm, restrained publication-grade styling.
-   Uses existing light/dark surface and ink tokens without altering page backgrounds. */
+/* Research framework schematic: symmetric 2-tone publication-grade styling.
+   Strictly uses 2 surface tones inside .framework-map (tray + card) and the
+   site's semantic ink/accent/muted tokens without altering page backgrounds. */
 .research-home .research-framework {
   --framework-ink: var(--site-ink);
   --framework-muted: var(--site-muted);
-  --framework-accent: var(--site-link);
-  --framework-stroke: #3e7866;
+  --framework-accent: var(--site-accent);
   --framework-rule: var(--site-line);
-  --framework-surface: var(--site-surface);
-  --framework-panel: var(--site-raised);
-  --framework-scope: color-mix(in srgb, var(--site-surface) 72%, var(--site-reading));
-  --framework-scope-edge: #6f628c;
-  --framework-scope-ink: #4f4170;
   margin-block: 0;
-  padding-top: 1.05rem;
+  padding-top: 0.9rem;
   border-top: 0;
   scroll-margin-top: 5rem;
   color: var(--framework-ink);
-}
-
-html[data-theme="dark"] .research-home .research-framework {
-  --framework-stroke: #79b8c8;
-  --framework-scope: color-mix(in srgb, var(--site-surface) 65%, var(--site-raised));
-  --framework-scope-edge: #a799d4;
-  --framework-scope-ink: #d9cff7;
 }
 
 .research-framework :is(h2, h3, h4, p, ol, ul, figure) {
@@ -38,100 +26,127 @@ html[data-theme="dark"] .research-home .research-framework {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.25rem 1.15rem;
-  margin-bottom: 0.65rem;
+  gap: 0.2rem 1.1rem;
+  margin-bottom: 0.5rem;
 }
 
 .research-framework .framework-heading h2 {
   color: var(--framework-ink);
-  font-family: var(--site-serif);
-  font-size: clamp(1.18rem, 1.5vw, 1.42rem);
+  font-family: var(--font-serif, var(--site-serif));
+  font-size: var(--type-h2, 1.375rem);
   font-weight: 500;
   line-height: 1.2;
-  letter-spacing: -0.016em;
+  letter-spacing: -0.012em;
   flex: none;
 }
 
 .research-framework .framework-heading p {
   max-width: none;
   color: var(--framework-muted);
-  font-family: var(--site-sans);
-  font-size: 0.875rem;
-  line-height: 1.45;
+  font-family: var(--font-sans, var(--site-sans));
+  font-size: var(--type-small, 0.875rem);
+  line-height: 1.42;
 }
 
-/* Single coherent container: consistent 2px radius, hairline border, no shadow or neon top stripe. */
+/* Strictly 2 background tones inside .framework-map:
+   Tone #1 (--fw-tray): outer tray, exchange lane, Energy hub pill.
+   Tone #2 (--fw-card): top band, bottom band, 01, 02, 03, all inner leaf nodes. */
 .research-framework .framework-map {
   --framework-radius: 2px;
-  --framework-feed-height: 1.15rem;
-  padding: 0.9rem 1.15rem 0.72rem;
-  border: 1px solid var(--framework-rule);
+  --framework-feed-height: 1rem;
+  --fw-tray: #eef5ee;
+  --fw-card: #ffffff;
+  --fw-card-bd: var(--site-line);
+  --fw-shadow: 0 1px 2px rgb(9 48 32 / 6%);
+  padding: 0.72rem 1rem 0.58rem;
+  border: 1px solid var(--fw-card-bd);
   border-radius: var(--framework-radius);
-  background: var(--framework-surface);
+  background: var(--fw-tray);
   color: var(--framework-ink);
-  font-family: var(--site-sans);
-  font-size: 0.875rem;
-  line-height: 1.4;
+  font-family: var(--font-sans, var(--site-sans));
+  font-size: var(--type-small, 0.875rem);
+  line-height: 1.38;
   box-shadow: none;
+}
+
+html[data-theme="dark"] .research-framework .framework-map {
+  --fw-tray: #151c2e;
+  --fw-card: #1c253a;
+  --fw-shadow: 0 1px 2px rgb(4 7 20 / 28%);
 }
 
 .research-framework .framework-map h3 {
   margin: 0;
   color: var(--framework-ink);
-  font-family: var(--site-serif);
-  font-size: clamp(1rem, 0.92rem + 0.28vw, 1.14rem);
+  font-family: var(--font-serif, var(--site-serif));
+  font-size: var(--type-h3, 1.0625rem);
   font-weight: 600;
-  line-height: 1.22;
-  letter-spacing: -0.01em;
+  line-height: 1.2;
+  letter-spacing: -0.008em;
 }
 
+/* Symmetric unified top & bottom bands (same Tone #2 background, no left rail). */
 .research-framework :is(.framework-assumptions, .framework-assessment) {
   display: grid;
-  justify-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+  border: 1px solid var(--fw-card-bd);
+  border-radius: var(--framework-radius);
+  background: var(--fw-card);
   text-align: center;
+  overflow: hidden;
+  box-shadow: var(--fw-shadow);
 }
 
 .research-framework :is(.framework-assumptions, .framework-assessment) h3 {
-  margin-bottom: 0.45rem;
-  font-family: var(--site-sans);
-  font-size: 0.8125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0.24rem 0.75rem;
+  border-bottom: 1px solid var(--fw-card-bd);
+  background: transparent;
+  color: var(--framework-muted);
+  font-family: var(--font-sans, var(--site-sans));
+  font-size: var(--type-micro, 0.75rem);
   font-weight: 600;
-  letter-spacing: 0.015em;
-  color: var(--framework-ink);
+  letter-spacing: 0.025em;
+  line-height: 1.3;
 }
 
 .research-framework :is(.framework-assumption-list, .framework-assessment-questions) {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   width: 100%;
-  font-size: 0.8125rem;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: var(--type-meta, 0.8125rem);
   font-weight: 500;
-}
-
-.research-framework .framework-assumption-list {
-  border: 1px solid var(--framework-rule);
-  border-radius: var(--framework-radius);
-  background: var(--framework-panel);
 }
 
 .research-framework :is(.framework-assumption-list, .framework-assessment-questions) li {
   display: grid;
   align-content: center;
-  min-height: 2rem;
+  justify-items: center;
+  min-height: 1.85rem;
   min-width: 0;
-  padding: 0.28rem 0.65rem;
+  padding: 0.22rem 0.65rem;
   color: var(--framework-ink);
-  line-height: 1.3;
+  line-height: 1.28;
+  text-align: center;
 }
 
 .research-framework :is(.framework-assumption-list, .framework-assessment-questions) li + li {
-  border-top: 1px solid var(--framework-rule);
+  border-top: 1px solid var(--fw-card-bd);
 }
 
+/* Symmetrical SVG 3-to-1 / 1-to-3 connectors centered at 1/6, 1/2, 5/6. */
 .research-framework :is(.framework-feeder, .framework-assessment-feed, .framework-nexus-branches) {
   position: relative;
   height: var(--framework-feed-height);
-  color: var(--framework-stroke);
+  color: var(--framework-accent);
 }
 
 .research-framework :is(.framework-feeder, .framework-assessment-feed, .framework-nexus-branches) svg {
@@ -146,7 +161,7 @@ html[data-theme="dark"] .research-home .research-framework {
 .research-framework :is(.framework-feeder, .framework-assessment-feed, .framework-nexus-branches, .framework-flow-arrow) path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.25;
+  stroke-width: 1.2;
   stroke-linecap: round;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
@@ -155,18 +170,13 @@ html[data-theme="dark"] .research-home .research-framework {
 .research-framework .framework-nexus-branches::after {
   content: "";
   position: absolute;
-  top: 40%;
+  top: 39%;
   left: 50%;
   width: 4px;
   height: 4px;
   border-radius: 50%;
   background: currentColor;
   transform: translate(-50%, -50%);
-}
-
-.research-framework :is(.framework-feeder, .framework-assessment-feed) {
-  --framework-feed-port: 50%;
-  --framework-feed-join: 0px;
 }
 
 .research-framework :is(.framework-feeder, .framework-assessment-feed) svg {
@@ -176,68 +186,81 @@ html[data-theme="dark"] .research-home .research-framework {
 .research-framework :is(.framework-feeder, .framework-assessment-feed)::before {
   content: "";
   position: absolute;
-  top: var(--framework-feed-join);
-  bottom: 4px;
-  left: var(--framework-feed-port);
-  border-left: 1.25px solid currentColor;
+  top: 0;
+  bottom: 3px;
+  left: 50%;
+  border-left: 1.2px solid currentColor;
   transform: translateX(-50%);
 }
 
 .research-framework .framework-down-arrow {
   position: absolute;
   bottom: 0;
-  left: var(--framework-feed-port);
+  left: 50%;
   border-inline: 3.5px solid transparent;
-  border-top: 5px solid var(--framework-stroke);
+  border-top: 4.5px solid currentColor;
   transform: translateX(-50%);
 }
 
-/* Main two-column frame: uniform hairline border, consistent radius, clean seam. */
+.research-framework :is(.framework-down-arrow--left, .framework-down-arrow--right) {
+  display: none;
+}
+
+/* Main two-column frame (Tone #2 throughout: 01, 02, and 03 sit on the exact same plane). */
 .research-framework .framework-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  border: 1px solid var(--framework-rule);
+  border: 1px solid var(--fw-card-bd);
   border-radius: var(--framework-radius);
-  background: var(--framework-panel);
+  background: var(--fw-card);
   overflow: hidden;
+  box-shadow: var(--fw-shadow);
 }
 
 .research-framework .framework-core {
   min-width: 0;
-  background: var(--framework-panel);
+  background: var(--fw-card);
 }
 
 .research-framework :is(.framework-sector-layer, .framework-nexus-layer, .framework-resolution) {
   min-width: 0;
-  padding: 0.85rem 1.15rem;
+  padding: 0.68rem 1rem;
   scroll-margin-top: 5rem;
 }
 
 .research-framework .framework-layer-head {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  align-items: baseline;
+  align-items: start;
   gap: 0.5rem;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.48rem;
 }
 
 .research-framework .framework-layer-head p {
   max-width: 66ch;
-  margin-top: 0.12rem;
+  margin-top: 0.08rem;
   color: var(--framework-muted);
-  font-size: 0.8125rem;
-  line-height: 1.38;
+  font-size: var(--type-meta, 0.8125rem);
+  line-height: 1.32;
 }
 
-/* Calm numeric marker instead of loud bordered square badge. */
+/* Quiet transparent outlined numerals (harmonious mono, zero solid dark box). */
 .research-framework .framework-number {
-  display: inline-block;
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.6rem;
+  height: 1.28rem;
+  margin-top: 0.14rem;
+  padding-inline: 0.28rem;
+  border: 1px solid var(--fw-card-bd);
+  border-radius: var(--framework-radius);
+  background: transparent;
   color: var(--framework-accent);
-  font-family: var(--site-sans);
-  font-size: 0.78rem;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: var(--type-micro, 0.75rem);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   line-height: 1;
 }
 
@@ -248,24 +271,40 @@ html[data-theme="dark"] .research-home .research-framework {
   text-align: start;
 }
 
+/* Inner leaf nodes share Tone #2 with crisp hairline border, subtle shadow, and 14px x 2px accent micro-bar. */
 .research-framework :is(.framework-sector-chain li:not(.framework-flow-arrow), .framework-nexus-domains li) {
+  position: relative;
   display: grid;
   align-content: center;
-  gap: 0.14rem;
+  gap: 0.1rem;
   min-width: 0;
-  border: 1px solid var(--framework-rule);
+  border: 1px solid var(--fw-card-bd);
   border-radius: var(--framework-radius);
-  background: var(--framework-surface);
+  background: var(--fw-card);
   color: var(--framework-ink);
+  box-shadow: var(--fw-shadow);
+}
+
+.research-framework :is(.framework-sector-chain li:not(.framework-flow-arrow), .framework-nexus-domains li)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 14px;
+  height: 2px;
+  background: var(--framework-accent);
 }
 
 .research-framework .framework-sector-chain li:not(.framework-flow-arrow) {
-  padding: 0.5rem 0.72rem;
+  padding: 0.44rem 0.68rem 0.4rem;
+}
+
+.research-framework .framework-sector-chain li:not(.framework-flow-arrow)::before {
+  left: 0.68rem;
 }
 
 .research-framework .framework-node-title {
   color: var(--framework-ink);
-  font-size: 0.85rem;
+  font-size: var(--type-small, 0.875rem);
   font-weight: 600;
   line-height: 1.22;
 }
@@ -273,117 +312,110 @@ html[data-theme="dark"] .research-home .research-framework {
 .research-framework .framework-node-detail {
   min-width: 0;
   color: var(--framework-muted);
-  font-size: 0.78125rem;
-  line-height: 1.34;
+  font-size: var(--type-micro, 0.75rem);
+  line-height: 1.32;
 }
 
 .research-framework .framework-flow-arrow {
   display: grid;
   place-items: center;
   min-width: 0;
-  height: 1.2rem;
-  color: var(--framework-stroke);
+  height: 1.05rem;
+  color: var(--framework-accent);
 }
 
 .research-framework .framework-flow-arrow svg {
   display: block;
-  width: 1.15rem;
-  height: 1.15rem;
+  width: 1.1rem;
+  height: 1.1rem;
   overflow: visible;
   transform: rotate(90deg);
 }
 
+/* Exchange lane sits in Tone #1 (--fw-tray) with circular hairline arrows. */
 .research-framework .framework-exchange {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  min-height: 3.15rem;
-  border-block: 1px solid var(--framework-rule);
-  background: var(--framework-surface);
+  min-height: 2.5rem;
+  border-block: 1px solid var(--fw-card-bd);
+  background: var(--fw-tray);
 }
 
 .research-framework .framework-exchange-wire {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
   min-width: 0;
-  color: var(--framework-stroke);
+  padding: 0.28rem 0.55rem;
+  color: var(--framework-accent);
   text-align: center;
 }
 
-.research-framework .framework-exchange-wire::before,
-.research-framework .framework-exchange-arrow {
-  position: absolute;
-  z-index: -1;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.research-framework .framework-exchange-wire::before {
-  content: "";
-  top: 0;
-  bottom: 0;
-  border-left: 1.25px solid currentColor;
-}
-
-.research-framework .framework-exchange-arrow {
-  border-inline: 3.5px solid transparent;
-}
-
-.research-framework .exchange-out .framework-exchange-arrow {
-  bottom: 0;
-  border-top: 5px solid var(--framework-stroke);
-}
-
 .research-framework .exchange-in {
-  color: var(--framework-scope-edge);
-}
-
-.research-framework .exchange-in .framework-exchange-arrow {
-  top: 0;
-  border-bottom: 5px solid var(--framework-scope-edge);
-}
-
-.research-framework .exchange-in::before {
-  border-left-style: dashed;
+  color: var(--framework-muted);
 }
 
 .research-framework .framework-exchange-label {
-  display: block;
-  max-width: calc(100% - 0.5rem);
-  padding: 0.16rem 0.52rem;
-  background: var(--framework-surface);
-  color: var(--framework-accent);
-  font-size: 0.78125rem;
-  font-weight: 550;
-  line-height: 1.22;
+  display: inline;
+  padding: 0;
+  background: transparent;
+  color: currentColor;
+  font-size: var(--type-micro, 0.75rem);
+  font-weight: 600;
+  line-height: 1.2;
 }
 
-.research-framework .exchange-in .framework-exchange-label {
-  color: var(--framework-scope-ink);
+.research-framework .framework-exchange-arrow {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: currentColor;
+  font-size: var(--type-micro, 0.75rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.research-framework .exchange-out .framework-exchange-arrow::before {
+  content: "↓";
+}
+
+.research-framework .exchange-in .framework-exchange-arrow {
+  border-style: dashed;
+}
+
+.research-framework .exchange-in .framework-exchange-arrow::before {
+  content: "↑";
 }
 
 .research-framework .framework-nexus-layer {
   --framework-domain-gap: clamp(0.45rem, 1vw, 0.75rem);
-  background: var(--framework-panel);
+  background: var(--fw-card);
 }
 
+/* Softened Energy hub pill: Tone #1 background, accent hairline, ink text, zero loud drop shadow. */
 .research-framework .framework-nexus-hub {
   width: fit-content;
-  min-width: 5rem;
+  min-width: 5.2rem;
   margin-inline: auto;
-  padding: 0.2rem 0.8rem;
-  border: 1px solid var(--framework-stroke);
+  padding: 0.16rem 0.85rem;
+  border: 1px solid var(--framework-accent);
   border-radius: var(--framework-radius);
-  background: var(--framework-surface);
-  color: var(--framework-accent);
+  background: var(--fw-tray);
+  color: var(--framework-ink);
   text-align: center;
-  font-size: 0.84rem;
+  font-size: var(--type-meta, 0.8125rem);
   font-weight: 600;
+  box-shadow: none;
 }
 
 .research-framework .framework-nexus-branches {
-  height: 1.15rem;
+  height: 1rem;
 }
 
 .research-framework .framework-nexus-branches svg {
@@ -399,110 +431,89 @@ html[data-theme="dark"] .research-home .research-framework {
 }
 
 .research-framework .framework-nexus-domains li {
-  padding: 0.38rem 0.4rem;
+  padding: 0.38rem 0.4rem 0.34rem;
 }
 
+.research-framework .framework-nexus-domains li::before {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 03 Multi-scale modeling shares Tone #2 (--fw-card) with 01 & 02; muted dashed hairline divider. */
 .research-framework .framework-resolution {
-  border-top: 1px dashed var(--framework-scope-edge);
-  background: var(--framework-scope);
-  color: var(--framework-scope-ink);
+  border-top: 1px dashed var(--framework-muted);
+  background: var(--fw-card);
+  color: var(--framework-ink);
 }
 
 .research-framework .framework-resolution-scope {
   margin-bottom: 0.22rem;
-  color: var(--framework-scope-ink);
-  font-size: 0.75rem;
-  font-weight: 500;
+  color: var(--framework-muted);
+  font-size: var(--type-micro, 0.75rem);
+  font-weight: 600;
   letter-spacing: 0.02em;
-}
-
-.research-framework .framework-resolution .framework-number {
-  color: var(--framework-scope-ink);
 }
 
 .research-framework .framework-axes {
   display: grid;
-  gap: 0.75rem;
+  gap: 0.65rem;
 }
 
 .research-framework .framework-axis {
-  padding-top: 0.48rem;
-  border-top: 1px solid color-mix(in srgb, var(--framework-scope-edge) 45%, transparent);
+  padding-top: 0.42rem;
+  border-top: 1px solid var(--fw-card-bd);
 }
 
 .research-framework .framework-axis h4 {
-  margin-bottom: 0.25rem;
-  color: var(--framework-scope-ink);
-  font-family: var(--site-sans);
-  font-size: 0.8125rem;
+  margin-bottom: 0.2rem;
+  color: var(--framework-ink);
+  font-family: var(--font-sans, var(--site-sans));
+  font-size: var(--type-meta, 0.8125rem);
   font-weight: 600;
 }
 
 .research-framework .framework-axis li {
   position: relative;
-  padding: 0.1rem 0 0.16rem 0.9rem;
+  padding: 0.08rem 0 0.14rem 0.95rem;
   color: var(--framework-ink);
-  font-size: 0.8125rem;
-  line-height: 1.35;
+  font-size: var(--type-meta, 0.8125rem);
+  line-height: 1.32;
 }
 
+/* Clean ●┄┄● vertical mini-axes using unified accent dots + muted dashed stem. */
 .research-framework .framework-axis li::before {
   content: "";
   position: absolute;
-  top: 0.44rem;
-  left: 0.12rem;
+  top: 0.42rem;
+  left: 0.1rem;
   width: 0.34rem;
   height: 0.34rem;
-  border: 1px solid var(--framework-scope-edge);
   border-radius: 50%;
-  background: var(--framework-panel);
+  background: var(--framework-accent);
 }
 
 .research-framework .framework-axis li:first-child::after {
   content: "";
   position: absolute;
-  top: 0.78rem;
+  top: 0.76rem;
   bottom: -0.28rem;
-  left: 0.27rem;
-  border-left: 1px dashed var(--framework-scope-edge);
-}
-
-.research-framework .framework-assessment {
-  padding: 0.42rem 0.75rem;
-  border: 1px solid var(--framework-rule);
-  border-radius: var(--framework-radius);
-  background: var(--framework-panel);
-}
-
-.research-framework .framework-assessment h3 {
-  margin-bottom: 0.25rem;
+  left: calc(0.1rem + 0.17rem - 0.5px);
+  border-left: 1px dashed var(--framework-muted);
 }
 
 .research-framework .framework-caption {
-  margin-top: 0.5rem;
+  margin-top: 0.4rem;
   color: var(--framework-muted);
-  font-size: 0.75rem;
-  line-height: 1.4;
+  font-size: var(--type-micro, 0.75rem);
+  line-height: 1.36;
   text-wrap: pretty;
 }
 
 .research-framework .framework-footer {
   display: flex;
   justify-content: flex-end;
-  margin-top: 0.5rem;
-  min-height: 2.25rem;
-}
-
-.research-framework .framework-footer a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  color: var(--framework-accent);
-  font-size: 0.84rem;
-  font-weight: 550;
-  text-decoration: underline;
-  text-decoration-color: var(--framework-rule);
-  text-underline-offset: 0.22em;
+  margin-top: 0.4rem;
+  min-height: 2rem;
 }
 
 @media (min-width: 38rem) {
@@ -512,19 +523,29 @@ html[data-theme="dark"] .research-home .research-framework {
 
   .research-framework :is(.framework-assumption-list, .framework-assessment-questions) li + li {
     border-top: 0;
-    border-left: 1px solid var(--framework-rule);
+    border-left: 1px solid var(--fw-card-bd);
   }
 
-  .research-framework .framework-feeder {
-    --framework-feed-join: 33.333%;
+  .research-framework :is(.framework-feeder, .framework-assessment-feed)::before {
+    display: none;
   }
 
-  .research-framework .framework-feeder svg {
+  .research-framework :is(.framework-feeder, .framework-assessment-feed) svg {
     display: block;
   }
 
+  .research-framework .framework-down-arrow--left {
+    display: block;
+    left: 16.6667%;
+  }
+
+  .research-framework .framework-down-arrow--right {
+    display: block;
+    left: 83.3333%;
+  }
+
   .research-framework .framework-sector-chain {
-    --framework-arrow-track: clamp(1.4rem, 2.5vw, 2rem);
+    --framework-arrow-track: clamp(1.3rem, 2.2vw, 1.8rem);
     grid-template-columns: minmax(0, 0.85fr) var(--framework-arrow-track) minmax(0, 1fr) var(--framework-arrow-track) minmax(0, 1.35fr);
   }
 
@@ -544,48 +565,11 @@ html[data-theme="dark"] .research-home .research-framework {
 }
 
 @media (min-width: 52rem) {
-  .research-framework :is(.framework-assumptions, .framework-assessment) {
-    grid-template-columns: 14.5rem minmax(0, 1fr);
-    align-items: stretch;
-    justify-items: stretch;
-    column-gap: 0;
-    padding: 0;
-    border: 1px solid var(--framework-rule);
-    border-radius: var(--framework-radius);
-    background: var(--framework-panel);
-    text-align: left;
-    overflow: hidden;
-  }
-
-  .research-framework .framework-assumption-list,
-  .research-framework .framework-assessment-questions {
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-  }
-
-  .research-framework :is(.framework-assumptions, .framework-assessment) h3 {
-    display: flex;
-    align-items: center;
-    margin-bottom: 0;
-    padding: 0.36rem 0.85rem;
-    border-right: 1px solid var(--framework-rule);
-    background: color-mix(in srgb, var(--framework-surface) 78%, var(--framework-panel));
-    color: var(--framework-muted);
-    font-weight: 600;
-    letter-spacing: 0.015em;
-  }
-
-  .research-framework :is(.framework-assumption-list, .framework-assessment-questions) li {
-    text-align: center;
-    min-height: 2.25rem;
-  }
-
   .research-framework .framework-core .framework-layer-head > div {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 0.15rem 0.75rem;
+    gap: 0.1rem 0.7rem;
   }
 
   .research-framework .framework-core .framework-layer-head p {
@@ -598,23 +582,11 @@ html[data-theme="dark"] .research-home .research-framework {
     grid-template-columns: minmax(0, 2.85fr) minmax(14rem, 1fr);
   }
 
-  .research-framework .framework-feeder {
-    --framework-feed-port: 37%;
-  }
-
-  .research-framework .framework-assessment-feed {
-    --framework-feed-join: 33.333%;
-  }
-
-  .research-framework .framework-assessment-feed svg {
-    display: block;
-  }
-
   .research-framework .framework-resolution {
     display: grid;
     align-content: center;
     border-top: 0;
-    border-left: 1px dashed var(--framework-scope-edge);
+    border-left: 1px dashed var(--framework-muted);
   }
 
   .research-framework .framework-axes {
@@ -626,7 +598,15 @@ html[data-theme="dark"] .research-home .research-framework {
   .research-framework .framework-heading {
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.25rem;
+    gap: 0.2rem;
+  }
+
+  .research-framework .framework-exchange {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .research-framework .framework-exchange-wire + .framework-exchange-wire {
+    border-top: 1px solid var(--fw-card-bd);
   }
 }
 
