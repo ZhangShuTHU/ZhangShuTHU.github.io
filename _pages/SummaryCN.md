@@ -239,6 +239,8 @@ utility_alternate_lang: en
     <span class="utility-project-role utility-project-role--pi">项目负责人</span>
   </summary>
 <dl class="project-metadata">
+  <dt>项目号</dt>
+  <dd>20262009061</dd>
   <dt>项目周期</dt>
   <dd>2027/01–2028/12</dd>
 </dl>

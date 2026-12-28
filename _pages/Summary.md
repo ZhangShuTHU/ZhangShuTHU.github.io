@@ -290,6 +290,8 @@ utility_alternate_lang: zh-CN
   <dd>中国电力科学研究院</dd>
   <dt>Original project name</dt>
   <dd>多时间尺度碳排放动态优化方法研究</dd>
+  <dt>Grant No.</dt>
+  <dd>20262009061</dd>
   <dt>Period</dt>
   <dd>2027/01–2028/12</dd>
 </dl>
