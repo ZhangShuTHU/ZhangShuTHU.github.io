@@ -6,9 +6,6 @@
   --framework-accent: var(--site-link);
   --framework-stroke: #3e7866;
   --framework-rule: var(--site-line);
-  --framework-surface: var(--site-surface);
-  --framework-panel: var(--site-raised);
-  --framework-scope: color-mix(in srgb, var(--site-surface) 72%, var(--site-reading));
   --framework-scope-edge: #6f628c;
   --framework-scope-ink: #4f4170;
   margin-block: 0;
@@ -20,7 +17,6 @@
 
 html[data-theme="dark"] .research-home .research-framework {
   --framework-stroke: #79b8c8;
-  --framework-scope: color-mix(in srgb, var(--site-surface) 65%, var(--site-raised));
   --framework-scope-edge: #a799d4;
   --framework-scope-ink: #d9cff7;
 }
@@ -64,15 +60,26 @@ html[data-theme="dark"] .research-home .research-framework {
 .research-framework .framework-map {
   --framework-radius: 2px;
   --framework-feed-height: 1.15rem;
+  --fw-frame-bg: #eef5ee;
+  --fw-card-bg: #ffffff;
+  --fw-label-bg: #e3eee5;
+  --fw-node-bg: #f4f8f4;
   padding: 0.9rem 1.15rem 0.72rem;
   border: 1px solid var(--framework-rule);
   border-radius: var(--framework-radius);
-  background: var(--framework-surface);
+  background: var(--fw-frame-bg);
   color: var(--framework-ink);
   font-family: var(--site-sans);
   font-size: 0.875rem;
   line-height: 1.4;
   box-shadow: none;
+}
+
+html[data-theme="dark"] .research-framework .framework-map {
+  --fw-frame-bg: #141b2d;
+  --fw-card-bg: #1b2438;
+  --fw-label-bg: #26314c;
+  --fw-node-bg: #222c44;
 }
 
 .research-framework .framework-map h3 {
@@ -87,31 +94,43 @@ html[data-theme="dark"] .research-home .research-framework {
 
 .research-framework :is(.framework-assumptions, .framework-assessment) {
   display: grid;
-  justify-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  justify-items: stretch;
+  padding: 0;
+  border: 1px solid var(--framework-rule);
+  border-radius: var(--framework-radius);
+  background: var(--fw-card-bg);
   text-align: center;
+  overflow: hidden;
 }
 
 .research-framework :is(.framework-assumptions, .framework-assessment) h3 {
-  margin-bottom: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0.36rem 0.75rem;
+  border-right: 0;
+  border-bottom: 1px solid var(--framework-rule);
+  background: var(--fw-label-bg);
+  color: var(--framework-ink);
   font-family: var(--site-sans);
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.015em;
-  color: var(--framework-ink);
 }
 
 .research-framework :is(.framework-assumption-list, .framework-assessment-questions) {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   width: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   font-size: 0.8125rem;
   font-weight: 500;
-}
-
-.research-framework .framework-assumption-list {
-  border: 1px solid var(--framework-rule);
-  border-radius: var(--framework-radius);
-  background: var(--framework-panel);
 }
 
 .research-framework :is(.framework-assumption-list, .framework-assessment-questions) li {
@@ -198,13 +217,13 @@ html[data-theme="dark"] .research-home .research-framework {
   grid-template-columns: minmax(0, 1fr);
   border: 1px solid var(--framework-rule);
   border-radius: var(--framework-radius);
-  background: var(--framework-panel);
+  background: var(--fw-card-bg);
   overflow: hidden;
 }
 
 .research-framework .framework-core {
   min-width: 0;
-  background: var(--framework-panel);
+  background: var(--fw-card-bg);
 }
 
 .research-framework :is(.framework-sector-layer, .framework-nexus-layer, .framework-resolution) {
@@ -255,7 +274,7 @@ html[data-theme="dark"] .research-home .research-framework {
   min-width: 0;
   border: 1px solid var(--framework-rule);
   border-radius: var(--framework-radius);
-  background: var(--framework-surface);
+  background: var(--fw-node-bg);
   color: var(--framework-ink);
 }
 
@@ -298,7 +317,7 @@ html[data-theme="dark"] .research-home .research-framework {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   min-height: 3.15rem;
   border-block: 1px solid var(--framework-rule);
-  background: var(--framework-surface);
+  background: var(--fw-node-bg);
 }
 
 .research-framework .framework-exchange-wire {
@@ -352,7 +371,7 @@ html[data-theme="dark"] .research-home .research-framework {
   display: block;
   max-width: calc(100% - 0.5rem);
   padding: 0.16rem 0.52rem;
-  background: var(--framework-surface);
+  background: var(--fw-node-bg);
   color: var(--framework-accent);
   font-size: 0.78125rem;
   font-weight: 550;
@@ -365,7 +384,7 @@ html[data-theme="dark"] .research-home .research-framework {
 
 .research-framework .framework-nexus-layer {
   --framework-domain-gap: clamp(0.45rem, 1vw, 0.75rem);
-  background: var(--framework-panel);
+  background: var(--fw-card-bg);
 }
 
 .research-framework .framework-nexus-hub {
@@ -375,7 +394,7 @@ html[data-theme="dark"] .research-home .research-framework {
   padding: 0.2rem 0.8rem;
   border: 1px solid var(--framework-stroke);
   border-radius: var(--framework-radius);
-  background: var(--framework-surface);
+  background: var(--fw-node-bg);
   color: var(--framework-accent);
   text-align: center;
   font-size: 0.84rem;
@@ -404,7 +423,7 @@ html[data-theme="dark"] .research-home .research-framework {
 
 .research-framework .framework-resolution {
   border-top: 1px dashed var(--framework-scope-edge);
-  background: var(--framework-scope);
+  background: var(--fw-card-bg);
   color: var(--framework-scope-ink);
 }
 
@@ -455,7 +474,7 @@ html[data-theme="dark"] .research-home .research-framework {
   height: 0.34rem;
   border: 1px solid var(--framework-scope-edge);
   border-radius: 50%;
-  background: var(--framework-panel);
+  background: var(--fw-card-bg);
 }
 
 .research-framework .framework-axis li:first-child::after {
@@ -465,17 +484,6 @@ html[data-theme="dark"] .research-home .research-framework {
   bottom: -0.28rem;
   left: 0.27rem;
   border-left: 1px dashed var(--framework-scope-edge);
-}
-
-.research-framework .framework-assessment {
-  padding: 0.42rem 0.75rem;
-  border: 1px solid var(--framework-rule);
-  border-radius: var(--framework-radius);
-  background: var(--framework-panel);
-}
-
-.research-framework .framework-assessment h3 {
-  margin-bottom: 0.25rem;
 }
 
 .research-framework .framework-caption {
@@ -546,34 +554,15 @@ html[data-theme="dark"] .research-home .research-framework {
 @media (min-width: 52rem) {
   .research-framework :is(.framework-assumptions, .framework-assessment) {
     grid-template-columns: 14.5rem minmax(0, 1fr);
-    align-items: stretch;
-    justify-items: stretch;
     column-gap: 0;
-    padding: 0;
-    border: 1px solid var(--framework-rule);
-    border-radius: var(--framework-radius);
-    background: var(--framework-panel);
     text-align: left;
-    overflow: hidden;
-  }
-
-  .research-framework .framework-assumption-list,
-  .research-framework .framework-assessment-questions {
-    border: 0;
-    border-radius: 0;
-    background: transparent;
   }
 
   .research-framework :is(.framework-assumptions, .framework-assessment) h3 {
-    display: flex;
-    align-items: center;
-    margin-bottom: 0;
+    justify-content: flex-start;
     padding: 0.36rem 0.85rem;
     border-right: 1px solid var(--framework-rule);
-    background: color-mix(in srgb, var(--framework-surface) 78%, var(--framework-panel));
-    color: var(--framework-muted);
-    font-weight: 600;
-    letter-spacing: 0.015em;
+    border-bottom: 0;
   }
 
   .research-framework :is(.framework-assumption-list, .framework-assessment-questions) li {
